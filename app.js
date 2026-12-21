@@ -58,14 +58,41 @@ const lines = () => Array.from(cart,([p,q])=>({p,q}));
 const total = rows => money(rows.reduce((sum,{p,q})=>sum+p.cents*q,0)) +
   (rows.some(({p})=>!p.cents)?' + unpriced items':'');
 const price = p => p.cents ? money(p.cents) : 'On request';
-const picture = p => `<figure><img loading="lazy" src="${escapeHTML(p.img)}" alt="${escapeHTML(p.name)}">${p.photocap?'<figcaption>Indicative visual</figcaption>':''}</figure>`;
-const info = p => `<div class="tags"><code>${escapeHTML(p.sku)}</code><span>${escapeHTML(p.category)}</span></div>`;
+const DEFAULT_VIEWS = ['Front studio view','Angle & detail view','Commercial application'];
+// Accepts {src,label} objects or plain string paths; de-duplicates and falls back to the single studio photo.
+function galleryOf(p){
+  const out=[], seen=new Set();
+  for(const item of Array.isArray(p.images)?p.images:[]){
+    const src=typeof item==='string'?item:item&&item.src;
+    if(!src||seen.has(src))continue;
+    seen.add(src);
+    out.push({src,label:typeof item==='string'?'':String(item.label||'')});
+  }
+  return out.length?out:[{src:p.img,label:'Studio view'}];
+}
+const viewLabel = (g,i) => g[i].label&&g[i].label!=='Studio view'?g[i].label:(DEFAULT_VIEWS[i]||'Product view');
+const wrap = (i,n) => ((i%n)+n)%n;
+const oemLabel = p => p.supply_type||'Factory-Direct OEM';
+const info = p => `<div class="tags"><code>${escapeHTML(p.sku)}</code><span>${escapeHTML(p.category)}</span><span class="oem-pill">${escapeHTML(oemLabel(p))}</span></div>`;
 const description = (p,full=false) => `<p>${escapeHTML(p.blurb)}</p><ul>${p.specs.slice(0,full?undefined:3).map(s=>`<li>${escapeHTML(s)}</li>`).join('')}</ul>
 <div class="price">Est. ${price(p)}<small>No GST added</small></div>`;
 function card(p){
-  return `<article data-id="${p.id}"><button class="photo" data-action="view">${picture(p)}</button>
+  const g=p.gallery, multi=g.length>1;
+  return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}"><figure><img loading="lazy" src="${escapeHTML(g[0].src)}" alt="${escapeHTML(p.name)}">${p.photocap?'<figcaption>Indicative visual</figcaption>':''}</figure></button>`+
+  (multi?`<button class="slide prev" data-slide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-slide="1" aria-label="Next photo">›</button><span class="counter" aria-live="polite">1 / ${g.length}</span><div class="dots">${g.map((_,i)=>`<button data-slide-to="${i}" aria-label="Show photo ${i+1} of ${g.length}" aria-current="${i===0}"></button>`).join('')}</div>`:'')+`</div>
   <div class="body">${info(p)}<h3><button data-action="view">${escapeHTML(p.name)}</button></h3>${description(p)}
   <div class="actions"><button class="primary" data-action="add">+ Add to Quote Cart</button><button data-action="quick">Quick Quote</button></div></div></article>`;
+}
+// Change only this card's photo, counter and active dot (no dialog).
+function setCardSlide(art,p,i){
+  const g=p.gallery;
+  i=wrap(i,g.length);
+  art.dataset.idx=i;
+  const img=art.querySelector('.photo img');
+  img.src=g[i].src;
+  img.alt=`${p.name} — ${viewLabel(g,i)}`;
+  art.querySelector('.counter').textContent=`${i+1} / ${g.length}`;
+  art.querySelectorAll('.dots button').forEach((d,k)=>d.setAttribute('aria-current',k===i));
 }
 function append(size=24){
   const batch=matches.slice(shown,shown+size);
@@ -79,7 +106,8 @@ function filter(){
   const words=$('search').value.trim().toLowerCase().split(/\s+/);
   matches=products.filter(p=>(!niche||niche.slugs.has(p.division_slug))&&(!active||p.department===active)&&(!division||division===p.division_slug)&&words.every(w=>p.search.includes(w)));
   const sort=$('sort').selectedIndex;
-  if(sort===3) matches.sort((a,b)=>a.name.localeCompare(b.name));
+  if(!sort) matches.sort((a,b)=>a.tier-b.tier||(a.tier?0:a.featured_rank-b.featured_rank));
+  else if(sort===3) matches.sort((a,b)=>a.name.localeCompare(b.name));
   else if(sort) matches.sort((a,b)=>a.cents&&b.cents?(sort===1?1:-1)*(a.cents-b.cents):b.cents-a.cents);
   shown=0;
   productGrid.replaceChildren();
@@ -160,7 +188,9 @@ $('filters').onclick=e=>{
   for(const b of $('filters').children)b.setAttribute('aria-pressed',b.dataset.slug===division&&(!!division||!!niche));
   filter();
 };
+let detail=null;
 function openPanel(title,html,mode){
+  detail=null;
   $('heading').textContent=title;
   $('content').innerHTML=html;
   $('request').hidden=mode!=='quote';
@@ -170,12 +200,51 @@ function openPanel(title,html,mode){
   $('close').focus();
 }
 $('close').onclick=()=>$('panel').close();
+$('panel').onclose=()=>{detail=null};
 $('panel').onclick=e=>{
   if(e.target!==$('panel'))return;
   const r=e.target.getBoundingClientRect();
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('panel').close();
 };
-productGrid.onclick=e=>{
+function viewer(p,i){
+  const g=p.gallery, n=g.length, multi=n>1;
+  return `<div class="viewer"><div class="vmain"><img id="vimg" src="${escapeHTML(g[i].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`+
+  (multi?`<button class="slide prev" data-vslide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-vslide="1" aria-label="Next photo">›</button><span class="counter" id="vcount" aria-live="polite">${i+1} / ${n}</span>`:'')+
+  `${p.photocap?'<span class="indicative">Indicative visual</span>':''}</div>
+  <p class="vcap" id="vcap">${escapeHTML(viewLabel(g,i))}</p>`+
+  (multi?`<div class="thumbs" role="group" aria-label="Product photos">${g.map((x,k)=>`<button data-vthumb="${k}" aria-label="Photo ${k+1}: ${escapeHTML(viewLabel(g,k))}" aria-current="${k===i}"><img loading="lazy" src="${escapeHTML(x.src)}" alt=""></button>`).join('')}</div>`:'')+`</div>`;
+}
+function setDetailSlide(i){
+  if(!detail)return;
+  const {p}=detail, g=p.gallery;
+  i=wrap(i,g.length);
+  detail.i=i;
+  const img=$('vimg');
+  img.src=g[i].src;
+  img.alt=`${p.name} — ${viewLabel(g,i)}`;
+  $('vcap').textContent=viewLabel(g,i);
+  if($('vcount'))$('vcount').textContent=`${i+1} / ${g.length}`;
+  for(const t of $('content').querySelectorAll('[data-vthumb]')){
+    const on=+t.dataset.vthumb===i;
+    t.setAttribute('aria-current',on);
+    if(on)t.scrollIntoView({block:'nearest',inline:'nearest'});
+  }
+}
+function openDetail(p,i=0){
+  i=Math.min(Math.max(0,i),p.gallery.length-1);
+  openPanel('Product details',`${viewer(p,i)}${info(p)}<h2>${escapeHTML(p.name)}</h2>
+  <div class="oem-box"><span class="oem-pill">${escapeHTML(oemLabel(p))}</span><p>${escapeHTML(p.oem_note||'')}</p></div>${description(p,true)}
+  <div class="actions"><label>Quantity <select id="units">${presets.map(n=>`<option>${n}</option>`).join('')}</select></label><button class="primary" id="include">+ Add to Quote Cart</button></div>`,'detail');
+  detail={p,i};
+  $('include').onclick=()=>add(p,+$('units').value);
+}
+document.addEventListener('keydown',e=>{
+  if(!detail||!$('panel').open||(e.key!=='ArrowLeft'&&e.key!=='ArrowRight'))return;
+  if(e.target.closest?.('input,select,textarea'))return;
+  e.preventDefault();
+  setDetailSlide(detail.i+(e.key==='ArrowRight'?1:-1));
+});
+function cardClick(e){
   if(e.target.id==='reset'){
     $('search').value='';
     $('filters').firstElementChild.click();
@@ -183,14 +252,17 @@ productGrid.onclick=e=>{
     return;
   }
   const b=e.target.closest('button');
-  if(!b)return;
-  const p=products[b.closest('article').dataset.id];
+  const art=b&&b.closest('article');
+  if(!art)return;
+  const p=products[art.dataset.id];
+  if(b.dataset.slide)return setCardSlide(art,p,+art.dataset.idx+Number(b.dataset.slide));
+  if(b.dataset.slideTo!==undefined)return setCardSlide(art,p,+b.dataset.slideTo);
   if(b.dataset.action==='quick')return quote([{p,q:1}]);
   if(b.dataset.action==='add')return add(p,1);
-  openPanel('Product details',`${picture(p)}${info(p)}<h2>${escapeHTML(p.name)}</h2>${description(p,true)}
-  <div class="actions"><label>Quantity <select id="units">${presets.map(n=>`<option>${n}</option>`).join('')}</select></label><button class="primary" id="include">+ Add to Quote Cart</button></div>`,'detail');
-  $('include').onclick=()=>add(p,+$('units').value);
-};
+  openDetail(p,+art.dataset.idx||0);
+}
+productGrid.onclick=cardClick;
+$('featuredGrid').onclick=cardClick;
 function add(p,q){
   cart.set(p,quantity((cart.get(p)||0)+q));
   sync();
@@ -238,6 +310,8 @@ $('content').onchange=e=>updateLine(e.target);
 $('content').onclick=e=>{
   const b=e.target.closest('button');
   if(!b)return;
+  if(b.dataset.vslide)return setDetailSlide(detail.i+Number(b.dataset.vslide));
+  if(b.dataset.vthumb!==undefined)return setDetailSlide(+b.dataset.vthumb);
   if(b.id==='formal')quote(lines());
   else if(b.id==='clear'){cart.clear();sync();drawer()}
   else if(b.id==='browse'){$('panel').close();$('catalogue').scrollIntoView()}
@@ -320,8 +394,18 @@ async function load(){
   divisions=Array.from(names,([slug,name])=>({slug,name,department:departmentOf(slug),count:counts.get(slug)||0}));
   $('productCount').textContent=data.length;
   $('divisionCount').textContent=divisions.length;
-  products=data.map((p,id)=>({...p,id,department:departmentOf(p.division_slug),specs:p.specs||[],cents:Math.round(p.price_num*100)||0,
-    search:[p.sku,p.name,p.category,names.get(p.division_slug),p.division_slug,p.division_full_name,p.blurb,...(p.specs||[])].join(' ').toLowerCase()}));
+  products=data.map((p,id)=>{
+    const q={...p,id,department:departmentOf(p.division_slug),specs:p.specs||[],cents:Math.round(p.price_num*100)||0,
+      search:[p.sku,p.name,p.category,names.get(p.division_slug),p.division_slug,p.division_full_name,p.blurb,p.supply_type,...(p.specs||[])].join(' ').toLowerCase()};
+    q.gallery=galleryOf(q);
+    // Featured sort tiers: flagship rank, multi-photo verified photos, best-seller badges, rest.
+    q.tier=q.featured?0:(q.gallery.length>1&&!q.photocap)?1:/best seller/i.test(q.badge||'')?2:3;
+    q.featured_rank=q.featured?Number(q.featured_rank)||99:99;
+    return q;
+  });
+  const flagship=products.filter(p=>p.featured).sort((a,b)=>a.featured_rank-b.featured_rank);
+  $('featuredGrid').innerHTML=flagship.map(card).join('');
+  $('featured-oem').hidden=!flagship.length;
   renderHub();
   renderIndustries();
   try{
