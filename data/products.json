@@ -1604,7 +1604,7 @@
     "specs": [
       "100 Ah, 12 V, IP67",
       "100 A charge and 100 A continuous discharge",
-      "Internal heater, IEC 62619:2022"
+      "Internal heater; manufacturer compliance documentation supplied on request"
     ],
     "price_display": "A$1,032.30",
     "price_note": "AUD · NO GST",
@@ -2060,7 +2060,7 @@
     "specs": [
       "1800 mm, 100UC 14.8, about 26.64 kg",
       "Section 97 × 99 mm, 14.8 kg/m",
-      "Hot-dip galvanised to AS/NZS 4680"
+      "Hot-dip galvanised steel; manufacturer compliance documentation supplied on request"
     ],
     "price_display": "A$58.50",
     "price_note": "AUD · NO GST",
@@ -2117,7 +2117,7 @@
     "specs": [
       "2400 mm, 150UC 23.4",
       "Section about 152 × 152 mm, 23.4 kg/m",
-      "Hot-dip galvanised to AS/NZS 4680, fits 100 mm sleepers"
+      "Hot-dip galvanised steel, fits 100 mm sleepers; compliance documentation on request"
     ],
     "price_display": "A$173.70",
     "price_note": "AUD · NO GST",
@@ -2155,7 +2155,7 @@
     "specs": [
       "2400 mm, 150 PFC",
       "About 17.7 kg/m, 150 mm deep",
-      "Hot-dip galvanised to AS/NZS 4680, fits 100–120 mm sleepers"
+      "Hot-dip galvanised steel, fits 100–120 mm sleepers; compliance documentation on request"
     ],
     "price_display": "A$134.10",
     "price_note": "AUD · NO GST",
@@ -2267,9 +2267,9 @@
     "division_full_name": "CELION Switchgear",
     "blurb": "Made-to-order trade switchboard built from your single-line diagram, labelled, tested and documented for commercial handover. Quoted for project schedules, volume builds and staged deliveries.",
     "specs": [
-      "AS/NZS 61439 compliant build",
+      "Built to customer single-line diagram; compliance documentation confirmed on written quote",
       "Form 2b segregation available",
-      "Test certificate and as-built drawings",
+      "Test documentation and as-built drawings confirmed on written quote",
       "Volume & staged project quotes on request"
     ],
     "price_display": "Est. A$4,890.00",
@@ -2349,7 +2349,7 @@
     "specs": [
       "Three-phase, CT operated",
       "Modbus RTU output",
-      "DIN rail, MID approved",
+      "DIN rail mount; manufacturer compliance documentation supplied on request",
       "Bulk & project pricing available"
     ],
     "price_display": "Est. A$420.00",
@@ -8514,11 +8514,11 @@
     "division_slug": "prefab-cabins-au",
     "category": "Modular Cabins & Site Offices",
     "division_full_name": "CELION Modular Cabins & Site Offices",
-    "blurb": "Permanent or relocatable one-bedroom dwelling for workforce accommodation, caretaker units and development projects; full kitchen, bathroom and laundry, supplied to a certifiable standard.",
+    "blurb": "Permanent or relocatable one-bedroom dwelling for workforce accommodation, caretaker units and development projects; full kitchen, bathroom and laundry; engineering and site compliance documentation confirmed on written quote.",
     "specs": [
       "12.0 × 3.0 m, 36 m²",
       "Full kitchen and bathroom",
-      "Engineer's certificate supplied"
+      "Engineering and site compliance documentation confirmed on written quote"
     ],
     "price_display": "Est. A$54,900.00",
     "price_note": "CONFIRMED BEFORE YOU PAY",
@@ -8556,7 +8556,7 @@
     "specs": [
       "3 kW panels, 10 kWh battery",
       "5 kW inverter",
-      "Installed and certified"
+      "Installation scope and compliance documentation confirmed on written quote"
     ],
     "price_display": "Est. A$6,890.00",
     "price_note": "CONFIRMED BEFORE YOU PAY",
@@ -8974,7 +8974,7 @@
     "specs": [
       "Stefani 20-inch triple whole-of-house housing",
       "5 micron sediment, softening resin, 5 micron carbon block",
-      "Lead-free housings, WaterMark certified"
+      "Lead-free housings; manufacturer compliance documentation supplied on request"
     ],
     "price_display": "A$581.40",
     "price_note": "AUD · NO GST",
@@ -9278,7 +9278,7 @@
     "specs": [
       "2 person, 120 cm wide × 105 cm deep × 190 cm high",
       "1,800 W, standard 10 amp plug",
-      "Canadian hemlock, 8 mm tempered glass, CE and SAA"
+      "Canadian hemlock, 8 mm tempered glass; manufacturer compliance documentation supplied on request"
     ],
     "price_display": "A$2,141.10",
     "price_note": "TRADE PRICE · AUD · NO GST",
@@ -9335,7 +9335,7 @@
     "specs": [
       "1 person, 1010 × 1060 × 1920 mm",
       "1,700 W, 230 V standard plug",
-      "Canadian hemlock, SAA and RCM, 2-year warranty"
+      "Canadian hemlock; manufacturer compliance and warranty terms confirmed on written quote"
     ],
     "price_display": "A$3,038.40",
     "price_note": "TRADE PRICE · AUD · NO GST",
@@ -9810,7 +9810,7 @@
     "specs": [
       "Made to your dimensions",
       "Commercial HDPE, 320 gsm",
-      "Engineer's certificate included"
+      "Engineering documentation confirmed per project scope on written quote"
     ],
     "price_display": "Est. A$1,290.00",
     "price_note": "PROJECT QUOTE · NO GST",
@@ -10965,10 +10965,10 @@
     "division_slug": "solar-inverters-au",
     "category": "Off-Grid Solar Inverters",
     "division_full_name": "CELION Off-Grid Solar Inverters",
-    "blurb": "6.6 kW tier-one panel array with a 25-year output warranty and mounting rails, sized to a 5 kW inverter. Volume-friendly add-on for trade packages.",
+    "blurb": "6.6 kW commercial solar panel array with mounting rails, sized to a 5 kW inverter; manufacturer warranty terms confirmed on written quote. Volume-friendly add-on for trade packages.",
     "specs": [
       "6.6 kW of panels",
-      "Tier-one, 25-year warranty",
+      "Manufacturer warranty terms confirmed on written quote",
       "Mounting rails included"
     ],
     "price_display": "Est. A$3,290.00",
@@ -11024,7 +11024,7 @@
     "division_full_name": "CELION Off-Grid Solar Inverters",
     "blurb": "5 kW single-phase hybrid inverter with dual MPPT and high-voltage lithium battery support. Trade supply and volume pricing available for installer and project orders.",
     "specs": [
-      "5 kW single-phase hybrid, dual MPPT, AS/NZS 4777.2:2020",
+      "5 kW single-phase hybrid, dual MPPT; manufacturer compliance documentation supplied on request",
       "Rated AC output 4999 W for Australia",
       "High-voltage lithium battery 80–460 V, backup switch under 10 ms"
     ],
@@ -11444,7 +11444,7 @@
     "specs": [
       "1 kW total",
       "Rail and clamps included",
-      "25-year output warranty"
+      "Manufacturer warranty terms confirmed on written quote"
     ],
     "price_display": "Est. A$890.00",
     "price_note": "CONFIRMED BEFORE YOU PAY",
@@ -11691,7 +11691,7 @@
     "specs": [
       "14,000 L, diameter 2.87 m, inlet height 2.37 m, overall height 2.48 m",
       "Made in Western Australia; freight quoted on request",
-      "Fittings stated as WaterMark approved"
+      "Manufacturer fittings and compliance documentation supplied on request"
     ],
     "price_display": "A$2,676.60",
     "price_note": "AUD · NO GST",
@@ -11710,7 +11710,7 @@
     "specs": [
       "23,000 L, diameter 3.76 m, inlet height 2.33 m, overall height 2.45 m",
       "Made in Western Australia; freight quoted on request",
-      "Fittings stated as WaterMark approved"
+      "Manufacturer fittings and compliance documentation supplied on request"
     ],
     "price_display": "A$3,518.10",
     "price_note": "AUD · NO GST",
@@ -12352,10 +12352,10 @@
     "division_slug": "water-filtration-au",
     "category": "Commercial Water Filtration",
     "division_full_name": "CELION Commercial Water Filtration",
-    "blurb": "Pre-assembled three-stage UV treatment system for rain, bore or surface water; WaterMark and RCM certified, supplied ready for trade installation.",
+    "blurb": "Pre-assembled three-stage UV treatment system for rain, bore or surface water; supplied ready for trade installation with manufacturer compliance documentation supplied on request.",
     "specs": [
       "SKU AQS-S",
-      "WaterMark and RCM certified, supplied pre-assembled",
+      "Supplied pre-assembled; manufacturer compliance documentation supplied on request",
       "Maximum operating pressure 827 kPa"
     ],
     "price_display": "A$2,030.40",
