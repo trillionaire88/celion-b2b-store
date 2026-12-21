@@ -12,8 +12,7 @@ button:hover,select:hover,input:focus,textarea:focus{border-color:var(--gold)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .primary,[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--bg);font-weight:750;text-align:center}
 .primary:hover,[aria-pressed=true]:hover{background:var(--gold-hi);border-color:var(--gold-hi)}
-.legal,footer,small,p,ul,#results,#notice{color:var(--muted)}
-.legal{font-size:12px;text-align:center;padding:8px 0;border-bottom:1px solid var(--line)}
+footer,small,p,ul,#results,#notice{color:var(--muted)}
 header{position:sticky;top:0;z-index:5;background:rgba(7,11,20,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar,.brand,.search,#cart,.actions,.row,.benefits,.tags,#filters,.nav{display:flex;align-items:center;gap:10px}
 .row,.bar,.benefits{justify-content:space-between}
@@ -152,7 +151,6 @@ h1{max-width:none;font-size:clamp(30px,6vw,44px)}
 #catalogue{padding-top:24px}
 .hub{padding-top:34px}
 .section-head{align-items:flex-start}
-.legal{font-size:10px}
 .intro{font-size:12px}
 #results,select{font-size:12px}
 select{padding:9px 5px}
@@ -198,15 +196,11 @@ input,textarea{font-size:16px}
   .navlink{padding:5px 7px;font-size:clamp(10px,3vw,12px)}
 }
 
-/* Factory-Direct OEM positioning + featured range */
+/* Best Sellers showcase */
 .hero-sub{max-width:62%;margin:-8px 0 26px;font-size:clamp(14px,1.25vw,17px);line-height:1.6;color:#c3cfe2}
-.featured-oem{scroll-margin-top:110px;padding:clamp(40px,4.5vw,64px) 0 8px}
+.best-sellers{scroll-margin-top:110px;padding:clamp(40px,4.5vw,64px) 0 8px}
 .featured-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .featured-grid article{max-width:none}
-.oem-pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:999px;border:1px solid rgba(245,158,11,.5);background:rgba(245,158,11,.12);color:var(--gold-hi);font-size:11px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
-.oem-pill:before{content:'◆';font-size:8px}
-.oem-box{margin:4px 0 14px;padding:12px 14px;border:1px solid rgba(245,158,11,.3);border-radius:10px;background:rgba(245,158,11,.06)}
-.oem-box p{margin:8px 0 0;font-size:13px;color:#c3cfe2}
 
 /* Photo carousel (cards + detail dialog) */
 .photo-wrap{position:relative;background:#fff}
@@ -237,6 +231,6 @@ input,textarea{font-size:16px}
 @media(max-width:640px){
   .featured-grid{grid-template-columns:1fr}
   .hero-sub{max-width:none;margin-top:-14px}
-  .featured-oem{scroll-margin-top:166px}
+  .best-sellers{scroll-margin-top:166px}
   .vmain img{max-height:34vh}
 }

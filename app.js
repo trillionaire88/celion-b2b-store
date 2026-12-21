@@ -72,8 +72,15 @@ function galleryOf(p){
 }
 const viewLabel = (g,i) => g[i].label&&g[i].label!=='Studio view'?g[i].label:(DEFAULT_VIEWS[i]||'Product view');
 const wrap = (i,n) => ((i%n)+n)%n;
-const oemLabel = p => p.supply_type||'Factory-Direct OEM';
-const info = p => `<div class="tags"><code>${escapeHTML(p.sku)}</code><span>${escapeHTML(p.category)}</span><span class="oem-pill">${escapeHTML(oemLabel(p))}</span></div>`;
+// Legacy third-party brand codes that must never appear in buyer-facing SKUs.
+const LEGACY_BRAND_SKU = /REDARC|SKOPE|SUNGROW|BREMA|EUFY|GARMIN|LOCKLY|YALE|PYLON|HELLA|HOSH|ICOM|JABSCO|LEWMAR|MUIR|ROCNA|MATRICE|MAVIC|AGRAS|OCULAR|EVBOX|DRIEAZ|ORION|TIMELY|PAVEMENT|KIVA|ARIGA|ZUA|ITV/;
+// Buyer-facing SKU: clean CELION/house codes are kept; legacy brand codes become CL-<id+1001>.
+// p.sku itself is untouched (it is still used for cart storage keys).
+const displaySku = p => {
+  const sku = String(p.sku ?? '');
+  return LEGACY_BRAND_SKU.test(sku) ? 'CL-' + String(p.id + 1001) : sku;
+};
+const info = p => `<div class="tags"><code>${escapeHTML(displaySku(p))}</code><span>${escapeHTML(p.category)}</span></div>`;
 const description = (p,full=false) => `<p>${escapeHTML(p.blurb)}</p><ul>${p.specs.slice(0,full?undefined:3).map(s=>`<li>${escapeHTML(s)}</li>`).join('')}</ul>
 <div class="price">Est. ${price(p)}<small>No GST added</small></div>`;
 function card(p){
@@ -233,7 +240,7 @@ function setDetailSlide(i){
 function openDetail(p,i=0){
   i=Math.min(Math.max(0,i),p.gallery.length-1);
   openPanel('Product details',`${viewer(p,i)}${info(p)}<h2>${escapeHTML(p.name)}</h2>
-  <div class="oem-box"><span class="oem-pill">${escapeHTML(oemLabel(p))}</span><p>${escapeHTML(p.oem_note||'')}</p></div>${description(p,true)}
+  ${description(p,true)}
   <div class="actions"><label>Quantity <select id="units">${presets.map(n=>`<option>${n}</option>`).join('')}</select></label><button class="primary" id="include">+ Add to Quote Cart</button></div>`,'detail');
   detail={p,i};
   $('include').onclick=()=>add(p,+$('units').value);
@@ -278,9 +285,9 @@ function drawer(){
   const rows=lines();
   openPanel('Trade Quote Cart',rows.length?rows.map(({p,q})=>`
   <section class="line" data-id="${p.id}"><strong>${escapeHTML(p.name)}</strong>
-  <small>${escapeHTML(p.sku)} · ${price(p)} each</small>
+  <small>${escapeHTML(displaySku(p))} · ${price(p)} each</small>
   <div class="actions"><button data-step="-1" aria-label="Decrease quantity">−</button>
-  <input aria-label="Quantity for ${escapeHTML(p.sku)}" type="number" min="1" max="999999" value="${q}">
+  <input aria-label="Quantity for ${escapeHTML(displaySku(p))}" type="number" min="1" max="999999" value="${q}">
   <button data-step="1" aria-label="Increase quantity">+</button>
   ${presets.map(n=>`<button data-set="${n}">${n}x</button>`).join('')}</div>
   <div class="row"><strong>${p.cents?money(p.cents*q):price(p)}</strong><button data-remove>Remove</button></div></section>`).join('')+
@@ -336,7 +343,7 @@ function quote(rows,isDrink=false,industry=null){
   '<p>Register for CELION Drink pre-launch distribution. Include your sales region and expected volumes in Notes.</p>':industry?
   `<p>Request stockist pricing for all ${industry.count} products across ${industry.group.length} divisions. Include your delivery region and expected volumes in Notes.</p>`:rows.length?`
   <div class="items"><table><thead><tr><th>SKU</th><th>Qty</th><th>Est. unit price</th></tr></thead><tbody>
-  ${rows.map(({p,q})=>`<tr><td>${escapeHTML(p.sku)}</td><td>${q}</td><td>${price(p)}</td></tr>`).join('')}
+  ${rows.map(({p,q})=>`<tr><td>${escapeHTML(displaySku(p))}</td><td>${q}</td><td>${price(p)}</td></tr>`).join('')}
   </tbody></table></div><p>Estimated subtotal · ${total(rows)} · No GST added</p>`:
   '<p>Describe the products and quantities you need in Notes.</p>','quote');
   $('manual').hidden=true;
@@ -346,7 +353,7 @@ function summary(){
   const fields=Array.from($('request').querySelectorAll('label'),l=>l.textContent.trim()+': '+l.firstElementChild.value.trim());
   const header=[distributor?interest:'Please provide a CELION trade quote / invoice.','',...fields,'',
     ...(order.length?['Estimated subtotal: '+total(order)+' (no GST added)','SKU | Quantity | Estimated unit price']:[])];
-  const items=order.map(({p,q})=>[p.sku,q,price(p)].join(' | '));
+  const items=order.map(({p,q})=>[displaySku(p),q,price(p)].join(' | '));
   return [...header,...items].join('\r\n');
 }
 function emailLink(body){
@@ -396,7 +403,7 @@ async function load(){
   $('divisionCount').textContent=divisions.length;
   products=data.map((p,id)=>{
     const q={...p,id,department:departmentOf(p.division_slug),specs:p.specs||[],cents:Math.round(p.price_num*100)||0,
-      search:[p.sku,p.name,p.category,names.get(p.division_slug),p.division_slug,p.division_full_name,p.blurb,p.supply_type,...(p.specs||[])].join(' ').toLowerCase()};
+      search:[displaySku({sku:p.sku,id}),p.name,p.category,names.get(p.division_slug),p.division_slug,p.division_full_name,p.blurb,p.supply_type,...(p.specs||[])].join(' ').toLowerCase()};
     q.gallery=galleryOf(q);
     // Featured sort tiers: flagship rank, multi-photo verified photos, best-seller badges, rest.
     q.tier=q.featured?0:(q.gallery.length>1&&!q.photocap)?1:/best seller/i.test(q.badge||'')?2:3;
@@ -405,7 +412,7 @@ async function load(){
   });
   const flagship=products.filter(p=>p.featured).sort((a,b)=>a.featured_rank-b.featured_rank);
   $('featuredGrid').innerHTML=flagship.map(card).join('');
-  $('featured-oem').hidden=!flagship.length;
+  $('best-sellers').hidden=!flagship.length;
   renderHub();
   renderIndustries();
   try{
