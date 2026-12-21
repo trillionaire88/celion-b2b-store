@@ -4,6 +4,54 @@ const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&am
 const money = cents => 'AUD ' + (cents/100).toLocaleString('en-AU',{style:'currency',currency:'AUD'});
 const key = 'celion.trade.v1';
 let products=[], matches=[], shown=0, division='', order=[], timer;
+// The hero SVG also contains a pattern named grid.
+const productGrid = document.querySelector('#catalogue #grid');
+const presets = [1,5,10,25,50];
+const interest = 'CELION Drink — Wholesale / Distributor Expression of Interest';
+const departments = [
+  ['energy','Energy & Power','Batteries, solar, generators, EV charging and off-grid power.',
+    'M14 2 4 14h7l-1 8 10-12h-7Z',
+    'celion-batteries caravan-lithium-au ev-chargers-au solar-inverters-au diesel-generators-au drone-power-au solar-pumps-au'],
+  ['beverages','Beverages & Coffee','Coffee supply, espresso machines and CELION Drink distributor enquiries.',
+    'M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 10h2a3 3 0 0 1 0 6h-2M6 3v3m4-3v3m4-3v3',
+    'coffee-supply-au espresso-machines-au'],
+  ['construction','Construction & Materials','Concrete, stone, cabins, acoustic panels, office pods and shade structures.',
+    'M3 21h18M5 21V4h9v17m0-12h5v12M8 8h3m-3 4h3m-3 4h3',
+    'celion-concrete building-materials-r-us zyl-stone prefab-cabins-au acoustic-panels-au office-pods-au shade-sails-au'],
+  ['electrical','Electrical & Security','Switchgear, commercial lighting, surveillance and access control.',
+    'M12 2 3 6v6q0 6 9 10 9-4 9-10V6ZM8 12l3 3 5-6',
+    'celion-switchgear highbay-led-au security-cctv-au smart-locks-au'],
+  ['hospitality','Hospitality & Water','Refrigeration, commercial kitchens, ice machines, air and water systems.',
+    'M12 2Q4 12 4 15a8 7 0 0 0 16 0Q20 12 12 2ZM8 15q0 3 4 3',
+    'coldroom-panels-au commercial-fridges-au ice-machines-au stainless-kitchens-au dehumidifiers-au ro-water-au water-filtration-au'],
+  ['marine','Marine & Leisure','Marine equipment and hardware, saunas, ice baths and crystal imports.',
+    'M12 8a3 3 0 1 0 0-6 3 3 0 1 0 0 6v14M8 11h8M2 15q2 7 10 7t10-7M2 19v-4h4m12 0h4v4',
+    'argosy-marine-au marine-hardware-au sauna-icebath-au crystal-imports-au']
+];
+const industries = [
+  ['solar-offgrid','Solar & Off-Grid Installers','celion-batteries caravan-lithium-au solar-inverters-au solar-pumps-au diesel-generators-au celion-switchgear ev-chargers-au'],
+  ['caravan-4wd','Caravan, RV & 4WD Outfitters','caravan-lithium-au solar-inverters-au diesel-generators-au water-filtration-au ro-water-au commercial-fridges-au shade-sails-au smart-locks-au'],
+  ['ev-fleet','EV Charging & Fleet Depots','ev-chargers-au celion-batteries celion-switchgear highbay-led-au security-cctv-au smart-locks-au diesel-generators-au'],
+  ['builders-developers','Commercial Builders & Developers','celion-concrete building-materials-r-us zyl-stone prefab-cabins-au acoustic-panels-au office-pods-au shade-sails-au celion-switchgear highbay-led-au smart-locks-au'],
+  ['stone-interiors','Architects, Joiners & Stone Showrooms','zyl-stone acoustic-panels-au office-pods-au building-materials-r-us stainless-kitchens-au highbay-led-au crystal-imports-au'],
+  ['civil-landscaping','Civil, Mining & Landscaping Contractors','celion-concrete building-materials-r-us prefab-cabins-au diesel-generators-au solar-pumps-au highbay-led-au security-cctv-au shade-sails-au'],
+  ['electrical-contractors','Electrical & Security Integrators','celion-switchgear highbay-led-au security-cctv-au smart-locks-au ev-chargers-au celion-batteries solar-inverters-au'],
+  ['hotels-resorts','Hotels, Resorts & Clubs','smart-locks-au commercial-fridges-au ice-machines-au stainless-kitchens-au coffee-supply-au espresso-machines-au sauna-icebath-au shade-sails-au acoustic-panels-au water-filtration-au security-cctv-au'],
+  ['cafes-beverage-dist','Cafes, Roasters & Beverage Distributors','coffee-supply-au espresso-machines-au commercial-fridges-au ice-machines-au water-filtration-au ro-water-au stainless-kitchens-au',true],
+  ['grocery-convenience','Supermarkets, Convenience & Cold-Chain','coldroom-panels-au commercial-fridges-au ice-machines-au coffee-supply-au security-cctv-au highbay-led-au dehumidifiers-au smart-locks-au',true],
+  ['commercial-kitchens','Restaurants, Caterers & Food Factories','stainless-kitchens-au coldroom-panels-au commercial-fridges-au ice-machines-au water-filtration-au ro-water-au dehumidifiers-au espresso-machines-au'],
+  ['marine-boatbuilders','Marine Chandlers, Boatbuilders & Marinas','argosy-marine-au marine-hardware-au caravan-lithium-au solar-inverters-au water-filtration-au ro-water-au diesel-generators-au shade-sails-au'],
+  ['wellness-gyms','Gyms, Bathhouses & Recovery Studios','sauna-icebath-au water-filtration-au ro-water-au dehumidifiers-au acoustic-panels-au smart-locks-au highbay-led-au ice-machines-au crystal-imports-au'],
+  ['agri-remote-drone','Agriculture, Farms & Drone Operators','solar-pumps-au drone-power-au diesel-generators-au celion-batteries solar-inverters-au coldroom-panels-au prefab-cabins-au ro-water-au shade-sails-au'],
+  ['corporate-retail-gifts','Offices, Schools & Gift Retailers','office-pods-au acoustic-panels-au coffee-supply-au espresso-machines-au water-filtration-au smart-locks-au security-cctv-au highbay-led-au crystal-imports-au']
+].map(([id,name,list,drink=false])=>({id,name,slugs:new Set(list.split(' ')),drink}));
+let niche=null;
+const departmentBySlug = new Map();
+for(const [id,,,,slugs] of departments){
+  for(const slug of slugs.split(' ')) departmentBySlug.set(slug,id);
+}
+const departmentOf = slug => departmentBySlug.get(slug) || 'Other';
+let active='', divisions=[];
 const cart = new Map();
 const quantity = n => Math.max(1,Math.min(999999,Math.floor(Number(n))||1));
 const lines = () => Array.from(cart,([p,q])=>({p,q}));
@@ -21,20 +69,20 @@ function card(p){
 }
 function append(size=24){
   const batch=matches.slice(shown,shown+size);
-  $('grid').insertAdjacentHTML('beforeend',batch.map(card).join(''));
+  productGrid.insertAdjacentHTML('beforeend',batch.map(card).join(''));
   shown+=batch.length;
   $('results').textContent=`Showing ${shown} of ${matches.length} products`;
   $('pages').hidden=shown>=matches.length;
-  if(!shown) $('grid').innerHTML='<p>No matching products. <button id="reset">Clear filters</button></p>';
+  if(!shown) productGrid.innerHTML='<p class="empty">No matching products. <button id="reset">Clear filters</button></p>';
 }
 function filter(){
   const words=$('search').value.trim().toLowerCase().split(/\s+/);
-  matches=products.filter(p=>(!division||division===p.division_slug)&&words.every(w=>p.search.includes(w)));
+  matches=products.filter(p=>(!niche||niche.slugs.has(p.division_slug))&&(!active||p.department===active)&&(!division||division===p.division_slug)&&words.every(w=>p.search.includes(w)));
   const sort=$('sort').selectedIndex;
   if(sort===3) matches.sort((a,b)=>a.name.localeCompare(b.name));
   else if(sort) matches.sort((a,b)=>a.cents&&b.cents?(sort===1?1:-1)*(a.cents-b.cents):b.cents-a.cents);
   shown=0;
-  $('grid').replaceChildren();
+  productGrid.replaceChildren();
   append();
 }
 $('search').oninput=()=>{
@@ -44,17 +92,72 @@ $('search').oninput=()=>{
 $('sort').onchange=filter;
 $('more').onclick=()=>append();
 $('all').onclick=()=>append(matches.length);
-$('expand').onclick=()=>{
-  const open=$('filters').classList.toggle('expanded');
-  $('expand').setAttribute('aria-expanded',open);
-  $('expand').textContent=open?'Collapse divisions −':'View all divisions ＋';
-  if(!open) $('filters').querySelector('[aria-pressed=true]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+function renderHub(){
+  const cards=departments.slice();
+  if(divisions.some(d=>d.department==='Other')){
+    cards.push(['Other','Other','Additional commercial divisions.','M4 4h16v16H4ZM4 12h16M12 4v16']);
+  }
+  $('deptGrid').innerHTML=cards.map(([id,title,desc,path])=>{
+    const group=divisions.filter(d=>d.department===id);
+    const count=group.reduce((sum,d)=>sum+d.count,0);
+    return `<button class="dept-card" data-dept="${id}" aria-pressed="false" aria-controls="catalogue">
+      <span class="dept-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${path}"/></svg></span>
+      <span class="dept-title">${escapeHTML(title)}</span>
+      <span class="dept-desc">${escapeHTML(desc)}</span>
+      <span class="dept-meta"><b>${group.length}</b> divisions · <b>${count}</b> products</span>
+      <span class="dept-go">Explore department →</span></button>`;
+  }).join('');
+}
+function renderIndustries(){
+  $('industryGrid').innerHTML=industries.map(item=>{
+    item.group=divisions.filter(d=>item.slugs.has(d.slug));
+    item.count=item.group.reduce((sum,d)=>sum+d.count,0);
+    return `<button data-industry="${item.id}" aria-pressed="false" aria-controls="catalogue">
+      ${escapeHTML(item.name)} <b aria-label="${item.count} products">${item.count}</b></button>`;
+  }).join('');
+}
+$('industryGrid').onclick=e=>{
+  const button=e.target.closest('[data-industry]');
+  if(button) selectRange('',industries.find(item=>item.id===button.dataset.industry));
 };
+$('allIndustries').onclick=()=>selectRange('');
+function selectRange(id,industry=null,scroll=true){
+  niche=industry;
+  for(const button of $('industryGrid').children)
+    button.setAttribute('aria-pressed',button.dataset.industry===niche?.id);
+  $('allIndustries').setAttribute('aria-pressed',!niche&&!id);
+  $('nicheBanner').hidden=!niche;
+  if(niche){
+    $('nicheName').textContent=niche.name;
+    $('nicheRange').textContent=`Full stockist range · ${niche.group.length} divisions · ${niche.count} products`;
+    $('nicheDrink').hidden=!niche.drink;
+  }
+  active=id;
+  division='';
+  if(scroll) $('search').value='';
+  for(const card of $('deptGrid').children) card.setAttribute('aria-pressed',card.dataset.dept===active);
+  $('drinkBanner').hidden=active!=='beverages';
+  const group=niche?niche.group:divisions.filter(d=>d.department===active);
+  const pills=group.map(d=>
+    `<button data-slug="${escapeHTML(d.slug)}" aria-pressed="false">${escapeHTML(d.name)} (${d.count})</button>`).join('');
+  $('filters').innerHTML=`<button data-slug="" aria-pressed="${!active}">All ${niche?group.length:divisions.length} Divisions</button>`+
+    (pills||'<span class="pill-hint">Choose a department above to filter by division.</span>');
+  filter();
+  $('filters').scrollLeft=0;
+  if(scroll) $('catalogue').scrollIntoView();
+}
+$('deptGrid').onclick=e=>{
+  const card=e.target.closest('[data-dept]');
+  if(card) selectRange(card.dataset.dept);
+};
+$('drinkDivisions').onclick=()=>selectRange('beverages');
+document.querySelector('.mast a[href="#catalogue"]').onclick=()=>selectRange('');
 $('filters').onclick=e=>{
   const pill=e.target.closest('button');
   if(!pill)return;
-  division=pill.dataset.slug;
-  for(const b of $('filters').children)b.setAttribute('aria-pressed',b===pill);
+  if(!pill.dataset.slug&&!niche)return selectRange('');
+  division=division===pill.dataset.slug?'':pill.dataset.slug;
+  for(const b of $('filters').children)b.setAttribute('aria-pressed',b.dataset.slug===division&&(!!division||!!niche));
   filter();
 };
 function openPanel(title,html,mode){
@@ -72,7 +175,7 @@ $('panel').onclick=e=>{
   const r=e.target.getBoundingClientRect();
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('panel').close();
 };
-$('grid').onclick=e=>{
+productGrid.onclick=e=>{
   if(e.target.id==='reset'){
     $('search').value='';
     $('filters').firstElementChild.click();
@@ -85,7 +188,7 @@ $('grid').onclick=e=>{
   if(b.dataset.action==='quick')return quote([{p,q:1}]);
   if(b.dataset.action==='add')return add(p,1);
   openPanel('Product details',`${picture(p)}${info(p)}<h2>${escapeHTML(p.name)}</h2>${description(p,true)}
-  <div class="actions"><label>Quantity <select id="units">${[1,5,10,25,50].map(n=>`<option>${n}</option>`).join('')}</select></label><button class="primary" id="include">+ Add to Quote Cart</button></div>`,'detail');
+  <div class="actions"><label>Quantity <select id="units">${presets.map(n=>`<option>${n}</option>`).join('')}</select></label><button class="primary" id="include">+ Add to Quote Cart</button></div>`,'detail');
   $('include').onclick=()=>add(p,+$('units').value);
 };
 function add(p,q){
@@ -107,7 +210,7 @@ function drawer(){
   <div class="actions"><button data-step="-1" aria-label="Decrease quantity">−</button>
   <input aria-label="Quantity for ${escapeHTML(p.sku)}" type="number" min="1" max="999999" value="${q}">
   <button data-step="1" aria-label="Increase quantity">+</button>
-  ${[5,10,25].map(n=>`<button data-set="${n}">${n}x</button>`).join('')}</div>
+  ${presets.map(n=>`<button data-set="${n}">${n}x</button>`).join('')}</div>
   <div class="row"><strong>${p.cents?money(p.cents*q):price(p)}</strong><button data-remove>Remove</button></div></section>`).join('')+
   `<div class="row"><b>Estimated subtotal</b><button id="clear">Clear cart</button></div>
   <div class="price" id="subtotal">${total(rows)}<small>No GST added</small></div>
@@ -141,9 +244,23 @@ $('content').onclick=e=>{
   else updateLine(b);
 };
 $('bulk').onclick=()=>quote(lines());
-function quote(rows){
+$('drinkRfq').onclick=$('drinkBannerRfq').onclick=()=>quote([],true);
+let distributor=false;
+$('nicheRfq').onclick=()=>quote([],false,niche);
+let quoteKey='trade', stockistSubject='';
+const drafts=new Map();
+function quote(rows,isDrink=false,industry=null){
+  const notes=$('request').elements.notes;
+  drafts.set(quoteKey,notes.value);
+  distributor=isDrink;
+  quoteKey=industry?.id||(isDrink?'drink':'trade');
+  stockistSubject=industry?`CELION — ${industry.name} Full Range / Stockist Quote Request`:'';
+  const initial=stockistSubject+(industry?.drink?'\nCELION Drink Pre-Launch EOI — please include distributor details.':'');
+  notes.value=drafts.get(quoteKey)||(distributor?interest:initial);
   order=rows;
-  openPanel('Request a formal quote / invoice',rows.length?`
+  openPanel('Commercial RFQ',distributor?
+  '<p>Register for CELION Drink pre-launch distribution. Include your sales region and expected volumes in Notes.</p>':industry?
+  `<p>Request stockist pricing for all ${industry.count} products across ${industry.group.length} divisions. Include your delivery region and expected volumes in Notes.</p>`:rows.length?`
   <div class="items"><table><thead><tr><th>SKU</th><th>Qty</th><th>Est. unit price</th></tr></thead><tbody>
   ${rows.map(({p,q})=>`<tr><td>${escapeHTML(p.sku)}</td><td>${q}</td><td>${price(p)}</td></tr>`).join('')}
   </tbody></table></div><p>Estimated subtotal · ${total(rows)} · No GST added</p>`:
@@ -153,13 +270,13 @@ function quote(rows){
 }
 function summary(){
   const fields=Array.from($('request').querySelectorAll('label'),l=>l.textContent.trim()+': '+l.firstElementChild.value.trim());
-  const header=['Please provide a CELION trade quote / invoice.','',...fields,'',
+  const header=[distributor?interest:'Please provide a CELION trade quote / invoice.','',...fields,'',
     ...(order.length?['Estimated subtotal: '+total(order)+' (no GST added)','SKU | Quantity | Estimated unit price']:[])];
   const items=order.map(({p,q})=>[p.sku,q,price(p)].join(' | '));
   return [...header,...items].join('\r\n');
 }
 function emailLink(body){
-  return 'mailto:jeremy@everyvoicegroup.com?subject='+encodeURIComponent('CELION | Trade quote / invoice request')+'&body='+encodeURIComponent(body);
+  return 'mailto:jeremy@everyvoicegroup.com?subject='+encodeURIComponent(stockistSubject|| (distributor?interest:'CELION | Trade quote / invoice request'))+'&body='+encodeURIComponent(body);
 }
 function refresh(){
   clearTimeout(timer);
@@ -180,7 +297,7 @@ $('copy').onclick=async()=>{
     $('manual').hidden=false;
     $('manual').value=value;
     $('manual').select();
-    if(!document.execCommand('copy')){$('notice').textContent='Copy the selected summary below.';return}
+    if(!document.execCommand?.('copy')){$('notice').textContent='Copy the selected summary below.';return}
     $('manual').hidden=true;
   }
   $('copy').textContent='Copied!';
@@ -193,16 +310,26 @@ async function load(){
     if(!response.ok)throw Error(file);
     return response.json();
   }));
-  products=data.map((p,id)=>({...p,id,specs:p.specs||[],cents:Math.round(p.price_num*100)||0,
-    search:[p.sku,p.name,p.category,p.division_full_name,p.blurb,...(p.specs||[])].join(' ').toLowerCase()}));
-  $('filters').innerHTML=[{slug:'',name:'All '+categories.length+' Divisions',count:data.length},...categories].map(c=>
-    `<button data-slug="${escapeHTML(c.slug)}" aria-pressed="${!c.slug}">${escapeHTML(c.name)} (${c.count})</button>`).join('');
+  const names=new Map(categories.map(c=>[c.slug,c.name]));
+  const counts=new Map();
+  for(const p of data){
+    const slug=p.division_slug;
+    if(!names.has(slug))names.set(slug,p.category||slug||'Other');
+    counts.set(slug,(counts.get(slug)||0)+1);
+  }
+  divisions=Array.from(names,([slug,name])=>({slug,name,department:departmentOf(slug),count:counts.get(slug)||0}));
+  $('productCount').textContent=data.length;
+  $('divisionCount').textContent=divisions.length;
+  products=data.map((p,id)=>({...p,id,department:departmentOf(p.division_slug),specs:p.specs||[],cents:Math.round(p.price_num*100)||0,
+    search:[p.sku,p.name,p.category,names.get(p.division_slug),p.division_slug,p.division_full_name,p.blurb,...(p.specs||[])].join(' ').toLowerCase()}));
+  renderHub();
+  renderIndustries();
   try{
     const bySku=new Map(products.map(p=>[p.sku,p]));
     for(const [sku,q] of JSON.parse(localStorage.getItem(key)||'[]'))if(bySku.has(sku))cart.set(bySku.get(sku),quantity(q));
   }catch{}
   sync();
-  filter();
+  selectRange(active,null,false);
   $('cart').disabled=$('bulk').disabled=false;
 }
 load().catch(()=>{$('results').innerHTML='Catalogue unavailable. <a href="">Retry</a>'});

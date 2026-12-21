@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CELION — global commercial and wholesale supply across 31 divisions and 677 products. Trade quotes, container and pallet supply, Australia and worldwide.">
 <title>CELION — Global Commercial &amp; Wholesale Supply</title>
 <link rel="stylesheet" href="styles.css">
 <script defer src="app.js"></script>
 </head>
 <body>
-<div class="legal wrap">A registered business name of Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Not registered for GST — no GST added</div>
+<div class="legal wrap">CELION — a registered business name of Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Not registered for GST — no GST added</div>
 <header><div class="wrap bar">
 <a href="#" class="brand"><svg width="40" height="44" viewBox="0 0 40 44" fill="currentColor"><path d="M20 0 39 11 31 16 20 10 9 16v12l11 6 11-6 8 5-19 11L1 33V11Z"/><path d="m20 15 12 7-12 7-6-4v-6Z"/></svg><span>CELION<small>Global B2B Wholesale</small></span></a>
+<nav class="nav" aria-label="Primary">
+<a href="#departments" class="navlink ghost">Departments</a>
+<a href="#industries" class="navlink industry-link">Industries</a>
+<a href="#celion-drink" class="navlink">CELION Drink</a>
+</nav>
 <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="Search catalogue" placeholder="Search products, SKUs, divisions or specs…"></label>
 <button id="cart" disabled><svg viewBox="0 0 24 24"><path d="M1 3h3l3 13h12l3-10H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span>Trade Quote Cart <b id="count">0</b><small id="estimate">Est. AUD $0.00</small></span></button>
 </div></header>
@@ -29,14 +35,61 @@
 <use href="#box" x="12" y="34" color="#425574"/><use href="#box" y="0" x="12" color="#f59e0b"/>
 </svg>
 <div class="intro">Global Commercial &amp; Wholesale Supply</div>
-<h1>677 Wholesale Products<br>Across 31 Commercial Divisions</h1>
+<h1><span id="productCount">677</span> Wholesale Products<br>Across <span id="divisionCount">31</span> Commercial Divisions</h1>
 <div class="actions"><a class="primary" href="#catalogue">Browse Full Catalogue</a><button id="bulk" disabled>Request Bulk Trade Quote</button></div>
 </div></section>
+
+<section id="departments" class="wrap hub" aria-labelledby="hubTitle">
+<div class="section-head">
+<div><p class="eyebrow">Department Hub</p><h2 id="hubTitle">Shop by commercial department</h2></div>
+<p class="lede">Six focused departments, 31 specialist divisions and 677 wholesale products. Choose a department to reveal its divisions and filter the catalogue instantly.</p>
+</div>
+<div id="deptGrid" class="dept-grid" aria-live="polite"></div>
+</section>
+
+<section id="industries" class="wrap hub" aria-labelledby="industryTitle">
+<div class="section-head">
+<div><h2 id="industryTitle">Shop by buyer industry</h2>
+<p>15 buyer industries · Stock the full CELION range in your store or business</p></div>
+<button id="allIndustries" aria-controls="catalogue" aria-pressed="true">All Industries</button>
+</div>
+<div id="industryGrid" role="group" aria-labelledby="industryTitle"></div>
+</section>
+
 <div class="benefits wrap"><span>Direct Container &amp; Pallet Quoting</span><span>Volume Tier Pricing</span><span>Worldwide &amp; AU Delivery</span><span>Zero GST Added</span><span>Stripe Invoice / Formal Quote</span></div>
+
+<section id="celion-drink" class="wrap drink-section" aria-labelledby="drinkTitle">
+<div class="drink-card">
+<div class="drink-copy">
+<p class="eyebrow">Pre-Launch · Wholesale &amp; Distributor EOI</p>
+<h2 id="drinkTitle">CELION Drink — Functional Beverage Range</h2>
+<p class="drink-sub">Pre-Launch · Wholesale &amp; Distributor Expression of Interest</p>
+<p>Commercial trade presentation, distributor catalogue, and OEM sourcing brief ready for Australian and international beverage distributors. Final formulation, RRP, MOQ, shelf-life, and FSANZ/TGA compliance pathway confirmed prior to production — no stock currently on hand and no therapeutic or health claims made.</p>
+<div class="actions"><button class="primary" id="drinkRfq">Register Distributor Interest</button><button id="drinkDivisions">View Drink &amp; Beverage Divisions</button></div>
+</div>
+<div class="drink-facts" aria-label="CELION Drink pre-launch materials">
+<span class="drink-fact">Commercial trade presentation</span>
+<span class="drink-fact">Distributor catalogue</span>
+<span class="drink-fact">OEM sourcing brief</span>
+<span class="drink-fact subtle">Pre-launch EOI only · no stock on hand</span>
+</div>
+</div>
+</section>
+
 <section id="catalogue" class="wrap">
-<div class="row"><h2>Wholesale catalogue</h2><button id="expand" aria-expanded="false" aria-controls="filters">View all divisions ＋</button></div>
+<div class="row cat-top"><h2>Wholesale catalogue</h2><select id="sort" aria-label="Sort products"><option>Featured</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Name A-Z</option></select></div>
+<div id="nicheBanner" class="drink-banner" hidden>
+<div><strong id="nicheName"></strong><p id="nicheRange"></p>
+<p id="nicheDrink" hidden>CELION Drink Pre-Launch EOI — register distributor interest. No stock currently on hand.</p>
+<a href="#industries">Change industry</a></div>
+<button class="primary" id="nicheRfq">Request Full Niche Stockist Quote</button>
+</div>
 <div id="filters"></div>
-<div class="row"><span id="results" role="status">Loading products…</span><select id="sort" aria-label="Sort products"><option>Featured</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Name A-Z</option></select></div>
+<div class="row status-row"><span id="results" role="status">Loading products…</span></div>
+<div id="drinkBanner" class="drink-banner" hidden>
+<div><strong>CELION Drink Pre-Launch EOI</strong><p>Functional beverage range in pre-launch. Wholesale and distributor expressions of interest are open — no stock currently on hand and no therapeutic or health claims made.</p></div>
+<button class="primary" id="drinkBannerRfq">Register Distributor Interest</button>
+</div>
 <div id="grid"></div>
 <div class="actions center" hidden id="pages"><button class="primary" id="more">Load More Products</button><button id="all">Show All</button></div>
 </section>
