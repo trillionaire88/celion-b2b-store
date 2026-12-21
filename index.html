@@ -16,8 +16,9 @@
 <a href="#departments" class="navlink ghost">Departments</a>
 <a href="#industries" class="navlink industry-link">Industries</a>
 <a href="#celion-drink" class="navlink">CELION Drink</a>
+<a href="#enquiries" class="navlink">Enquiries</a>
 </nav>
-<label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="Search catalogue" placeholder="Search products, SKUs, divisions or specs…"></label>
+<label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="Search catalogue" placeholder="Search the catalogue"></label>
 <button id="cart" disabled><svg viewBox="0 0 24 24"><path d="M1 3h3l3 13h12l3-10H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span>Trade Quote Cart <b id="count">0</b><small id="estimate">Est. AUD $0.00</small></span></button>
 </div></header>
 <main>
@@ -43,7 +44,7 @@
 <section id="best-sellers" class="wrap best-sellers" aria-labelledby="featuredTitle">
 <div class="section-head">
 <div><p class="eyebrow">Popular Commercial Range</p><h2 id="featuredTitle">Best Sellers</h2></div>
-<p class="lede">High-demand trade equipment across our core divisions. Click through photos on any card or open an item for full specifications and trade pricing.</p>
+<p class="lede">High-demand trade equipment across our core divisions. Open any item for the full specification and trade price.</p>
 </div>
 <div id="featuredGrid" class="featured-grid" aria-live="polite"></div>
 </section>
@@ -65,7 +66,7 @@
 <div id="industryGrid" role="group" aria-labelledby="industryTitle"></div>
 </section>
 
-<div class="benefits wrap"><span>Direct Container &amp; Pallet Quoting</span><span>Volume Tier Pricing</span><span>Worldwide &amp; AU Delivery</span><span>No GST Added</span><span>Formal Trade Quotes &amp; Invoices</span></div>
+<div class="benefits wrap"><span>Direct Container &amp; Pallet Quoting</span><span>Volume Tier Pricing</span><span>Worldwide &amp; AU Delivery</span><span>Quote before you pay</span><span>Formal Trade Quotes &amp; Invoices</span></div>
 
 <section id="celion-drink" class="wrap drink-section" aria-labelledby="drinkTitle">
 <div class="drink-card">
@@ -102,14 +103,33 @@
 <div id="grid"></div>
 <div class="actions center" hidden id="pages"><button class="primary" id="more">Load More Products</button><button id="all">Show All</button></div>
 </section>
+<section id="enquiries" class="wrap enquiries" aria-labelledby="enqTitle">
+<div class="enq-card">
+<div class="enq-copy">
+<p class="eyebrow">Trade Enquiries</p>
+<h2 id="enqTitle">Talk to CELION about your next order</h2>
+<p>Quotes, container and pallet supply, stockist pricing and distributor enquiries. Send your details and we will reply by email. The contact address is in the page footer.</p>
+</div>
+<form id="enqForm" class="enq-form" novalidate>
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Company<input name="company" autocomplete="organization" required></label>
+<label class="enq-wide">Email<input name="email" type="email" autocomplete="email" required></label>
+<label class="enq-wide">Message / Product Interest<textarea name="message" rows="4" required placeholder="Products, quantities, delivery location"></textarea></label>
+<p id="enqNotice" class="enq-status" role="status" aria-live="polite"></p>
+<div class="actions"><button class="primary" type="submit">Send Enquiry</button><button type="button" id="enqCopy">Copy Enquiry</button></div>
+<textarea hidden readonly id="enqManual" aria-label="Enquiry text"></textarea>
+</form>
+</div>
+</section>
+
 </main>
-<footer><div class="wrap">CELION — a registered business name of Every Voice Pty Ltd (ABN 37 696 098 218, ACN 696 098 218) · Brisbane, QLD, Australia · Global &amp; Australian B2B Supply · <a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a> · <a href="tel:+61439303839">0439 303 839</a> · Not registered for GST — no GST added.</div></footer>
+<footer><div class="wrap">CELION — a registered business name of Every Voice Pty Ltd (ABN 37 696 098 218, ACN 696 098 218) · Brisbane, QLD, Australia · Global &amp; Australian B2B Supply · <a href="mailto:admin@everyvoicegroup.com">admin@everyvoicegroup.com</a> · Not registered for GST — no GST added.</div></footer>
 <dialog id="panel" aria-labelledby="heading"><div class="row top"><h2 id="heading"></h2><button aria-label="Close" id="close">×</button></div><div id="content"></div>
 <form hidden id="request">
-<label>Company Name<input name="company" autocomplete="organization"></label>
+<label>Company Name<input name="company" autocomplete="organization" required></label>
 <label>ABN / Tax ID<input name="tax"></label>
-<label>Contact Name<input name="contact" autocomplete="name"></label>
-<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label>Contact Name<input name="contact" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
 <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
 <label>Delivery City &amp; Country<input name="delivery"></label>
 <label>Notes<textarea name="notes" rows="3" placeholder="Products, quantities, delivery requirements or invoice details"></textarea></label>

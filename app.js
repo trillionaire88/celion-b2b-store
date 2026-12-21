@@ -72,20 +72,21 @@ function galleryOf(p){
 }
 const viewLabel = (g,i) => g[i].label&&g[i].label!=='Studio view'?g[i].label:(DEFAULT_VIEWS[i]||'Product view');
 const wrap = (i,n) => ((i%n)+n)%n;
-// Legacy third-party brand codes that must never appear in buyer-facing SKUs.
-const LEGACY_BRAND_SKU = /REDARC|SKOPE|SUNGROW|BREMA|EUFY|GARMIN|LOCKLY|YALE|PYLON|HELLA|HOSH|ICOM|JABSCO|LEWMAR|MUIR|ROCNA|MATRICE|MAVIC|AGRAS|OCULAR|EVBOX|DRIEAZ|ORION|TIMELY|PAVEMENT|KIVA|ARIGA|ZUA|ITV/;
-// Buyer-facing SKU: clean CELION/house codes are kept; legacy brand codes become CL-<id+1001>.
+// Only house SKU families are shown to buyers as-is. Every other code (supplier model numbers,
+// legacy brand prefixes, manufacturer part codes) is replaced with a clean CL-<id+1001> code.
+const HOUSE_SKU = /^(CL|CELION|SC|ACOUST|OFFICE|DIESEL|CI|IV|FL|PF|OB|MP|QC)-[A-Z0-9]+(-[A-Z0-9]+)*$/;
+const LEGACY_BRAND_SKU = /REDARC|SKOPE|SUNGROW|BREMA|EUFY|GARMIN|LOCKLY|YALE|PYLON|HELLA|HOSH|ICOM|JABSCO|LEWMAR|MUIR|ROCNA|MATRICE|MAVIC|AGRAS|OCULAR|EVBOX|DRIEAZ|ORION|TIMELY|PAVEMENT|KIVA|ARIGA|ZUA|ITV|DAVEY|SEABOB|RAYMARINE|SIMRAD|LOWRANCE|BENY/;
 // p.sku itself is untouched (it is still used for cart storage keys).
 const displaySku = p => {
   const sku = String(p.sku ?? '');
-  return LEGACY_BRAND_SKU.test(sku) ? 'CL-' + String(p.id + 1001) : sku;
+  return HOUSE_SKU.test(sku) && !LEGACY_BRAND_SKU.test(sku) ? sku : 'CL-' + String(p.id + 1001);
 };
 const info = p => `<div class="tags"><code>${escapeHTML(displaySku(p))}</code><span>${escapeHTML(p.category)}</span></div>`;
 const description = (p,full=false) => `<p>${escapeHTML(p.blurb)}</p><ul>${p.specs.slice(0,full?undefined:3).map(s=>`<li>${escapeHTML(s)}</li>`).join('')}</ul>
-<div class="price">Est. ${price(p)}<small>No GST added</small></div>`;
+<div class="price">Est. ${price(p)}<small>Confirmed on your quote</small></div>`;
 function card(p){
   const g=p.gallery, multi=g.length>1;
-  return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}"><figure><img loading="lazy" src="${escapeHTML(g[0].src)}" alt="${escapeHTML(p.name)}">${p.photocap?'<figcaption>Indicative visual</figcaption>':''}</figure></button>`+
+  return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}"><figure><img loading="lazy" src="${escapeHTML(g[0].src)}" alt="${escapeHTML(p.name)}"></figure></button>`+
   (multi?`<button class="slide prev" data-slide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-slide="1" aria-label="Next photo">›</button><span class="counter" aria-live="polite">1 / ${g.length}</span><div class="dots">${g.map((_,i)=>`<button data-slide-to="${i}" aria-label="Show photo ${i+1} of ${g.length}" aria-current="${i===0}"></button>`).join('')}</div>`:'')+`</div>
   <div class="body">${info(p)}<h3><button data-action="view">${escapeHTML(p.name)}</button></h3>${description(p)}
   <div class="actions"><button class="primary" data-action="add">+ Add to Quote Cart</button><button data-action="quick">Quick Quote</button></div></div></article>`;
@@ -98,7 +99,8 @@ function setCardSlide(art,p,i){
   const img=art.querySelector('.photo img');
   img.src=g[i].src;
   img.alt=`${p.name} — ${viewLabel(g,i)}`;
-  art.querySelector('.counter').textContent=`${i+1} / ${g.length}`;
+  const counter=art.querySelector('.counter');
+  if(counter)counter.textContent=`${i+1} / ${g.length}`;
   art.querySelectorAll('.dots button').forEach((d,k)=>d.setAttribute('aria-current',k===i));
 }
 function append(size=24){
@@ -120,10 +122,8 @@ function filter(){
   productGrid.replaceChildren();
   append();
 }
-$('search').oninput=()=>{
-  filter();
-  $('catalogue').scrollIntoView();
-};
+$('search').oninput=()=>filter();
+$('search').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('catalogue').scrollIntoView();}});
 $('sort').onchange=filter;
 $('more').onclick=()=>append();
 $('all').onclick=()=>append(matches.length);
@@ -175,7 +175,8 @@ function selectRange(id,industry=null,scroll=true){
   const group=niche?niche.group:divisions.filter(d=>d.department===active);
   const pills=group.map(d=>
     `<button data-slug="${escapeHTML(d.slug)}" aria-pressed="false">${escapeHTML(d.name)} (${d.count})</button>`).join('');
-  $('filters').innerHTML=`<button data-slug="" aria-pressed="${!active}">All ${niche?group.length:divisions.length} Divisions</button>`+
+  const scopeLabel=niche?'All in this industry':active?'All in this department':`All ${divisions.length} divisions`;
+  $('filters').innerHTML=`<button data-slug="" aria-pressed="${!division}">${scopeLabel}</button>`+
     (pills||'<span class="pill-hint">Choose a department above to filter by division.</span>');
   filter();
   $('filters').scrollLeft=0;
@@ -190,9 +191,15 @@ document.querySelector('.mast a[href="#catalogue"]').onclick=()=>selectRange('')
 $('filters').onclick=e=>{
   const pill=e.target.closest('button');
   if(!pill)return;
-  if(!pill.dataset.slug&&!niche)return selectRange('');
+  if(!pill.dataset.slug){
+    division='';
+    if(!niche&&!active)return selectRange('');
+    for(const b of $('filters').children)if(b.dataset)b.setAttribute('aria-pressed',!b.dataset.slug);
+    filter();
+    return;
+  }
   division=division===pill.dataset.slug?'':pill.dataset.slug;
-  for(const b of $('filters').children)b.setAttribute('aria-pressed',b.dataset.slug===division&&(!!division||!!niche));
+  for(const b of $('filters').children)if(b.tagName==='BUTTON')b.setAttribute('aria-pressed',(b.dataset.slug||'')===division);
   filter();
 };
 let detail=null;
@@ -217,7 +224,7 @@ function viewer(p,i){
   const g=p.gallery, n=g.length, multi=n>1;
   return `<div class="viewer"><div class="vmain"><img id="vimg" src="${escapeHTML(g[i].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`+
   (multi?`<button class="slide prev" data-vslide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-vslide="1" aria-label="Next photo">›</button><span class="counter" id="vcount" aria-live="polite">${i+1} / ${n}</span>`:'')+
-  `${p.photocap?'<span class="indicative">Indicative visual</span>':''}</div>
+  `${p.photocap?'<span class="indicative">Studio photo</span>':''}</div>
   <p class="vcap" id="vcap">${escapeHTML(viewLabel(g,i))}</p>`+
   (multi?`<div class="thumbs" role="group" aria-label="Product photos">${g.map((x,k)=>`<button data-vthumb="${k}" aria-label="Photo ${k+1}: ${escapeHTML(viewLabel(g,k))}" aria-current="${k===i}"><img loading="lazy" src="${escapeHTML(x.src)}" alt=""></button>`).join('')}</div>`:'')+`</div>`;
 }
@@ -292,7 +299,7 @@ function drawer(){
   ${presets.map(n=>`<button data-set="${n}">${n}x</button>`).join('')}</div>
   <div class="row"><strong>${p.cents?money(p.cents*q):price(p)}</strong><button data-remove>Remove</button></div></section>`).join('')+
   `<div class="row"><b>Estimated subtotal</b><button id="clear">Clear cart</button></div>
-  <div class="price" id="subtotal">${total(rows)}<small>No GST added</small></div>
+  <div class="price" id="subtotal">${total(rows)}<small>Confirmed on your quote</small></div>
   <button class="primary" id="formal">Request Formal Quote / Invoice</button>`:
   '<p>Your cart is empty.</p><button id="browse">Browse Full Catalogue</button>','drawer');
 }
@@ -344,7 +351,7 @@ function quote(rows,isDrink=false,industry=null){
   `<p>Request stockist pricing for all ${industry.count} products across ${industry.group.length} divisions. Include your delivery region and expected volumes in Notes.</p>`:rows.length?`
   <div class="items"><table><thead><tr><th>SKU</th><th>Qty</th><th>Est. unit price</th></tr></thead><tbody>
   ${rows.map(({p,q})=>`<tr><td>${escapeHTML(displaySku(p))}</td><td>${q}</td><td>${price(p)}</td></tr>`).join('')}
-  </tbody></table></div><p>Estimated subtotal · ${total(rows)} · No GST added</p>`:
+  </tbody></table></div><p>Estimated subtotal · ${total(rows)} · confirmed on your quote</p>`:
   '<p>Describe the products and quantities you need in Notes.</p>','quote');
   $('manual').hidden=true;
   refresh();
@@ -352,12 +359,12 @@ function quote(rows,isDrink=false,industry=null){
 function summary(){
   const fields=Array.from($('request').querySelectorAll('label'),l=>l.textContent.trim()+': '+l.firstElementChild.value.trim());
   const header=[distributor?interest:'Please provide a CELION trade quote / invoice.','',...fields,'',
-    ...(order.length?['Estimated subtotal: '+total(order)+' (no GST added)','SKU | Quantity | Estimated unit price']:[])];
+    ...(order.length?['Estimated subtotal: '+total(order),'SKU | Quantity | Estimated unit price']:[])];
   const items=order.map(({p,q})=>[displaySku(p),q,price(p)].join(' | '));
   return [...header,...items].join('\r\n');
 }
 function emailLink(body){
-  return 'mailto:jeremy@everyvoicegroup.com?subject='+encodeURIComponent(stockistSubject|| (distributor?interest:'CELION | Trade quote / invoice request'))+'&body='+encodeURIComponent(body);
+  return 'mailto:admin@everyvoicegroup.com?subject='+encodeURIComponent(stockistSubject|| (distributor?interest:'CELION | Trade quote / invoice request'))+'&body='+encodeURIComponent(body);
 }
 function refresh(){
   clearTimeout(timer);
@@ -424,3 +431,44 @@ async function load(){
   $('cart').disabled=$('bulk').disabled=false;
 }
 load().catch(()=>{$('results').innerHTML='Catalogue unavailable. <a href="">Retry</a>'});
+
+// Trade Enquiries form: validate, then open the visitor's email app. The address is the one in the footer.
+(()=>{
+  const form=$('enqForm');
+  if(!form)return;
+  const to='admin@everyvoicegroup.com', status=$('enqNotice'), box=$('enqManual');
+  let t;
+  const read=()=>Object.fromEntries(['name','company','email','message'].map(k=>[k,form.elements[k].value.trim()]));
+  const text=d=>['To: '+to,'Subject: CELION | Trade enquiry — '+d.company,'','Name: '+d.name,'Company: '+d.company,'Email: '+d.email,'','Message / Product Interest:',d.message].join('\r\n');
+  const check=()=>{
+    const d=read();
+    const bad=['name','company','email','message'].find(k=>!d[k]);
+    if(bad){form.elements[bad].focus();status.textContent='Please fill in all fields.';return null}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)){form.elements.email.focus();status.textContent='Please enter a valid email address.';return null}
+    return d;
+  };
+  form.onsubmit=e=>{
+    e.preventDefault();
+    const d=check();
+    if(!d)return;
+    const body=['Name: '+d.name,'Company: '+d.company,'Email: '+d.email,'','Message / Product Interest:',d.message].join('\r\n');
+    const link='mailto:'+to+'?subject='+encodeURIComponent('CELION | Trade enquiry — '+d.company)+'&body='+encodeURIComponent(body);
+    status.textContent=link.length>1800?'Long message: use Copy Enquiry and paste it into an email to the address in the footer.':'Opening your email app. No mail app? Use Copy Enquiry and send it to the address in the footer.';
+    if(link.length<=1800)location.href=link;
+  };
+  $('enqCopy').onclick=async()=>{
+    const d=check();
+    if(!d)return;
+    const value=text(d);
+    try{await navigator.clipboard.writeText(value)}
+    catch{
+      box.hidden=false;box.value=value;box.select();
+      if(!document.execCommand?.('copy')){status.textContent='Copy the selected text and email it to the address in the footer.';return}
+      box.hidden=true;
+    }
+    $('enqCopy').textContent='Copied!';
+    status.textContent='Enquiry copied. Paste it into an email to the address in the footer.';
+    clearTimeout(t);
+    t=setTimeout(()=>{$('enqCopy').textContent='Copy Enquiry'},2500);
+  };
+})();
