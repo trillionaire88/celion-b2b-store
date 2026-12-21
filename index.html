@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CELION — Global Commercial &amp; Wholesale Supply</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="legal wrap">A registered business name of Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Not registered for GST — no GST added</div>
+<header><div class="wrap bar">
+<a href="#" class="brand"><svg width="40" height="44" viewBox="0 0 40 44" fill="currentColor"><path d="M20 0 39 11 31 16 20 10 9 16v12l11 6 11-6 8 5-19 11L1 33V11Z"/><path d="m20 15 12 7-12 7-6-4v-6Z"/></svg><span>CELION<small>Global B2B Wholesale</small></span></a>
+<label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="Search catalogue" placeholder="Search products, SKUs, divisions or specs…"></label>
+<button id="cart" disabled><svg viewBox="0 0 24 24"><path d="M1 3h3l3 13h12l3-10H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span>Trade Quote Cart <b id="count">0</b><small id="estimate">Est. AUD $0.00</small></span></button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap mast">
+<svg class="freight" viewBox="0 0 480 300" aria-hidden="true">
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#34435b" stroke-width=".8"/></pattern>
+<pattern id="rib" width="16" height="130" patternUnits="userSpaceOnUse"><path fill="#000" opacity=".22" d="M2 6h9v118H2z"/><path stroke="white" opacity=".35" d="M11 6v118"/></pattern>
+<g id="box"><path d="M0 80 289 10 458 53 168 129Z" fill="#fff" opacity=".32"/><path d="M0 80 289 10 458 53 168 129Z" fill="currentColor"/>
+<path d="M0 80 289 10 458 53 168 129Z" fill="white" opacity=".23"/>
+<g transform="matrix(1 -.262 0 1 168 129)"><rect width="290" height="130" fill="currentColor"/><rect width="290" height="130" fill="url(#rib)"/><text x="45" y="82" fill="#09111f" font-family="system-ui" font-weight="950" font-size="48" letter-spacing="3">CELION</text></g>
+<g transform="matrix(1 .292 0 1 0 80)"><rect width="168" height="130" fill="currentColor"/><rect width="168" height="130" opacity=".38"/><path d="M6 6H162V124H6Z M84 6V124 M25 4V126 M64 4V126 M104 4V126 M143 4V126 M14 90H37 M53 90H75 M93 90H115 M132 90H155" fill="none" stroke="#101827" stroke-width="4"/><path stroke="#e2e8f0" stroke-width="2" d="M26 4V126 M65 4V126 M105 4V126 M144 4V126"/></g></g>
+</defs>
+<rect width="480" height="300" fill="url(#grid)"/>
+<use href="#box" x="12" y="34" color="#425574"/><use href="#box" y="0" x="12" color="#f59e0b"/>
+</svg>
+<div class="intro">Global Commercial &amp; Wholesale Supply</div>
+<h1>677 Wholesale Products<br>Across 31 Commercial Divisions</h1>
+<div class="actions"><a class="primary" href="#catalogue">Browse Full Catalogue</a><button id="bulk" disabled>Request Bulk Trade Quote</button></div>
+</div></section>
+<div class="benefits wrap"><span>Direct Container &amp; Pallet Quoting</span><span>Volume Tier Pricing</span><span>Worldwide &amp; AU Delivery</span><span>Zero GST Added</span><span>Stripe Invoice / Formal Quote</span></div>
+<section id="catalogue" class="wrap">
+<div class="row"><h2>Wholesale catalogue</h2><button id="expand" aria-expanded="false" aria-controls="filters">View all divisions ＋</button></div>
+<div id="filters"></div>
+<div class="row"><span id="results" role="status">Loading products…</span><select id="sort" aria-label="Sort products"><option>Featured</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Name A-Z</option></select></div>
+<div id="grid"></div>
+<div class="actions center" hidden id="pages"><button class="primary" id="more">Load More Products</button><button id="all">Show All</button></div>
+</section>
+</main>
+<footer><div class="wrap">CELION — a registered business name of Every Voice Pty Ltd (ABN 37 696 098 218, ACN 696 098 218) · Brisbane, QLD, Australia · Global &amp; Australian B2B Supply · <a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a> · <a href="tel:+61439303839">0439 303 839</a> · Not registered for GST — no GST added.</div></footer>
+<dialog id="panel" aria-labelledby="heading"><div class="row top"><h2 id="heading"></h2><button aria-label="Close" id="close">×</button></div><div id="content"></div>
+<form hidden id="request">
+<label>Company Name<input name="company" autocomplete="organization"></label>
+<label>ABN / Tax ID<input name="tax"></label>
+<label>Contact Name<input name="contact" autocomplete="name"></label>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Delivery City &amp; Country<input name="delivery"></label>
+<label>Notes<textarea name="notes" rows="3" placeholder="Products, quantities, delivery requirements or invoice details"></textarea></label>
+<p id="notice" role="status"></p>
+<div class="actions"><button class="primary">Email Quote Request</button><button type="button" id="copy">Copy Quote Summary</button></div>
+<textarea hidden readonly id="manual" aria-label="Quote summary"></textarea>
+</form></dialog>
+</body></html>
