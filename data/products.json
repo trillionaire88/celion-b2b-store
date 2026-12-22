@@ -3971,28 +3971,12 @@
     "price_num": 32.4,
     "badge": "",
     "img": "img/products/celion-concrete/CL-SS-PSM-180100.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/celion-concrete/CL-SS-PSM-180100.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/celion-concrete/CL-SS-PSM-180100-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/celion-concrete/CL-SS-PSM-180100-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/celion-concrete/CL-SS-PSM-180100-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/celion-concrete/CL-SS-PSM-180100-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
