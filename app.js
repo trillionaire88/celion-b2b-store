@@ -369,7 +369,7 @@ function summary(){
   return [...header,...items].join('\r\n');
 }
 function emailLink(body){
-  return 'mailto:office@everyvoicegroup.com?subject='+encodeURIComponent(stockistSubject|| (distributor?interest:'CELION | Trade quote / invoice request'))+'&body='+encodeURIComponent(body);
+  return 'mailto:jeremy@everyvoicegroup.com?subject='+encodeURIComponent(stockistSubject|| (distributor?interest:'CELION | Trade quote / invoice request'))+'&body='+encodeURIComponent(body);
 }
 function refresh(){
   clearTimeout(timer);
@@ -441,7 +441,7 @@ load().catch(()=>{$('results').innerHTML='Catalogue unavailable. <a href="">Retr
 (()=>{
   const form=$('enqForm');
   if(!form)return;
-  const to='office@everyvoicegroup.com', status=$('enqNotice'), box=$('enqManual');
+  const to='jeremy@everyvoicegroup.com', status=$('enqNotice'), box=$('enqManual');
   let t;
   const read=()=>Object.fromEntries(['name','company','email','message'].map(k=>[k,form.elements[k].value.trim()]));
   const text=d=>['To: '+to,'Subject: CELION | Trade enquiry — '+d.company,'','Name: '+d.name,'Company: '+d.company,'Email: '+d.email,'','Message / Product Interest:',d.message].join('\r\n');
