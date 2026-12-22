@@ -203,6 +203,9 @@ input,textarea{font-size:16px}
 .featured-grid article{max-width:none}
 
 /* Photo carousel (cards + detail dialog) */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#e7edf5}
+.pair img{aspect-ratio:1;object-fit:cover;width:100%;height:100%}
+.vmain .pair img{max-height:36vh}
 .photo-wrap{position:relative;background:#fff}
 .photo-wrap .photo{display:block;width:100%}
 .slide{position:absolute;top:50%;transform:translateY(-50%);z-index:2;display:grid;place-items:center;width:34px;min-width:34px;height:34px;padding:0 0 3px;border-radius:50%;border:1px solid rgba(245,158,11,.55);background:rgba(7,11,20,.78);color:var(--gold-hi);font-size:22px;line-height:1;opacity:.92}

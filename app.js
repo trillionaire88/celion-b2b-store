@@ -86,8 +86,10 @@ const description = (p,full=false) => `<p>${escapeHTML(p.blurb)}</p><ul>${p.spec
 <div class="price">Est. ${price(p)}<small>Confirmed on your quote</small></div>`;
 function card(p){
   const g=p.gallery, multi=g.length>1;
-  return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}"><figure><img loading="lazy" src="${escapeHTML(g[0].src)}" alt="${escapeHTML(p.name)}"></figure></button>`+
-  (multi?`<button class="slide prev" data-slide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-slide="1" aria-label="Next photo">›</button><span class="counter" aria-live="polite">1 / ${g.length}</span><div class="dots">${g.map((_,i)=>`<button data-slide-to="${i}" aria-label="Show photo ${i+1} of ${g.length}" aria-current="${i===0}"></button>`).join('')}</div>`:'')+`</div>
+  const shots=g.slice(0,2).map((x,i)=>`<img loading="lazy" src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`).join('');
+  const figure=multi?`<figure class="pair">${shots}</figure>`:`<figure>${shots}</figure>`;
+  return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}">${figure}</button>`+
+  (g.length>2?`<button class="slide prev" data-slide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-slide="1" aria-label="Next photo">›</button><span class="counter" aria-live="polite">1 / ${g.length}</span><div class="dots">${g.map((_,i)=>`<button data-slide-to="${i}" aria-label="Show photo ${i+1} of ${g.length}" aria-current="${i===0}"></button>`).join('')}</div>`:'')+`</div>
   <div class="body">${info(p)}<h3><button data-action="view">${escapeHTML(p.name)}</button></h3>${description(p)}
   <div class="actions"><button class="primary" data-action="add">+ Add to Quote Cart</button><button data-action="quick">Quick Quote</button></div></div></article>`;
 }
@@ -222,8 +224,11 @@ $('panel').onclick=e=>{
 };
 function viewer(p,i){
   const g=p.gallery, n=g.length, multi=n>1;
-  return `<div class="viewer"><div class="vmain"><img id="vimg" src="${escapeHTML(g[i].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`+
-  (multi?`<button class="slide prev" data-vslide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-vslide="1" aria-label="Next photo">›</button><span class="counter" id="vcount" aria-live="polite">${i+1} / ${n}</span>`:'')+
+  const pics=multi
+    ? `<div class="pair">${g.slice(0,2).map((x,k)=>`<img ${k===0?'id="vimg"':''} src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,k))}">`).join('')}</div>`
+    : `<img id="vimg" src="${escapeHTML(g[i].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`;
+  return `<div class="viewer"><div class="vmain">${pics}`+
+  (g.length>2?`<button class="slide prev" data-vslide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-vslide="1" aria-label="Next photo">›</button><span class="counter" id="vcount" aria-live="polite">${i+1} / ${n}</span>`:'')+
   `${p.photocap?'<span class="indicative">Studio photo</span>':''}</div>
   <p class="vcap" id="vcap">${escapeHTML(viewLabel(g,i))}</p>`+
   (multi?`<div class="thumbs" role="group" aria-label="Product photos">${g.map((x,k)=>`<button data-vthumb="${k}" aria-label="Photo ${k+1}: ${escapeHTML(viewLabel(g,k))}" aria-current="${k===i}"><img loading="lazy" src="${escapeHTML(x.src)}" alt=""></button>`).join('')}</div>`:'')+`</div>`;
@@ -364,7 +369,7 @@ function summary(){
   return [...header,...items].join('\r\n');
 }
 function emailLink(body){
-  return 'mailto:admin@everyvoicegroup.com?subject='+encodeURIComponent(stockistSubject|| (distributor?interest:'CELION | Trade quote / invoice request'))+'&body='+encodeURIComponent(body);
+  return 'mailto:office@everyvoicegroup.com?subject='+encodeURIComponent(stockistSubject|| (distributor?interest:'CELION | Trade quote / invoice request'))+'&body='+encodeURIComponent(body);
 }
 function refresh(){
   clearTimeout(timer);
@@ -436,7 +441,7 @@ load().catch(()=>{$('results').innerHTML='Catalogue unavailable. <a href="">Retr
 (()=>{
   const form=$('enqForm');
   if(!form)return;
-  const to='admin@everyvoicegroup.com', status=$('enqNotice'), box=$('enqManual');
+  const to='office@everyvoicegroup.com', status=$('enqNotice'), box=$('enqManual');
   let t;
   const read=()=>Object.fromEntries(['name','company','email','message'].map(k=>[k,form.elements[k].value.trim()]));
   const text=d=>['To: '+to,'Subject: CELION | Trade enquiry — '+d.company,'','Name: '+d.name,'Company: '+d.company,'Email: '+d.email,'','Message / Product Interest:',d.message].join('\r\n');
