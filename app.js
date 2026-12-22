@@ -60,15 +60,18 @@ const total = rows => money(rows.reduce((sum,{p,q})=>sum+p.cents*q,0)) +
 const price = p => p.cents ? money(p.cents) : 'On request';
 const DEFAULT_VIEWS = ['Front studio view','Angle & detail view','Commercial application'];
 // Accepts {src,label} objects or plain string paths; de-duplicates and falls back to the single studio photo.
+const rootPath = src => /^(?:[a-z]+:)?\/\//i.test(src) || src.startsWith('/') ? src : '/' + src;
 function galleryOf(p){
   const out=[], seen=new Set();
   for(const item of Array.isArray(p.images)?p.images:[]){
-    const src=typeof item==='string'?item:item&&item.src;
-    if(!src||seen.has(src))continue;
+    const raw=typeof item==='string'?item:item&&item.src;
+    if(!raw)continue;
+    const src=rootPath(raw);
+    if(seen.has(src))continue;
     seen.add(src);
     out.push({src,label:typeof item==='string'?'':String(item.label||'')});
   }
-  return out.length?out:[{src:p.img,label:'Studio view'}];
+  return out.length?out:[{src:p.img?rootPath(p.img):'',label:'Studio view'}];
 }
 const viewLabel = (g,i) => g[i].label&&g[i].label!=='Studio view'?g[i].label:(DEFAULT_VIEWS[i]||'Product view');
 const wrap = (i,n) => ((i%n)+n)%n;
@@ -399,7 +402,7 @@ $('copy').onclick=async()=>{
 };
 async function load(){
   const [data,categories]=await Promise.all(['products','categories'].map(async file=>{
-    const response=await fetch('data/'+file+'.json');
+    const response=await fetch('/data/'+file+'.json');
     if(!response.ok)throw Error(file);
     return response.json();
   }));
