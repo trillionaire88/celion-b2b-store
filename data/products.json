@@ -1673,29 +1673,13 @@
     "price_note": "AUD · trade rate",
     "price_num": 184.8,
     "badge": "",
-    "img": "img/products/building-materials-r-us/flagship.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/building-materials-r-us/IND-2400-1200-600.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/building-materials-r-us/flagship.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/IND-2400-1200-600-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/building-materials-r-us/IND-2400-1200-600-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/building-materials-r-us/IND-2400-1200-600-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/IND-2400-1200-600-use.jpg",
-        "label": "In use"
+        "src": "img/products/building-materials-r-us/IND-2400-1200-600.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -1713,29 +1697,13 @@
     "price_note": "AUD · trade rate",
     "price_num": 189.2,
     "badge": "",
-    "img": "img/products/building-materials-r-us/flagship.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/building-materials-r-us/CNW-2400-1200-600.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/building-materials-r-us/flagship.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNW-2400-1200-600-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNW-2400-1200-600-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNW-2400-1200-600-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNW-2400-1200-600-use.jpg",
-        "label": "In use"
+        "src": "img/products/building-materials-r-us/CNW-2400-1200-600.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -1753,29 +1721,13 @@
     "price_note": "AUD · trade rate",
     "price_num": 203.5,
     "badge": "",
-    "img": "img/products/building-materials-r-us/flagship.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/building-materials-r-us/CNS-2400-1200-600.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/building-materials-r-us/flagship.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNS-2400-1200-600-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNS-2400-1200-600-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNS-2400-1200-600-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CNS-2400-1200-600-use.jpg",
-        "label": "In use"
+        "src": "img/products/building-materials-r-us/CNS-2400-1200-600.jpg",
+        "label": "Front studio view"
       }
     ]
   },
