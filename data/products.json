@@ -1832,6 +1832,14 @@
       {
         "src": "img/products/building-materials-r-us/IND-2400-1200-600-side.jpg",
         "label": "Other side"
+      },
+      {
+        "src": "img/products/building-materials-r-us/IND-2400-1200-600-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/building-materials-r-us/IND-2400-1200-600-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -1860,6 +1868,18 @@
       {
         "src": "img/products/building-materials-r-us/CNW-2400-1200-600-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CNW-2400-1200-600-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CNW-2400-1200-600-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CNW-2400-1200-600-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -1888,6 +1908,18 @@
       {
         "src": "img/products/building-materials-r-us/CNS-2400-1200-600-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CNS-2400-1200-600-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CNS-2400-1200-600-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CNS-2400-1200-600-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -1916,6 +1948,18 @@
       {
         "src": "img/products/building-materials-r-us/CELION-SLAB-CTN-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CELION-SLAB-CTN-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CELION-SLAB-CTN-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CELION-SLAB-CTN-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -1944,6 +1988,18 @@
       {
         "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -1974,6 +2030,18 @@
       {
         "src": "img/products/caravan-lithium-au/OB-DCDC-50-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-DCDC-50-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-DCDC-50-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-DCDC-50-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -2004,6 +2072,18 @@
       {
         "src": "img/products/caravan-lithium-au/OB-INV-2000-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-INV-2000-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-INV-2000-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-INV-2000-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -2034,6 +2114,14 @@
       {
         "src": "img/products/caravan-lithium-au/OB-SOLAR-200-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-SOLAR-200-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-SOLAR-200-side.jpg",
+        "label": "Other side"
       }
     ]
   },
