@@ -86,7 +86,7 @@ const description = (p,full=false) => `<p>${escapeHTML(p.blurb)}</p><ul>${p.spec
 <div class="price">Est. ${price(p)}<small>Confirmed on your quote</small></div>`;
 function card(p){
   const g=p.gallery, multi=g.length>1;
-  const shots=g.slice(0,2).map((x,i)=>`<img loading="lazy" src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`).join('');
+  const shots=g.map((x,i)=>`<img loading="lazy" src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`).join('');
   const figure=multi?`<figure class="pair">${shots}</figure>`:`<figure>${shots}</figure>`;
   return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}">${figure}</button>`+
   (g.length>2?`<button class="slide prev" data-slide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-slide="1" aria-label="Next photo">›</button><span class="counter" aria-live="polite">1 / ${g.length}</span><div class="dots">${g.map((_,i)=>`<button data-slide-to="${i}" aria-label="Show photo ${i+1} of ${g.length}" aria-current="${i===0}"></button>`).join('')}</div>`:'')+`</div>
@@ -225,7 +225,7 @@ $('panel').onclick=e=>{
 function viewer(p,i){
   const g=p.gallery, n=g.length, multi=n>1;
   const pics=multi
-    ? `<div class="pair">${g.slice(0,2).map((x,k)=>`<img ${k===0?'id="vimg"':''} src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,k))}">`).join('')}</div>`
+    ? `<div class="pair">${g.map((x,k)=>`<img ${k===0?'id="vimg"':''} src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,k))}">`).join('')}</div>`
     : `<img id="vimg" src="${escapeHTML(g[i].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`;
   return `<div class="viewer"><div class="vmain">${pics}`+
   (g.length>2?`<button class="slide prev" data-vslide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-vslide="1" aria-label="Next photo">›</button><span class="counter" id="vcount" aria-live="polite">${i+1} / ${n}</span>`:'')+
