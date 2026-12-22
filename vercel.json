@@ -3,38 +3,5 @@
   "headers": [
     {"source":"/img/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=31536000, immutable"}]},
     {"source":"/data/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=3600"}]}
-  ],
-  "rewrites": [
-    {"source": "/", "has": [{"type": "host", "value": "^(?:acoustic-panels|acoustic-panels-au)\\.celionsupply\\.com$"}], "destination": "/divisions/acoustic-panels-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:marine|argosy-marine|argosy-marine-au)\\.celionsupply\\.com$"}], "destination": "/divisions/argosy-marine-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:building-materials|building-materials-r-us)\\.celionsupply\\.com$"}], "destination": "/divisions/building-materials-r-us/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:caravan-lithium|caravan-lithium-au)\\.celionsupply\\.com$"}], "destination": "/divisions/caravan-lithium-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:batteries|celion-batteries)\\.celionsupply\\.com$"}], "destination": "/divisions/celion-batteries/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:concrete|celion-concrete)\\.celionsupply\\.com$"}], "destination": "/divisions/celion-concrete/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:switchgear|celion-switchgear)\\.celionsupply\\.com$"}], "destination": "/divisions/celion-switchgear/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:coffee-supply|coffee-supply-au)\\.celionsupply\\.com$"}], "destination": "/divisions/coffee-supply-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:coldroom-panels|coldroom-panels-au)\\.celionsupply\\.com$"}], "destination": "/divisions/coldroom-panels-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:commercial-fridges|commercial-fridges-au)\\.celionsupply\\.com$"}], "destination": "/divisions/commercial-fridges-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:crystal-imports|crystal-imports-au)\\.celionsupply\\.com$"}], "destination": "/divisions/crystal-imports-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:dehumidifiers|dehumidifiers-au)\\.celionsupply\\.com$"}], "destination": "/divisions/dehumidifiers-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:diesel-generators|diesel-generators-au)\\.celionsupply\\.com$"}], "destination": "/divisions/diesel-generators-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:drone-power|drone-power-au)\\.celionsupply\\.com$"}], "destination": "/divisions/drone-power-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:espresso-machines|espresso-machines-au)\\.celionsupply\\.com$"}], "destination": "/divisions/espresso-machines-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:ev-chargers|ev-chargers-au)\\.celionsupply\\.com$"}], "destination": "/divisions/ev-chargers-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:highbay-led|highbay-led-au)\\.celionsupply\\.com$"}], "destination": "/divisions/highbay-led-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:ice-machines|ice-machines-au)\\.celionsupply\\.com$"}], "destination": "/divisions/ice-machines-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:marine-hardware|marine-hardware-au)\\.celionsupply\\.com$"}], "destination": "/divisions/marine-hardware-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:office-pods|office-pods-au)\\.celionsupply\\.com$"}], "destination": "/divisions/office-pods-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:prefab-cabins|prefab-cabins-au)\\.celionsupply\\.com$"}], "destination": "/divisions/prefab-cabins-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:ro-water|ro-water-au)\\.celionsupply\\.com$"}], "destination": "/divisions/ro-water-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:sauna-icebath|sauna-icebath-au)\\.celionsupply\\.com$"}], "destination": "/divisions/sauna-icebath-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:security-cctv|security-cctv-au)\\.celionsupply\\.com$"}], "destination": "/divisions/security-cctv-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:shade-sails|shade-sails-au)\\.celionsupply\\.com$"}], "destination": "/divisions/shade-sails-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:smart-locks|smart-locks-au)\\.celionsupply\\.com$"}], "destination": "/divisions/smart-locks-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:solar-inverters|solar-inverters-au)\\.celionsupply\\.com$"}], "destination": "/divisions/solar-inverters-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:solar-pumps|solar-pumps-au)\\.celionsupply\\.com$"}], "destination": "/divisions/solar-pumps-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:stainless-kitchens|stainless-kitchens-au)\\.celionsupply\\.com$"}], "destination": "/divisions/stainless-kitchens-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:water-filtration|water-filtration-au)\\.celionsupply\\.com$"}], "destination": "/divisions/water-filtration-au/index.html"},
-    {"source": "/", "has": [{"type": "host", "value": "^(?:stone|sintered-stone|zyl-stone)\\.celionsupply\\.com$"}], "destination": "/divisions/zyl-stone/index.html"}
   ]
 }
