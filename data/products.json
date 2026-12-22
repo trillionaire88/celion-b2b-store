@@ -2122,6 +2122,10 @@
       {
         "src": "img/products/caravan-lithium-au/OB-SOLAR-200-side.jpg",
         "label": "Other side"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-SOLAR-200-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -2152,6 +2156,10 @@
       {
         "src": "img/products/caravan-lithium-au/OB-MONITOR-SHUNT-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-MONITOR-SHUNT-side.jpg",
+        "label": "Other side"
       }
     ]
   },
