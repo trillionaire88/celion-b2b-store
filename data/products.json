@@ -3252,6 +3252,10 @@
       {
         "src": "img/products/caravan-lithium-au/OB-300AH-KIT-side.jpg",
         "label": "Other side"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-300AH-KIT-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3282,6 +3286,18 @@
       {
         "src": "img/products/caravan-lithium-au/OB-LFP-200-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-LFP-200-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-LFP-200-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-LFP-200-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3312,6 +3328,18 @@
       {
         "src": "img/products/celion-batteries/CL-LFP-100-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-LFP-100-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-LFP-100-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-LFP-100-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3342,6 +3370,18 @@
       {
         "src": "img/products/celion-batteries/CL-EVENT-3K-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-EVENT-3K-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-EVENT-3K-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-EVENT-3K-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3372,6 +3412,18 @@
       {
         "src": "img/products/celion-batteries/CL-RACK-48V-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-RACK-48V-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-RACK-48V-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-RACK-48V-use.jpg",
+        "label": "In use"
       }
     ],
     "featured_rank": 1
@@ -3403,6 +3455,18 @@
       {
         "src": "img/products/celion-batteries/CL-CHARGER-40A-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-CHARGER-40A-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-CHARGER-40A-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-CHARGER-40A-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3433,6 +3497,18 @@
       {
         "src": "img/products/celion-batteries/CL-DIST-BOX-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-DIST-BOX-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-DIST-BOX-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-DIST-BOX-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3463,6 +3539,18 @@
       {
         "src": "img/products/celion-batteries/CL-SOLAR-MPPT-60-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-SOLAR-MPPT-60-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-SOLAR-MPPT-60-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-SOLAR-MPPT-60-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3493,6 +3581,18 @@
       {
         "src": "img/products/celion-batteries/REDARC-LBATN12100-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12100-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12100-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12100-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3524,6 +3624,18 @@
       {
         "src": "img/products/celion-batteries/REDARC-LBATN12200-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12200-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12200-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12200-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3554,6 +3666,18 @@
       {
         "src": "img/products/celion-batteries/REDARC-LBATN12300-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12300-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12300-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12300-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3585,6 +3709,18 @@
       {
         "src": "img/products/celion-batteries/REDARC-LBATS12100-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATS12100-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATS12100-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATS12100-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -3616,6 +3752,10 @@
       {
         "src": "img/products/celion-batteries/REDARC-LBATS12200-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATS12200-side.jpg",
+        "label": "Other side"
       }
     ]
   },
