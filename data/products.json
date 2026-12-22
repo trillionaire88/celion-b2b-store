@@ -8247,28 +8247,12 @@
     "price_num": 1190.0,
     "badge": "Statement piece",
     "img": "img/products/crystal-imports-au/CI-AMETHYST-CATH.jpg",
-    "photocap": "Indicative visual — exact piece photo sent with your trade quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -8331,28 +8315,12 @@
     "price_num": 189.0,
     "badge": "",
     "img": "img/products/crystal-imports-au/CI-SELENITE-LAMP.jpg",
-    "photocap": "Indicative visual — exact piece photo sent with your trade quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
