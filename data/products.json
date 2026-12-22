@@ -4647,6 +4647,10 @@
       {
         "src": "img/products/celion-concrete/CL-RWS-UC100-3000-side.jpg",
         "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-UC100-3000-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4677,6 +4681,18 @@
       {
         "src": "img/products/celion-concrete/CL-RWS-PFC100-1800-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-PFC100-1800-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-PFC100-1800-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-PFC100-1800-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4707,6 +4723,18 @@
       {
         "src": "img/products/celion-concrete/CL-RWS-UC150-2400-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-UC150-2400-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-UC150-2400-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-UC150-2400-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4737,6 +4765,18 @@
       {
         "src": "img/products/celion-concrete/CL-RWS-C90-1800-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-C90-1800-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-C90-1800-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-C90-1800-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4767,6 +4807,18 @@
       {
         "src": "img/products/celion-concrete/CL-RWS-PFC150-2400-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-PFC150-2400-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-PFC150-2400-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RWS-PFC150-2400-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4797,6 +4849,18 @@
       {
         "src": "img/products/celion-concrete/CL-RIDGI-H-0650-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RIDGI-H-0650-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RIDGI-H-0650-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RIDGI-H-0650-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4827,6 +4891,18 @@
       {
         "src": "img/products/celion-concrete/CL-RIDGI-C-1200-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RIDGI-C-1200-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RIDGI-C-1200-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-RIDGI-C-1200-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4857,6 +4933,18 @@
       {
         "src": "img/products/celion-concrete/CC-SLP-2400-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CC-SLP-2400-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CC-SLP-2400-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CC-SLP-2400-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4887,6 +4975,18 @@
       {
         "src": "img/products/celion-concrete/CC-POST-2400-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CC-POST-2400-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/celion-concrete/CC-POST-2400-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/celion-concrete/CC-POST-2400-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -4917,6 +5017,10 @@
       {
         "src": "img/products/celion-concrete/CC-KIT-10M-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/celion-concrete/CC-KIT-10M-side.jpg",
+        "label": "Other side"
       }
     ]
   },
