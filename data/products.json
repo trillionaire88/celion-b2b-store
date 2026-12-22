@@ -8505,6 +8505,10 @@
       {
         "src": "img/products/commercial-fridges-au/SKOPE-HB85-side.jpg",
         "label": "Other side"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/SKOPE-HB85-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8535,6 +8539,18 @@
       {
         "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8565,6 +8581,18 @@
       {
         "src": "img/products/commercial-fridges-au/CL-3DR-BLK-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/CL-3DR-BLK-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/CL-3DR-BLK-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/CL-3DR-BLK-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8595,6 +8623,18 @@
       {
         "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8625,6 +8665,18 @@
       {
         "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-AMETHYST-CATH-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8655,6 +8707,18 @@
       {
         "src": "img/products/crystal-imports-au/CI-QUARTZ-CLUSTER-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-QUARTZ-CLUSTER-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-QUARTZ-CLUSTER-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-QUARTZ-CLUSTER-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8685,6 +8749,18 @@
       {
         "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-SELENITE-LAMP-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8715,6 +8791,18 @@
       {
         "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8745,6 +8833,18 @@
       {
         "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8775,6 +8875,18 @@
       {
         "src": "img/products/crystal-imports-au/CI-DISPLAY-SET-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-DISPLAY-SET-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-DISPLAY-SET-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CI-DISPLAY-SET-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8805,6 +8917,18 @@
       {
         "src": "img/products/crystal-imports-au/AGAGEO0022-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AGAGEO0022-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AGAGEO0022-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AGAGEO0022-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8835,6 +8959,18 @@
       {
         "src": "img/products/crystal-imports-au/AMCLBC001-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AMCLBC001-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AMCLBC001-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AMCLBC001-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -8865,6 +9001,14 @@
       {
         "src": "img/products/crystal-imports-au/AMCLBC002-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AMCLBC002-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/AMCLBC002-side.jpg",
+        "label": "Other side"
       }
     ]
   },
