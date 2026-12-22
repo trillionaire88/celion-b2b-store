@@ -27655,6 +27655,18 @@
       {
         "src": "img/products/zyl-stone/CELION-ISLAND-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ISLAND-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ISLAND-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ISLAND-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -27685,6 +27697,18 @@
       {
         "src": "img/products/zyl-stone/CELION-CARE-KIT-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-CARE-KIT-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-CARE-KIT-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-CARE-KIT-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -27715,6 +27739,18 @@
       {
         "src": "img/products/zyl-stone/CELION-ST-001-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-001-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-001-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-001-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -27745,6 +27781,18 @@
       {
         "src": "img/products/zyl-stone/CELION-ST-002-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-002-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-002-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-002-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -27775,6 +27823,18 @@
       {
         "src": "img/products/zyl-stone/CELION-ST-003-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-003-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-003-side.jpg",
+        "label": "Other side"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-003-use.jpg",
+        "label": "In use"
       }
     ]
   },
@@ -27805,6 +27865,14 @@
       {
         "src": "img/products/zyl-stone/CELION-ST-004-extra.jpg",
         "label": "New photo"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-004-back.jpg",
+        "label": "Rear view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-004-side.jpg",
+        "label": "Other side"
       }
     ]
   },
