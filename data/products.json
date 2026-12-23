@@ -23191,29 +23191,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1440.0,
     "badge": "",
-    "img": "img/products/solar-pumps-au/OS-SURFACE-750.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/solar-pumps-au/QT-10000-RD.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/solar-pumps-au/OS-SURFACE-750.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/QT-10000-RD-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/solar-pumps-au/QT-10000-RD-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/QT-10000-RD-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/solar-pumps-au/QT-10000-RD-use.jpg",
-        "label": "In use"
+        "src": "img/products/solar-pumps-au/QT-10000-RD.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -23233,29 +23217,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 2676.6,
     "badge": "",
-    "img": "img/products/solar-pumps-au/OS-TANK-5000.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/solar-pumps-au/WCP-14000.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/solar-pumps-au/OS-TANK-5000.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-14000-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-14000-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-14000-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-14000-use.jpg",
-        "label": "In use"
+        "src": "img/products/solar-pumps-au/WCP-14000.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -23275,29 +23243,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 3518.1,
     "badge": "",
-    "img": "img/products/solar-pumps-au/OS-BORE-1500.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/solar-pumps-au/WCP-23000.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/solar-pumps-au/OS-BORE-1500.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-23000-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-23000-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-23000-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/solar-pumps-au/WCP-23000-use.jpg",
-        "label": "In use"
+        "src": "img/products/solar-pumps-au/WCP-23000.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -23318,28 +23270,12 @@
     "price_num": 684.0,
     "badge": "Best seller",
     "img": "img/products/stainless-kitchens-au/CK-BENCH-1800.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/stainless-kitchens-au/CK-BENCH-1800.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-1800-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-1800-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-1800-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-1800-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -23360,28 +23296,12 @@
     "price_num": 1290.0,
     "badge": "",
     "img": "img/products/stainless-kitchens-au/CK-SINK-DOUBLE.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/stainless-kitchens-au/CK-SINK-DOUBLE.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DOUBLE-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DOUBLE-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DOUBLE-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DOUBLE-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -23611,29 +23531,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 548.0,
     "badge": "",
-    "img": "img/products/stainless-kitchens-au/CK-SHELF-4TIER.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/stainless-kitchens-au/CK-BENCH-SPLASH-1200.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/stainless-kitchens-au/CK-SHELF-4TIER.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-SPLASH-1200-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-SPLASH-1200-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-SPLASH-1200-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-SPLASH-1200-use.jpg",
-        "label": "In use"
+        "src": "img/products/stainless-kitchens-au/CK-BENCH-SPLASH-1200.jpg",
+        "label": "Front studio view"
       }
     ]
   },
