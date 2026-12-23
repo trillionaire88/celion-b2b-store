@@ -16170,29 +16170,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 1450.0,
     "badge": "New",
-    "img": "img/products/marine-hardware-au/HG-CLEAT-200.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/marine-hardware-au/HG-ANCH-20.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/marine-hardware-au/HG-CLEAT-200.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-ANCH-20-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-ANCH-20-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-ANCH-20-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-ANCH-20-use.jpg",
-        "label": "In use"
+        "src": "img/products/marine-hardware-au/HG-ANCH-20.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16213,28 +16197,12 @@
     "price_num": 8490.0,
     "badge": "Best seller",
     "img": "img/products/office-pods-au/QC-POD-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/office-pods-au/QC-POD-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-2P-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-2P-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-2P-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-2P-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -16255,28 +16223,12 @@
     "price_num": 5940.0,
     "badge": "",
     "img": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -16297,28 +16249,12 @@
     "price_num": 14440.0,
     "badge": "",
     "img": "img/products/office-pods-au/QC-POD-4P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/office-pods-au/QC-POD-4P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-4P-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-4P-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-4P-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-POD-4P-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -16380,29 +16316,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 590.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-POD-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/QC-FLOOR-RAMP.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-POD-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-FLOOR-RAMP-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-FLOOR-RAMP-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-FLOOR-RAMP-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-FLOOR-RAMP-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/QC-FLOOR-RAMP.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16464,29 +16384,13 @@
     "price_note": "PER UNIT",
     "price_num": 6370.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-001.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-001-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-001-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-001-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-001-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-001.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16506,29 +16410,13 @@
     "price_note": "PER UNIT",
     "price_num": 8410.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-POD-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-002.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-POD-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-002-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-002-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-002-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-002-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-002.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16590,29 +16478,13 @@
     "price_note": "PER UNIT",
     "price_num": 6800.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-004.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-004-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-004-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-004-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-004-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-004.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16632,29 +16504,13 @@
     "price_note": "PER UNIT",
     "price_num": 6870.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-POD-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-005.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-POD-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-005-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-005-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-005-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-005-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-005.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16716,29 +16572,13 @@
     "price_note": "PER UNIT",
     "price_num": 14730.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-007.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-007-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-007-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-007-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-007-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-007.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16758,29 +16598,13 @@
     "price_note": "PER UNIT",
     "price_num": 6540.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-POD-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-008.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-POD-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-008-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-008-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-008-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-008-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-008.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16800,29 +16624,13 @@
     "price_note": "PER UNIT",
     "price_num": 14960.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-POD-4P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-009.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-POD-4P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-009-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-009-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-009-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-009-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-009.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16842,29 +16650,13 @@
     "price_note": "PER UNIT",
     "price_num": 8640.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-010.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-BOOTH-1P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-010-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-010-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-010-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-010-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-010.jpg",
+        "label": "Front studio view"
       }
     ]
   },
