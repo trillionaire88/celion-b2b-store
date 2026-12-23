@@ -16,28 +16,12 @@
     "price_num": 790.0,
     "badge": "Best seller",
     "img": "img/products/acoustic-panels-au/SC-PET-24PK.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "photocap": "",
     "featured": true,
     "images": [
       {
         "src": "img/products/acoustic-panels-au/SC-PET-24PK.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-PET-24PK-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-PET-24PK-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-PET-24PK-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-PET-24PK-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ],
     "featured_rank": 11
@@ -340,29 +324,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 220.15,
     "badge": "",
-    "img": "img/products/acoustic-panels-au/SC-NAT-OAK-3000.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/acoustic-panels-au/ACOUST-005.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/acoustic-panels-au/SC-NAT-OAK-3000.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/ACOUST-005-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/ACOUST-005-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/ACOUST-005-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/ACOUST-005-use.jpg",
-        "label": "In use"
+        "src": "img/products/acoustic-panels-au/ACOUST-005.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -576,29 +544,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 217.5,
     "badge": "New",
-    "img": "img/products/acoustic-panels-au/SC-NAT-OAK-3000.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/acoustic-panels-au/SC-WP-001.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/acoustic-panels-au/SC-NAT-OAK-3000.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-use.jpg",
-        "label": "In use"
+        "src": "img/products/acoustic-panels-au/SC-WP-001.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -660,29 +612,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 262.5,
     "badge": "New",
-    "img": "img/products/acoustic-panels-au/SC-NAT-BLK-2400.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/acoustic-panels-au/SC-WP-003.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/acoustic-panels-au/SC-NAT-BLK-2400.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-003-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-003-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-003-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-003-use.jpg",
-        "label": "In use"
+        "src": "img/products/acoustic-panels-au/SC-WP-003.jpg",
+        "label": "Front studio view"
       }
     ]
   },
