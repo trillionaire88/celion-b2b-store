@@ -1521,29 +1521,13 @@
     "price_note": "TRADE PRICE · QUOTE CONFIRMS STOCK",
     "price_num": 3450.0,
     "badge": "New",
-    "img": "img/products/argosy-marine-au/AP-GANGWAY-CF.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/argosy-marine-au/AP-DOCK-FLOAT.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/argosy-marine-au/AP-GANGWAY-CF.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/argosy-marine-au/AP-DOCK-FLOAT-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/argosy-marine-au/AP-DOCK-FLOAT-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/argosy-marine-au/AP-DOCK-FLOAT-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/argosy-marine-au/AP-DOCK-FLOAT-use.jpg",
-        "label": "In use"
+        "src": "img/products/argosy-marine-au/AP-DOCK-FLOAT.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -1673,29 +1657,13 @@
     "price_note": "AUD · per container",
     "price_num": 46200.0,
     "badge": "",
-    "img": "img/products/building-materials-r-us/flagship.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/building-materials-r-us/CN-20FT-2026-STD.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/building-materials-r-us/flagship.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD-use.jpg",
-        "label": "In use"
+        "src": "img/products/building-materials-r-us/CN-20FT-2026-STD.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -1716,28 +1684,12 @@
     "price_num": 590.0,
     "badge": "",
     "img": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-DCDC-50-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-DCDC-50-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-DCDC-50-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-DCDC-50-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -1925,29 +1877,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 2880.0,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-SOLAR-200.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-LBAT12200.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-SOLAR-200.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-LBAT12200-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-LBAT12200-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-LBAT12200-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-LBAT12200-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-LBAT12200.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -1966,29 +1902,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 5580.0,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-ICMS-010.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-ICMS-010-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-ICMS-010-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-ICMS-010-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-ICMS-010-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-ICMS-010.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2008,29 +1928,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 468.0,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-BCDC1225D.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2050,29 +1954,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 566.1,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-SOLAR-200.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-BCDC1240D.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-SOLAR-200.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2092,29 +1980,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 606.6,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-BCDC1250D.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1250D-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1250D-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1250D-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1250D-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1250D.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2134,29 +2006,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 323.1,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-BCDCN1225.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1225-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1225-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1225-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1225-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1225.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2176,29 +2032,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 379.8,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-SOLAR-200.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-BCDCN1240.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-SOLAR-200.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1240-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1240-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1240-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1240-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1240.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2218,29 +2058,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 647.1,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-BCDC12025B.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-DCDC-50.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12025B-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12025B-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12025B-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12025B-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC12025B.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2260,29 +2084,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 728.1,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-BCDC12050B.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B.jpg",
+        "label": "Front studio view"
       }
     ]
   },
