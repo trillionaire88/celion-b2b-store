@@ -13828,29 +13828,13 @@
     "price_note": "TRADE PRICE · CONFIRMED BEFORE YOU PAY",
     "price_num": 1290.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-LOAD-MGMT.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-LOAD-MGMT-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-LOAD-MGMT-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-LOAD-MGMT-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-LOAD-MGMT-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-LOAD-MGMT.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14000,29 +13984,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 1900.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-AC22-SINGLE.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-SG30-TROLLEY.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-AC22-SINGLE.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SG30-TROLLEY-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SG30-TROLLEY-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SG30-TROLLEY-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SG30-TROLLEY-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-SG30-TROLLEY.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14086,29 +14054,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 13090.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-OC-TITAN20.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-OC-TITAN20-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-OC-TITAN20-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-OC-TITAN20-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-OC-TITAN20-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-OC-TITAN20.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14216,29 +14168,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 33991.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-BENY-120.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-BENY-120-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-BENY-120-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-BENY-120-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-BENY-120-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-BENY-120.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14475,29 +14411,13 @@
     "price_note": "TRADE PRICE · CONFIRMED BEFORE YOU PAY",
     "price_num": 2564.05,
     "badge": "New",
-    "img": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/EVBOX22.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/EVBOX22-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/EVBOX22-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/EVBOX22-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/EVBOX22-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/EVBOX22.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14518,28 +14438,12 @@
     "price_num": 229.0,
     "badge": "",
     "img": "img/products/highbay-led-au/LM-AISLE-60W.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/highbay-led-au/LM-AISLE-60W.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-AISLE-60W-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-AISLE-60W-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-AISLE-60W-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-AISLE-60W-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -14560,28 +14464,12 @@
     "price_num": 169.0,
     "badge": "",
     "img": "img/products/highbay-led-au/LM-FLOOD-200W.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/highbay-led-au/LM-FLOOD-200W.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-FLOOD-200W-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-FLOOD-200W-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-FLOOD-200W-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/highbay-led-au/LM-FLOOD-200W-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
