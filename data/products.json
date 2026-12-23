@@ -18212,29 +18212,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 4972.5,
     "badge": "",
-    "img": "img/products/ro-water-au/PF-FILTER-10.jpg",
-    "photocap": "Product visual — exact model photo and spec sheet sent with quote",
+    "img": "img/products/ro-water-au/PF-RO-IND9500.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ro-water-au/PF-FILTER-10.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-IND9500-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-IND9500-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-IND9500-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-IND9500-use.jpg",
-        "label": "In use"
+        "src": "img/products/ro-water-au/PF-RO-IND9500.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18253,29 +18237,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 9927.0,
     "badge": "",
-    "img": "img/products/ro-water-au/PF-RO-600.jpg",
-    "photocap": "Product visual — exact model photo and spec sheet sent with quote",
+    "img": "img/products/ro-water-au/PF-RO-AP-2000.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ro-water-au/PF-RO-600.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-AP-2000-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-AP-2000-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-AP-2000-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-AP-2000-use.jpg",
-        "label": "In use"
+        "src": "img/products/ro-water-au/PF-RO-AP-2000.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18377,29 +18345,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 53.1,
     "badge": "",
-    "img": "img/products/ro-water-au/PF-RO-600.jpg",
-    "photocap": "Product visual — exact model photo and spec sheet sent with quote",
+    "img": "img/products/ro-water-au/PF-TDS-PPM.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ro-water-au/PF-RO-600.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-TDS-PPM-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-TDS-PPM-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-TDS-PPM-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-TDS-PPM-use.jpg",
-        "label": "In use"
+        "src": "img/products/ro-water-au/PF-TDS-PPM.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18505,28 +18457,12 @@
     "price_num": 2124.0,
     "badge": "",
     "img": "img/products/sauna-icebath-au/NR-INFRARED-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/sauna-icebath-au/NR-INFRARED-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-INFRARED-2P-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-INFRARED-2P-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-INFRARED-2P-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-INFRARED-2P-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -18588,29 +18524,13 @@
     "price_note": "TRADE PRICE · CONFIRMED BEFORE YOU PAY",
     "price_num": 679.0,
     "badge": "",
-    "img": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/sauna-icebath-au/NR-ICEBATH-BASIC.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-BASIC-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-BASIC-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-BASIC-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-BASIC-use.jpg",
-        "label": "In use"
+        "src": "img/products/sauna-icebath-au/NR-ICEBATH-BASIC.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18715,29 +18635,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 1911.6,
     "badge": "",
-    "img": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/sauna-icebath-au/ZUA-SAUNA1P-PION.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-SAUNA1P-PION-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-SAUNA1P-PION-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-SAUNA1P-PION-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-SAUNA1P-PION-use.jpg",
-        "label": "In use"
+        "src": "img/products/sauna-icebath-au/ZUA-SAUNA1P-PION.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18757,29 +18661,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 2141.1,
     "badge": "",
-    "img": "img/products/sauna-icebath-au/NR-INFRARED-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/sauna-icebath-au/ZUA-2P-PION.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/sauna-icebath-au/NR-INFRARED-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-2P-PION-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-2P-PION-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-2P-PION-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-2P-PION-use.jpg",
-        "label": "In use"
+        "src": "img/products/sauna-icebath-au/ZUA-2P-PION.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18841,29 +18729,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 3059.1,
     "badge": "",
-    "img": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/sauna-icebath-au/ZUA-3P-PION.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-3P-PION-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-3P-PION-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-3P-PION-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/ZUA-3P-PION-use.jpg",
-        "label": "In use"
+        "src": "img/products/sauna-icebath-au/ZUA-3P-PION.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18883,29 +18755,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 3038.4,
     "badge": "",
-    "img": "img/products/sauna-icebath-au/NR-INFRARED-2P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/sauna-icebath-au/SHYM-AURA-1P-BT.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/sauna-icebath-au/NR-INFRARED-2P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SHYM-AURA-1P-BT-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SHYM-AURA-1P-BT-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SHYM-AURA-1P-BT-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SHYM-AURA-1P-BT-use.jpg",
-        "label": "In use"
+        "src": "img/products/sauna-icebath-au/SHYM-AURA-1P-BT.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18925,29 +18781,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 6081.3,
     "badge": "",
-    "img": "img/products/sauna-icebath-au/NR-SA-UNA-4P.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/sauna-icebath-au/SDS-ONYX-ONE.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/sauna-icebath-au/NR-SA-UNA-4P.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-ONE-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-ONE-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-ONE-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-ONE-use.jpg",
-        "label": "In use"
+        "src": "img/products/sauna-icebath-au/SDS-ONYX-ONE.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18967,29 +18807,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 7152.3,
     "badge": "",
-    "img": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/sauna-icebath-au/SDS-ONYX-DUO.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/sauna-icebath-au/NR-ICEBATH-PRO.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-DUO-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-DUO-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-DUO-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/sauna-icebath-au/SDS-ONYX-DUO-use.jpg",
-        "label": "In use"
+        "src": "img/products/sauna-icebath-au/SDS-ONYX-DUO.jpg",
+        "label": "Front studio view"
       }
     ]
   },
