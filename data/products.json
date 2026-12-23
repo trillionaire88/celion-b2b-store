@@ -20386,29 +20386,13 @@
     "price_note": "PROJECT QUOTE",
     "price_num": 690.0,
     "badge": "New",
-    "img": "img/products/shade-sails-au/SS-POST-KIT.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/SS-REPLACE-MESH.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/SS-POST-KIT.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-REPLACE-MESH-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-REPLACE-MESH-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-REPLACE-MESH-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-REPLACE-MESH-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/SS-REPLACE-MESH.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20472,28 +20456,12 @@
     "price_num": 249.0,
     "badge": "",
     "img": "img/products/smart-locks-au/AX-HANDLE-DIGITAL.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/smart-locks-au/AX-HANDLE-DIGITAL.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-HANDLE-DIGITAL-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-HANDLE-DIGITAL-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-HANDLE-DIGITAL-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-HANDLE-DIGITAL-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -20555,29 +20523,13 @@
     "price_note": "TRADE EST. · CONFIRMED ON QUOTE",
     "price_num": 149.0,
     "badge": "",
-    "img": "img/products/smart-locks-au/AX-DEADBOLT-FP.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/AX-KEYPAD-WALL.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/AX-DEADBOLT-FP.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-KEYPAD-WALL-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-KEYPAD-WALL-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-KEYPAD-WALL-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-KEYPAD-WALL-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/AX-KEYPAD-WALL.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20723,29 +20675,13 @@
     "price_note": "TRADE PRICE · VOLUME RATES ON REQUEST",
     "price_num": 278.1,
     "badge": "",
-    "img": "img/products/smart-locks-au/AX-GATE-LOCK.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/LW-SDL-LEV-MB.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/AX-GATE-LOCK.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/smart-locks-au/LW-SDL-LEV-MB-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/LW-SDL-LEV-MB-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/LW-SDL-LEV-MB-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/LW-SDL-LEV-MB-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/LW-SDL-LEV-MB.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20891,29 +20827,13 @@
     "price_note": "TRADE PRICE · VOLUME RATES ON REQUEST",
     "price_num": 226.8,
     "badge": "",
-    "img": "img/products/smart-locks-au/AX-HANDLE-DIGITAL.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/GB-MODE-GR.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/AX-HANDLE-DIGITAL.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/smart-locks-au/GB-MODE-GR-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/GB-MODE-GR-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/GB-MODE-GR-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/GB-MODE-GR-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/GB-MODE-GR.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20975,29 +20895,13 @@
     "price_note": "TRADE PRICE · VOLUME RATES ON REQUEST",
     "price_num": 136.8,
     "badge": "",
-    "img": "img/products/smart-locks-au/AX-GATE-LOCK.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/EUFY-C32.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/AX-GATE-LOCK.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-C32-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-C32-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-C32-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-C32-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/EUFY-C32.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -21185,29 +21089,13 @@
     "price_note": "TRADE PRICE · VOLUME RATES ON REQUEST",
     "price_num": 467.1,
     "badge": "",
-    "img": "img/products/smart-locks-au/AX-DEADBOLT-FP.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/YALE-BYYOU-MB.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/AX-DEADBOLT-FP.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/smart-locks-au/YALE-BYYOU-MB-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/YALE-BYYOU-MB-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/YALE-BYYOU-MB-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/YALE-BYYOU-MB-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/YALE-BYYOU-MB.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -21227,29 +21115,13 @@
     "price_note": "TRADE PRICE · VOLUME RATES ON REQUEST",
     "price_num": 573.3,
     "badge": "",
-    "img": "img/products/smart-locks-au/AX-GATE-LOCK.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/EUFY-S3.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/AX-GATE-LOCK.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-S3-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-S3-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-S3-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/EUFY-S3-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/EUFY-S3.jpg",
+        "label": "Front studio view"
       }
     ]
   },
