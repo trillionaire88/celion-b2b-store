@@ -96,7 +96,7 @@ function packText(q, pack) {
   }
   return `${plural(pallets, 'pallet')} of ${pack.per}${rest ? ` + ${plural(rest, 'unit')}` : ''}`;
 }
-const DEFAULT_VIEWS = ['Front studio view', 'Angle & detail view', 'Commercial application'];
+const DEFAULT_VIEWS = ['Front studio view', 'Angle & detail view', 'Commercial application', 'Side profile view', 'Rear & ports view', 'Close-up detail', 'Overhead layout', 'Trade-scale deployment'];
 const rootPath = src => /^(?:[a-z]+:)?\/\//i.test(src) || src.startsWith('/') ? src : '/' + src;
 function galleryOf(p) {
   const out = [], seen = new Set();
@@ -145,13 +145,14 @@ function card(p) {
   const multi = g.length > 1;
   const badge = p.badge ? `<span class="badge">${escapeHTML(p.badge)}</span>` : '';
   const cap = p.photocap ? '<span class="indicative">Indicative image</span>' : '';
-  const dots = g.length > 1 && g.length <= 6
+  const dots = g.length > 1 && g.length <= 8
     ? `<div class="dots">${g.map((_, i) => `<button type="button" data-slide-to="${i}" aria-label="Show photo ${i + 1} of ${g.length}" aria-current="${i === 0}"></button>`).join('')}</div>`
     : '';
+  const count = multi ? `<span class="photo-count" aria-hidden="true">${g.length} photos</span>` : '';
   const controls = multi
     ? `<button type="button" class="slide prev" data-slide="-1" aria-label="Previous photo">‹</button><button type="button" class="slide next" data-slide="1" aria-label="Next photo">›</button><span class="counter" aria-live="polite">1 / ${g.length}</span>${dots}`
     : '';
-  return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button type="button" class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}"><figure><img loading="lazy" decoding="async" src="${escapeHTML(g[0].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g, 0))}"></figure></button>${badge}${cap}${controls}</div>
+  return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button type="button" class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}"><figure><img loading="lazy" decoding="async" src="${escapeHTML(g[0].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g, 0))}"></figure></button>${badge}${cap}${controls}${count}</div>
 <div class="body">${info(p)}<h3><button type="button" data-action="view">${escapeHTML(p.name)}</button></h3>${description(p)}
 <div class="buy"><label class="qty">Qty<input type="number" min="1" max="999999" value="1" inputmode="numeric" aria-label="Quantity for ${escapeHTML(p.name)}" data-qty></label><button type="button" class="primary" data-action="add">Add to quote</button></div>
 <div class="card-foot"><button type="button" class="linkish" data-action="quick">Quote this item only</button>${compareBox(p)}</div></div></article>`;

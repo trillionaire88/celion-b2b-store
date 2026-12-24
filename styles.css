@@ -244,6 +244,7 @@ figure{background:#fff}
 .badge,.counter,.indicative{position:absolute;z-index:2;border-radius:999px;background:rgba(7,11,20,.88);color:#fff;font-size:12px;font-weight:700}
 .badge{top:8px;left:8px;padding:3px 8px;color:var(--brass-2);border:1px solid rgba(245,158,11,.45)}
 .counter{top:8px;right:8px;padding:2px 8px;font-variant-numeric:tabular-nums}
+.photo-count{position:absolute;z-index:2;right:8px;bottom:8px;border-radius:999px;background:rgba(7,11,20,.88);color:#fff;font-size:11px;font-weight:700;line-height:1.4;padding:2px 7px;white-space:nowrap;pointer-events:none;font-variant-numeric:tabular-nums}
 .indicative{left:8px;bottom:8px;border-radius:6px;padding:2px 7px;font-weight:600}
 .slide{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:36px;height:36px;border-radius:50%;border:1px solid rgba(245,158,11,.55);background:rgba(7,11,20,.78);color:var(--brass-2);font-size:22px;line-height:1;padding:0 0 3px}
 .slide:hover{background:var(--brass);color:var(--brass-ink)}
@@ -369,7 +370,7 @@ dialog.compare{width:min(1240px,calc(100% - 24px));max-width:none}
 .vhint svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .vcap{text-align:center;color:#fff;font-size:14px;font-weight:600;margin:8px 0 6px}
 .photo-note{color:var(--fog);font-size:13px;text-align:center}
-.thumbs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px}
+.thumbs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:2px 2px 8px}
 .thumbs button{flex:none;width:72px;padding:0;border-radius:8px;border:2px solid transparent;background:#fff;opacity:.62;overflow:hidden}
 .thumbs button:hover{opacity:1}
 .thumbs button[aria-current=true]{border-color:var(--brass);opacity:1}
@@ -598,7 +599,7 @@ dialog.compare{width:min(1240px,calc(100% - 24px));max-width:none}
   html{overflow:visible!important}
   :root{color-scheme:light;background:#fff;color:#000}
   :root{--ink:#fff;--panel:#fff;--paper:#fff;--line:#c5ced9;--line-2:#aebbc9;--fog:#42526a;--brass-2:#8a5a00}
-  .topline,.site-header,.toast,.tray,.browse-menu,.site-scroll,.site-cap,.rail-btns,.chips,.div-find,.cat-controls,.buy,.card-foot,.slide,.dots,.counter,.dept-go,.dept-icon,main .actions,main form{display:none!important}
+  .topline,.site-header,.toast,.tray,.browse-menu,.site-scroll,.site-cap,.rail-btns,.chips,.div-find,.cat-controls,.buy,.card-foot,.slide,.dots,.counter,.photo-count,.dept-go,.dept-icon,main .actions,main form{display:none!important}
   body,.hero,.terms{background:#fff}
   main,main *{color:#142033!important}
   .cat-bar{position:static}
