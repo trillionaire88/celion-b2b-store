@@ -4,11 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="CELION — Commercial and wholesale supply across 31 divisions and 677 products. Trade quotes, container and pallet supply, Australia and worldwide.">
+<meta name="theme-color" content="#070b14">
 <title>CELION — Global Commercial &amp; Wholesale Supply</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="preload" href="/data/products.json" as="fetch" crossorigin="anonymous">
 <link rel="stylesheet" href="/styles.css">
 <script defer src="/app.js"></script>
 <!-- seo-layer:head -->
@@ -27,46 +32,239 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://celionsupply.com/#organization","name":"CELION","url":"https://celionsupply.com/","logo":"https://celionsupply.com/apple-touch-icon.png","email":"jeremy@everyvoicegroup.com","legalName":"Every Voice Pty Ltd","address":{"@type":"PostalAddress","addressLocality":"Brisbane","addressRegion":"QLD","addressCountry":"AU"},"areaServed":"Worldwide","contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"jeremy@everyvoicegroup.com","areaServed":"Worldwide"}},{"@type":"WebSite","@id":"https://celionsupply.com/#website","url":"https://celionsupply.com/","name":"CELION","publisher":{"@id":"https://celionsupply.com/#organization"},"inLanguage":"en-AU"},{"@type":"ItemList","@id":"https://celionsupply.com/#divisions","name":"CELION divisions","numberOfItems":31,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://caravan-lithium-au.celionsupply.com/","name":"12V Lithium & Off-Grid Power"},{"@type":"ListItem","position":2,"url":"https://office-pods-au.celionsupply.com/","name":"Acoustic Office Pods"},{"@type":"ListItem","position":3,"url":"https://acoustic-panels-au.celionsupply.com/","name":"Acoustic Panels"},{"@type":"ListItem","position":4,"url":"https://celion-batteries.celionsupply.com/","name":"Batteries & Energy Storage"},{"@type":"ListItem","position":5,"url":"https://building-materials-r-us.celionsupply.com/","name":"Building Materials"},{"@type":"ListItem","position":6,"url":"https://coldroom-panels-au.celionsupply.com/","name":"Cold Room Panels"},{"@type":"ListItem","position":7,"url":"https://smart-locks-au.celionsupply.com/","name":"Commercial Access & Smart Locks"},{"@type":"ListItem","position":8,"url":"https://security-cctv-au.celionsupply.com/","name":"Commercial CCTV & Security"},{"@type":"ListItem","position":9,"url":"https://coffee-supply-au.celionsupply.com/","name":"Commercial Coffee Supply"},{"@type":"ListItem","position":10,"url":"https://dehumidifiers-au.celionsupply.com/","name":"Commercial Dehumidifiers"},{"@type":"ListItem","position":11,"url":"https://drone-power-au.celionsupply.com/","name":"Commercial Drone Power"},{"@type":"ListItem","position":12,"url":"https://espresso-machines-au.celionsupply.com/","name":"Commercial Espresso Machines"},{"@type":"ListItem","position":13,"url":"https://ev-chargers-au.celionsupply.com/","name":"Commercial EV Chargers"},{"@type":"ListItem","position":14,"url":"https://ice-machines-au.celionsupply.com/","name":"Commercial Ice Machines"},{"@type":"ListItem","position":15,"url":"https://highbay-led-au.celionsupply.com/","name":"Commercial LED Lighting"},{"@type":"ListItem","position":16,"url":"https://commercial-fridges-au.celionsupply.com/","name":"Commercial Refrigeration"},{"@type":"ListItem","position":17,"url":"https://ro-water-au.celionsupply.com/","name":"Commercial RO Water Systems"},{"@type":"ListItem","position":18,"url":"https://sauna-icebath-au.celionsupply.com/","name":"Commercial Saunas & Ice Baths"},{"@type":"ListItem","position":19,"url":"https://shade-sails-au.celionsupply.com/","name":"Commercial Shade Structures"},{"@type":"ListItem","position":20,"url":"https://stainless-kitchens-au.celionsupply.com/","name":"Commercial Stainless Kitchens"},{"@type":"ListItem","position":21,"url":"https://water-filtration-au.celionsupply.com/","name":"Commercial Water Filtration"},{"@type":"ListItem","position":22,"url":"https://celion-concrete.celionsupply.com/","name":"Concrete Sleepers"},{"@type":"ListItem","position":23,"url":"https://diesel-generators-au.celionsupply.com/","name":"Diesel Generators"},{"@type":"ListItem","position":24,"url":"https://marine-hardware-au.celionsupply.com/","name":"Marine Hardware"},{"@type":"ListItem","position":25,"url":"https://argosy-marine-au.celionsupply.com/","name":"Marine Supply"},{"@type":"ListItem","position":26,"url":"https://prefab-cabins-au.celionsupply.com/","name":"Modular Cabins & Site Offices"},{"@type":"ListItem","position":27,"url":"https://crystal-imports-au.celionsupply.com/","name":"Natural Crystals Wholesale"},{"@type":"ListItem","position":28,"url":"https://solar-inverters-au.celionsupply.com/","name":"Off-Grid Solar Inverters"},{"@type":"ListItem","position":29,"url":"https://zyl-stone.celionsupply.com/","name":"Sintered Stone"},{"@type":"ListItem","position":30,"url":"https://solar-pumps-au.celionsupply.com/","name":"Solar Bore & Farm Pumps"},{"@type":"ListItem","position":31,"url":"https://celion-switchgear.celionsupply.com/","name":"Switchgear & Electrical"}]}]}</script>
 <!-- /seo-layer:head -->
 </head>
-<body>
-<header><div class="wrap bar">
-<a href="#" class="brand"><svg width="40" height="44" viewBox="0 0 40 44" fill="currentColor"><path d="M20 0 39 11 31 16 20 10 9 16v12l11 6 11-6 8 5-19 11L1 33V11Z"/><path d="m20 15 12 7-12 7-6-4v-6Z"/></svg><span>CELION<small>Global B2B Wholesale</small></span></a>
-<nav class="nav" aria-label="Primary">
-<a href="#best-sellers" class="navlink">Best Sellers</a>
-<a href="#departments" class="navlink ghost">Departments</a>
-<a href="#storefronts" class="navlink ghost">Storefronts</a>
-<a href="#industries" class="navlink industry-link">Industries</a>
-<a href="#celion-drink" class="navlink">CELION Drink</a>
+<body class="home">
+<a class="skip-link" href="#catalogue">Skip to the wholesale catalogue</a>
+
+<div class="topline"><div class="wrap topline-row">
+<span><b>Every Voice Pty Ltd</b> · ABN 37 696 098 218</span>
+<span class="tl-hide-sm">ABN invoices · No GST added</span>
+<span class="tl-hide-md">Brisbane, QLD · Australia-wide &amp; worldwide supply</span>
+<a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a>
+</div></div>
+
+<header class="site-header" id="siteHeader">
+<div class="wrap bar">
+<a href="/" class="brand" aria-label="CELION home"><svg width="40" height="44" viewBox="0 0 40 44" fill="currentColor" aria-hidden="true"><path d="M20 0 39 11 31 16 20 10 9 16v12l11 6 11-6 8 5-19 11L1 33V11Z"/><path d="m20 15 12 7-12 7-6-4v-6Z"/></svg><span>CELION<small>Global B2B Wholesale</small></span></a>
+<button type="button" id="browseBtn" class="browse-btn" aria-expanded="false" aria-controls="browseMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="bb-full">Browse divisions</span><span class="bb-short">Menu</span></button>
+<div class="search" role="search">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" id="search" aria-label="Search the catalogue by product, code or division" placeholder="Search products or codes" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest" enterkeyhint="search">
+<button type="button" id="searchClear" class="search-clear" aria-label="Clear search" hidden>×</button>
+<ul id="suggest" class="suggest" role="listbox" aria-label="Search suggestions" hidden></ul>
+</div>
+<nav class="nav head-nav" aria-label="Primary">
+<a href="#industries" class="navlink">Industries</a>
+<a href="#how-to-order" class="navlink">How to Order</a>
 <a href="#enquiries" class="navlink">Enquiries</a>
 </nav>
-<label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="search" aria-label="Search catalogue" placeholder="Search the catalogue"></label>
-<button id="cart" disabled><svg viewBox="0 0 24 24"><path d="M1 3h3l3 13h12l3-10H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span>Trade Quote Cart <b id="count">0</b><small id="estimate">Est. AUD $0.00</small></span></button>
-</div></header>
+<button type="button" id="cart" class="cart-btn" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 3h3l3 13h12l3-10H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-text"><span class="cart-title">Trade Quote Cart</span><small id="estimate">Est. A$0.00 — Excludes shipping (AU freight quoted per order)</small></span><b id="count">0</b></button>
+</div>
+<div id="browseMenu" class="browse-menu" hidden>
+<div class="wrap bm-inner">
+<nav class="bm-links" aria-label="Page sections">
+<a href="#catalogue">Wholesale Catalogue</a>
+<a href="#best-sellers">Best Sellers</a>
+<a href="#departments">Departments</a>
+<a href="#industries">Buyer Industries</a>
+<a href="#how-to-order">How to Order</a>
+<a href="#storefronts">Division Storefronts</a>
+<a href="#celion-drink">CELION Drink</a>
+<a href="#enquiries">Enquiries</a>
+</nav>
+<div class="bm-head"><p class="eyebrow">Shop by department &amp; division</p><p class="bm-hint">Choose a division to filter the catalogue instantly.</p></div>
+<div id="browseGrid" class="bm-grid"><p class="bm-loading">Loading divisions…</p></div>
+</div>
+</div>
+</header>
+
 <main>
-<section class="hero"><div class="wrap mast">
-<svg class="freight" viewBox="0 0 480 300" aria-hidden="true">
+<section class="hero" aria-labelledby="heroTitle">
+<div class="wrap mast">
+<div class="hero-copy">
+<p class="intro">Commercial &amp; Wholesale Supply — Brisbane, Australia</p>
+<h1 id="heroTitle"><span id="productCount">677</span> Wholesale Products <br>Across <span id="divisionCount">31</span> Commercial Divisions</h1>
+<dl class="hero-stats">
+<div><dt>Departments</dt><dd id="deptCount">6</dd></div>
+<div><dt>Buyer industries</dt><dd id="industryCount">15</dd></div>
+<div><dt>Live storefronts</dt><dd id="storeCount">31</dd></div>
+</dl>
+</div>
+<div class="hero-act">
+<p class="hero-sub">Trade equipment for builders, electricians, cafes, warehouses and resorts — quoted per unit, pallet or container from Brisbane to sites across Australia and worldwide.</p>
+<div class="actions"><a class="primary" href="#catalogue" id="heroBrowse">Browse Full Catalogue</a><button type="button" id="bulk" class="btn-quiet" disabled>Request Bulk Trade Quote</button><button type="button" id="padOpen" class="btn-text" disabled>Quick Order by SKU</button></div>
+<p class="hero-note">No account or payment needed to request pricing. Every order is quoted first.</p>
+</div>
+</div>
+<!-- Commercial site in section. Each lit space links to its division storefront; app.js filters the catalogue in place. -->
+<div class="site-scroll">
+<svg class="site" viewBox="-60 14 1300 312" role="group" aria-label="Shop by space: a commercial site drawn in section">
 <defs>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#34435b" stroke-width=".8"/></pattern>
-<pattern id="rib" width="16" height="130" patternUnits="userSpaceOnUse"><path fill="#000" opacity=".22" d="M2 6h9v118H2z"/><path stroke="white" opacity=".35" d="M11 6v118"/></pattern>
-<g id="box"><path d="M0 80 289 10 458 53 168 129Z" fill="#fff" opacity=".32"/><path d="M0 80 289 10 458 53 168 129Z" fill="currentColor"/>
-<path d="M0 80 289 10 458 53 168 129Z" fill="white" opacity=".23"/>
-<g transform="matrix(1 -.262 0 1 168 129)"><rect width="290" height="130" fill="currentColor"/><rect width="290" height="130" fill="url(#rib)"/><text x="45" y="82" fill="#09111f" font-family="system-ui" font-weight="950" font-size="48" letter-spacing="3">CELION</text></g>
-<g transform="matrix(1 .292 0 1 0 80)"><rect width="168" height="130" fill="currentColor"/><rect width="168" height="130" opacity=".38"/><path d="M6 6H162V124H6Z M84 6V124 M25 4V126 M64 4V126 M104 4V126 M143 4V126 M14 90H37 M53 90H75 M93 90H115 M132 90H155" fill="none" stroke="#101827" stroke-width="4"/><path stroke="#e2e8f0" stroke-width="2" d="M26 4V126 M65 4V126 M105 4V126 M144 4V126"/></g></g>
+<linearGradient id="gWarm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc65f"/><stop offset="1" stop-color="#a85c06" stop-opacity=".5"/></linearGradient>
+<linearGradient id="gCool" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d3ecfa"/><stop offset="1" stop-color="#33688f" stop-opacity=".55"/></linearGradient>
+<linearGradient id="gCone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe9bd" stop-opacity=".62"/><stop offset="1" stop-color="#ffe9bd" stop-opacity=".04"/></linearGradient>
+<linearGradient id="gEarth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="pEarth" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#3b4d68" stroke-width="1.6"/></pattern>
+<mask id="mEarth"><path fill="url(#gEarth)" d="M-900 300H2200V326H-900Z"/></mask>
+<g id="man"><circle cy="-31.6" r="3.3"/><path d="M-5.2-25.4q0-2.4 2.6-2.4h5.2q2.6 0 2.6 2.4l.7 11.6H3.8L3.3 0H.7L0-12-.7 0h-2.6l-.5-13.8h-2.1Z"/></g>
+<g id="sit"><circle cx=".4" cy="-26.2" r="3.2"/><path d="M-3.2-20q0-2.4 3-2.4t3.1 2.4l.3 7.6h7.4q1.8 0 1.8 1.8V0H9.8v-8.4H-2.6Z"/></g>
 </defs>
-<rect width="480" height="300" fill="url(#grid)"/>
-<use href="#box" x="12" y="34" color="#425574"/><use href="#box" y="0" x="12" color="#f59e0b"/>
+
+<path fill="url(#pEarth)" mask="url(#mEarth)" d="M-900 300H2200V326H-900Z"/>
+
+<!-- Container on its trailer at the loading dock -->
+<g class="truck">
+<path class="box" d="M22 235H146V286H22Z"/>
+<path class="rib" d="M28 239v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43m5-43v43"/>
+<text x="84" y="267" text-anchor="middle">CELION</text>
+<path class="dk" d="M14 286H150V291H14ZM-46 290V262l6-21q.6-2 3-2H-12q3 0 3 3V282H16v8Z"/><path class="ln" d="M-46 290V262l6-21q.6-2 3-2H-12q3 0 3 3V282H16v8ZM-23 239V282H-9M-46 274h9M14 286.5H150M146 287l19 13"/><path class="gl" d="M-42 262l5-17q.4-1.5 2-1.5h9V262Z"/><path class="lt" d="M-45.5 278h5v4h-5z"/>
+<g class="wh"><circle cx="-30" cy="291" r="8.8"/><circle cx="4" cy="291" r="8.8"/><circle cx="104" cy="291" r="8.8"/><circle cx="125" cy="291" r="8.8"/></g>
+</g>
+
+<a class="z" href="https://highbay-led-au.celionsupply.com/" data-slug="highbay-led-au" aria-label="LED lighting 12 products" style="--i:1">
+<path class="rm" d="M169 137H400V300H169Z"/>
+<path class="truss" d="M184 137l21-10 18 10 20-18 20 18 20-24 20 24 20-18 20 18 18-10 21 10"/>
+<path class="lamp" fill="url(#gCone)" d="M201 158h8l34 142h-76ZM266 158h8l38 142h-84ZM331 158h8l38 142h-84Z"/>
+<path class="lamp" fill="url(#gWarm)" opacity=".5" d="M169 151H400V300H169Z"/>
+<path class="ln" d="M205 151v3m65-3v3m65-3v3"/><path class="lt" d="M197 158l4-4h8l4 4ZM262 158l4-4h8l4 4ZM327 158l4-4h8l4 4Z"/>
+<path class="bx" d="M271 184h16v20h-16zM289 188h17v16h-17zM312 186h17v18h-17zM331 181h16v23h-16zM353 186h16v18h-16zM371 183h17v21h-17zM271 217h17v19h-17zM290 213h16v23h-16zM312 219h16v17h-16zM330 215h17v21h-17zM353 213h17v23h-17zM372 218h16v18h-16zM271 247h16v21h-16zM289 250h17v18h-17zM312 246h17v22h-17zM331 249h16v19h-16zM353 251h16v17h-16zM371 246h17v22h-17zM271 279h17v21h-17zM290 282h16v18h-16zM312 280h16v20h-16zM330 277h17v23h-17zM353 279h17v21h-17zM372 281h16v19h-16z"/>
+<path class="ln s" d="M268 176V300M309 176V300M350 176V300M391 176V300M268 205H391M268 237H391M268 269H391"/>
+<path class="dk" d="M199 297v-15q0-3 3-3h26q4 0 4 4v14Z"/><circle class="k" cx="215" cy="266.5" r="3.2"/><path class="k" d="M211 280v-7q0-2.5 3-2.5h2q3 0 3 2.5v2l6 1v4Z"/><path class="ln" d="M207 279l2-21h17l3 21M232 248v50h15M232 282h16"/><path class="bx" d="M235 266h15v16h-15z"/><g class="wh s"><circle cx="206" cy="296" r="4.6"/><circle cx="226" cy="296" r="4.6"/></g>
+<path class="bd" d="M169 137H400V151H169Z"/><text class="rl" x="177" y="147.6">LED lighting <tspan>12</tspan></text>
+<path class="fr" d="M169 137H400V300H169Z"/></a>
+
+<a class="z cool" href="https://coldroom-panels-au.celionsupply.com/" data-slug="coldroom-panels-au" aria-label="Cold rooms 26 products" style="--i:2">
+<path class="rm" d="M404 221H540V300H404Z"/><path class="lamp" fill="url(#gCool)" d="M404 235H540V300H404Z"/>
+<path class="ins" d="M404 235H540V300H534V241H410V300H404Z"/><path class="ln f" d="M435 241V300M460 241V300M485 241V300M510 241V300"/>
+<path class="dk" d="M450 241h44v13h-44z"/><g class="fan"><circle cx="462" cy="247.6" r="4.2"/><circle cx="482" cy="247.6" r="4.2"/></g>
+<path class="bx" d="M417 252h13v12h-13zM432 255h13v9h-13zM417 269h12v11h-12zM431 267h14v13h-14zM417 285h14v11h-14zM433 284h12v12h-12zM500 254h13v10h-13zM515 252h12v12h-12zM500 268h12v12h-12zM514 270h13v10h-13zM500 284h14v12h-14zM516 285h11v11h-11z"/><path class="ln s" d="M414 248V300M448 248V300M414 264.5H448M414 280.5H448M414 296.5H448M497 248V300M530 248V300M497 264.5H530M497 280.5H530M497 296.5H530"/>
+<use class="k" href="#man" x="468" y="300"/><path class="ln s" d="M474 276l4 22h12"/><path class="bx" d="M479 282h11v14h-11z"/>
+<path class="bd" d="M404 221H540V235H404Z"/><text class="rl" x="412" y="231.6">Cold rooms <tspan>26</tspan></text>
+<path class="fr" d="M404 221H540V300H404Z"/></a>
+
+<a class="z" href="https://celion-switchgear.celionsupply.com/" data-slug="celion-switchgear" aria-label="Switchgear 22 products" style="--i:3">
+<path class="rm" d="M404 137H540V216H404Z"/><path class="lamp" fill="url(#gWarm)" d="M404 151H540V216H404Z"/>
+<path class="ln s" d="M408 155.5H536M408 159H536M414 155.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159m10-3.5V159M421 159v9m2-9v9M442 159v9m2-9v9M463 159v9m2-9v9M484 159v9m2-9v9M505 159v9m2-9v9"/>
+<path class="dk" d="M412 168H517V216H412Z"/><path class="ln" d="M412 168H517V216H412ZM433 168V216M454 168V216M475 168V216M496 168V216"/>
+<path class="ln f" d="M416 205h13m-13 3h13m-13 3h13M437 205h13m-13 3h13m-13 3h13M458 205h13m-13 3h13m-13 3h13M479 205h13m-13 3h13m-13 3h13M500 205h13m-13 3h13m-13 3h13M419 184h7v14h-7zM440 184h7v14h-7zM461 184h7v14h-7zM482 184h7v14h-7zM503 184h7v14h-7z"/>
+<g class="lt"><path d="M417 173h11v5h-11zM438 173h11v5h-11zM459 173h11v5h-11zM480 173h11v5h-11zM501 173h11v5h-11z"/></g>
+<use class="k" href="#man" x="528" y="216"/>
+<path class="bd" d="M404 137H540V151H404Z"/><text class="rl" x="412" y="147.6">Switchgear <tspan>22</tspan></text>
+<path class="fr" d="M404 137H540V216H404Z"/></a>
+
+<a class="z" href="https://solar-inverters-au.celionsupply.com/" data-slug="solar-inverters-au" aria-label="Solar inverters 24 products" style="--i:4">
+<path class="rm t" d="M404 90H686V132H404Z"/>
+<path class="ln" d="M420 127v5m24-17v17M464 127v5m24-17v17M508 127v5m24-17v17M552 127v5m24-17v17M596 127v5m24-17v17M640 127v5m24-17v17"/>
+<path class="pv" d="M414 128l37-19 1.7 3-37 19zM458 128l37-19 1.7 3-37 19zM502 128l37-19 1.7 3-37 19zM546 128l37-19 1.7 3-37 19zM590 128l37-19 1.7 3-37 19zM634 128l37-19 1.7 3-37 19z"/>
+<path class="lamp pvl" d="M414 128l37-19 1.7 3-37 19zM458 128l37-19 1.7 3-37 19zM502 128l37-19 1.7 3-37 19zM546 128l37-19 1.7 3-37 19zM590 128l37-19 1.7 3-37 19zM634 128l37-19 1.7 3-37 19z"/>
+<text class="rl" x="412" y="102">Solar inverters <tspan>24</tspan></text>
+<path class="fr" d="M404 90H686V132H404Z"/></a>
+
+<a class="z" href="https://stainless-kitchens-au.celionsupply.com/" data-slug="stainless-kitchens-au" aria-label="Stainless kitchens 22 products" style="--i:5">
+<path class="rm" d="M542 221H690V300H542Z"/><path class="lamp" fill="url(#gWarm)" d="M542 235H690V300H542Z"/>
+<path class="dk" d="M577 235h20v8h-20zM558 256l9-13h40l9 13zM556 274h64v26h-64z"/><path class="ln" d="M577 235v8m20-8v8M558 256l9-13h40l9 13ZM554 274h68M556 274V300M620 274V300M588 274V300"/><path class="lt" d="M562 256h50v1.6h-50z"/>
+<path class="ln f" d="M561 283h22v13h-22zM593 283h22v13h-22z"/><g class="lt"><circle cx="564" cy="278.6" r="1"/><circle cx="570" cy="278.6" r="1"/><circle cx="576" cy="278.6" r="1"/><circle cx="596" cy="278.6" r="1"/><circle cx="602" cy="278.6" r="1"/><circle cx="608" cy="278.6" r="1"/></g>
+<path class="dk" d="M563 264h15v9.5h-15zM584 267h12v6.5h-12zM601 270h13v3.5h-13z"/><path class="ln" d="M562 264h17M583 267h14M614 271h7"/>
+<use class="k" href="#man" x="632" y="300"/><path class="hat" d="M628.6 262.5v-4q-1.4-3 1.2-3.6 2.2-2 4.4 0 2.6.6 1.2 3.6v4Z"/>
+<path class="ln" d="M645 257H684M642 276H688M646 276V300M684 276V300M646 292H684"/><path class="bx" d="M648 249h8v8h-8zM659 252h10v5h-10zM672 247h8v10h-8zM650 282h11v10h-11zM664 285h15v7h-15zM652 269h9v7h-9z"/>
+<path class="bd" d="M542 221H690V235H542Z"/><text class="rl" x="550" y="231.6">Stainless kitchens <tspan>22</tspan></text>
+<path class="fr" d="M542 221H690V300H542Z"/></a>
+
+<a class="z" href="https://celion-batteries.celionsupply.com/" data-slug="celion-batteries" aria-label="Batteries 18 products" style="--i:6">
+<path class="rm" d="M542 137H690V216H542Z"/><path class="lamp" fill="url(#gWarm)" d="M542 151H690V216H542Z"/>
+<path class="dk" d="M552 164h19v52h-19zM575 164h19v52h-19zM598 164h19v52h-19zM621 164h19v52h-19z"/><path class="ln" d="M552 164h19v52h-19zM575 164h19v52h-19zM598 164h19v52h-19zM621 164h19v52h-19z"/>
+<path class="ln f" d="M552 173h19m-19 9h19m-19 9h19m-19 9h19m-19 9h19M575 173h19m-19 9h19m-19 9h19m-19 9h19m-19 9h19M598 173h19m-19 9h19m-19 9h19m-19 9h19m-19 9h19M621 173h19m-19 9h19m-19 9h19m-19 9h19m-19 9h19"/>
+<path class="lt" d="M564 168h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zM587 168h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zM610 168h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zM633 168h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4zm0 9h4v1.6h-4z"/>
+<path class="dk" d="M654 166h24v25h-24z"/><path class="ln" d="M654 166h24v25h-24zM660 191v25m4-25v25m4-25v25"/><path class="lt" d="M659 171h14v7h-14z"/>
+<path class="bd" d="M542 137H690V151H542Z"/><text class="rl" x="550" y="147.6">Batteries <tspan>18</tspan></text>
+<path class="fr" d="M542 137H690V216H542Z"/></a>
+
+<a class="z" href="https://espresso-machines-au.celionsupply.com/" data-slug="espresso-machines-au" aria-label="Espresso machines 19 products" style="--i:7">
+<path class="rm" d="M694 221H996V300H694Z"/><path class="lamp" fill="url(#gWarm)" d="M694 235H996V300H694Z"/>
+<path class="ln s" d="M701 251H733M701 262H733M960 235V300M978 235V300"/><path class="bx" d="M703 243h3v8h-3zM708 241h3v10h-3zM713 244h3v7h-3zM719 242h3v9h-3zM725 244h4v7h-4zM703 256h5v6h-5zM710 255h5v7h-5zM718 257h5v5h-5zM725 255h5v7h-5z"/>
+<path class="dk" d="M818 241h34v20h-34z"/><path class="ln f" d="M822 246h16m-16 4h22m-22 4h13"/>
+<use class="k" href="#man" x="797" y="298"/>
+<path class="dk" d="M746 262h34v14h-34z"/><path class="ln" d="M746 262h34v14h-34zM750 270h26"/><path class="bx" d="M749 258h5v4h-5zM756 258h5v4h-5zM763 258h5v4h-5zM770 258h5v4h-5z"/><path class="lt" d="M754 265h6v2h-6zM766 265h6v2h-6z"/>
+<path class="dk" d="M784 264l1-6h6l1 6v12h-8z"/><path class="dk" d="M812 266h32v10h-32z"/><path class="ln" d="M812 266h32v10h-32zM812 271h32"/>
+<path class="dk" d="M706 276h146v24h-146z"/><path class="top" d="M703 274.5H855V277H703Z"/><path class="ln f" d="M716 280v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20m10-20v20"/>
+<path class="ln s" d="M746 235v9m28-9v9m28-9v9M892 235v9M930 235v9"/><path class="lt" d="M741 248q0-4 5-4t5 4zM769 248q0-4 5-4t5 4zM797 248q0-4 5-4t5 4zM887 248q0-4 5-4t5 4zM925 248q0-4 5-4t5 4z"/>
+<use class="k" href="#man" x="868" y="300"/><use class="k" href="#sit" x="890" y="300"/><use class="k" href="#sit" transform="translate(934 300) scale(-1 1)"/>
+<path class="top" d="M901 282H923V284H901Z"/><path class="ln" d="M912 284V300M906 300h12"/><path class="ln s" d="M886 291h9v9M938 291h-9v9"/>
+<path class="bx" d="M945 290h9l-1.5 10h-6z"/><path class="ln s" d="M949.5 290q-1-9-6-12m6 12q0-12 2-17m-2 17q2-8 6-10"/>
+<path class="bd" d="M694 221H996V235H694Z"/><text class="rl" x="702" y="231.6">Espresso machines <tspan>19</tspan></text>
+<path class="fr" d="M694 221H996V300H694Z"/></a>
+
+<a class="z" href="https://sauna-icebath-au.celionsupply.com/" data-slug="sauna-icebath-au" aria-label="Saunas and ice baths 19 products" style="--i:8">
+<path class="rm" d="M694 137H844V216H694Z"/><path class="lamp" fill="url(#gWarm)" d="M694 151H844V216H694Z"/>
+<path class="dk" d="M707 209h44l5 7h-54z"/><circle class="dk" cx="729" cy="185" r="26.5"/><circle class="ln" cx="729" cy="185" r="26.5"/><circle class="ln f" cx="729" cy="185" r="22"/>
+<path class="ln f" d="M729 158.5v4.5M729 207v4.5M702.5 185h4.5M751 185h4.5M710.3 166.3l3.2 3.2M744.5 200.5l3.2 3.2M710.3 203.7l3.2-3.2M744.5 169.5l3.2-3.2M719 160.5l1.7 4.2M737.3 205.3l1.7 4.2M704.5 175l4.2 1.7M749.3 193.3l4.2 1.7M739 160.5l-1.7 4.2M720.7 205.3l-1.7 4.2M753.5 175l-4.2 1.7M708.7 193.3l-4.2 1.7"/>
+<path class="lt soft" d="M720 172q0-3 3-3h12q3 0 3 3v33h-18z"/><path class="ln f" d="M729 169v36"/>
+<path class="ln s" d="M764 216v-9h7v-8h7"/>
+<use class="k" href="#man" x="802" y="213"/><path class="dk" d="M778 194h46v18q0 4-4 4h-38q-4 0-4-4z"/><path class="ln" d="M776 194h50M778 194v18q0 4 4 4h38q4 0 4-4v-18M778 202h46"/><path class="ice" d="M780 192h44v2.2h-44z"/>
+<path class="dk" d="M830 200h11v16h-11z"/><path class="ln" d="M830 200h11v16h-11z"/><circle class="ln f" cx="835.5" cy="207" r="3.3"/>
+<path class="bd" d="M694 137H844V151H694Z"/><text class="rl" x="702" y="147.6">Saunas &amp; ice baths <tspan>19</tspan></text>
+<path class="fr" d="M694 137H844V216H694Z"/></a>
+
+<a class="z" href="https://smart-locks-au.celionsupply.com/" data-slug="smart-locks-au" aria-label="Smart locks 36 products" style="--i:9">
+<path class="rm" d="M846 137H996V216H846Z"/><path class="lamp" fill="url(#gWarm)" d="M846 151H996V216H846Z"/>
+<path class="dk" d="M860 166h23v50h-23zM904 166h23v50h-23zM948 166h23v50h-23z"/><path class="ln" d="M857 216v-53h29v53M901 216v-53h29v53M945 216v-53h29v53"/>
+<path class="ln f" d="M864 171h15v17h-15zm0 21h15v19h-15zM908 171h15v17h-15zm0 21h15v19h-15zM952 171h15v17h-15zm0 21h15v19h-15z"/>
+<path class="lt" d="M877.5 187h3v9h-3zM921.5 187h3v9h-3zM965.5 187h3v9h-3z"/><path class="lt" d="M891 170l2.5-4 2.5 4zM935 170l2.5-4 2.5 4zM979 170l2.5-4 2.5 4z"/>
+<use class="k" href="#man" x="938" y="216"/><path class="k" d="M925 204h8v11h-8zM927 199h4v5h-4z"/>
+<path class="bd" d="M846 137H996V151H846Z"/><text class="rl" x="854" y="147.6">Smart locks <tspan>36</tspan></text>
+<path class="fr" d="M846 137H996V216H846Z"/></a>
+
+<a class="z" href="https://acoustic-panels-au.celionsupply.com/" data-slug="acoustic-panels-au" aria-label="Acoustic panels 20 products" style="--i:10">
+<path class="rm" d="M694 53H844V132H694Z"/><path class="lamp" fill="url(#gWarm)" d="M694 67H844V132H694Z"/>
+<path class="dk" d="M702 69h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4zm9 0h3.4v14h-3.4z"/>
+<path class="ln f" d="M704 92h11v11h-11zm13 0h11v11h-11zm-13 13h11v11h-11zm13 0h11v11h-11zM704 118h11v11h-11zm13 0h11v11h-11z"/>
+<use class="k" href="#man" x="772" y="136"/><use class="k" href="#man" x="796" y="136"/>
+<use class="k" href="#sit" x="744" y="132"/><use class="k" href="#sit" transform="translate(826 132) scale(-1 1)"/>
+<path class="top" d="M754 113H816V115.5H754Z"/><path class="ln" d="M764 115.5V132M806 115.5V132"/>
+<path class="bd" d="M694 53H844V67H694Z"/><text class="rl" x="702" y="63.6">Acoustic panels <tspan>20</tspan></text>
+<path class="fr" d="M694 53H844V132H694Z"/></a>
+
+<a class="z" href="https://office-pods-au.celionsupply.com/" data-slug="office-pods-au" aria-label="Office pods 32 products" style="--i:11">
+<path class="rm" d="M846 53H996V132H846Z"/><path class="lamp" fill="url(#gWarm)" opacity=".62" d="M846 67H996V132H846Z"/>
+<path class="dk" d="M858 83q0-3 3-3h24q3 0 3 3V132H858ZM900 81q0-3 3-3h80q3 0 3 3V132H900Z"/><path class="lt soft" d="M862 84h22v45h-22zM904 82h78v47h-78z"/>
+<use class="k" href="#man" x="872" y="129"/><use class="k" href="#sit" x="917" y="129"/><use class="k" href="#sit" transform="translate(969 129) scale(-1 1)"/><path class="k" d="M931 111h24v2.2h-24zM942 113h2v16h-2zM905 119h16v10h-16zM965 119h16v10h-16z"/>
+<path class="ln" d="M858 132V83q0-3 3-3h24q3 0 3 3V132M900 132V81q0-3 3-3h80q3 0 3 3V132"/>
+<path class="bd" d="M846 53H996V67H846Z"/><text class="rl" x="854" y="63.6">Office pods <tspan>32</tspan></text>
+<path class="fr" d="M846 53H996V132H846Z"/></a>
+
+<a class="z" href="https://ev-chargers-au.celionsupply.com/" data-slug="ev-chargers-au" aria-label="EV chargers 19 products" style="--i:12">
+<path class="rm t" d="M1018 207H1206V300H1018Z"/><path class="lamp" fill="url(#gCone)" d="M1048 221H1176L1206 300H1018Z"/>
+<path class="ln" d="M1036 221V300M1040 221V300M1184 221V300M1188 221V300"/><path class="lt" d="M1060 221h104v2h-104z"/>
+<path class="car" d="M1052 289q-2-13 9-14.5l11-1.5q9-10.5 22-10.5h13q12 0 20 10.5 13 1.2 14.5 7 1 5 .5 9h-8.5a9 9 0 0 0-18 0h-38a9 9 0 0 0-18 0Z"/><path class="gl" d="M1077 273.5q7-7.5 16-7.5h4v7.5ZM1101 266h5q9 0 15 7.5h-20Z"/><g class="wh"><circle cx="1068.5" cy="291" r="7.6"/><circle cx="1124.5" cy="291" r="7.6"/></g>
+<path class="dk" d="M1155 256q0-3 3-3h7q3 0 3 3V300h-13z"/><path class="ln" d="M1155 300V256q0-3 3-3h7q3 0 3 3V300M1155 276q-7 14-13 4"/><path class="lt" d="M1158 258h7v9h-7z"/>
+<use class="k p2" href="#man" x="1177" y="300"/>
+<path class="bd" d="M1018 207H1206V221H1018Z"/><path class="ln" d="M1018 207H1206V221H1018Z"/><text class="rl" x="1026" y="217.6">EV chargers <tspan>19</tspan></text>
+<path class="fr" d="M1018 207H1206V300H1018Z"/></a>
+
+<!-- Structure: everything the section plane cuts through -->
+<path class="cut" d="M156 131L282.5 104 409 131V137L282.5 110 156 137ZM165 137h4V240h-4ZM400 137h4V300h-4ZM400 132H694V137H400ZM404 216H694V221H404ZM540 137h2V300h-2ZM690 42h4V300h-4ZM996 42h4V300h-4ZM690 48h310v5H690ZM694 132H996V137H694ZM694 216H996V221H694ZM844 53h2V216h-2Z"/>
+<path class="ln" d="M862 48V26h56v22M862 32h56M930 48V34h22v14M956 48V34h22v14"/><circle class="ln f" cx="941" cy="41" r="4.5"/><circle class="ln f" cx="967" cy="41" r="4.5"/>
+<path class="cut" d="M-900 299H2200V301.5H-900Z"/>
+<g class="tree"><path d="M1227 300V268M1227 282l8-9"/><circle cx="1227" cy="254" r="21"/><circle cx="1241" cy="264" r="14"/></g>
 </svg>
-<div class="intro">Commercial &amp; Wholesale Supply — Brisbane, Australia</div>
-<h1><span id="productCount">677</span> Wholesale Products<br>Across <span id="divisionCount">31</span> Commercial Divisions</h1>
-<p class="hero-sub">Trade equipment for builders, electricians, cafes, warehouses and resorts, with container and pallet quoting from Brisbane, Australia.</p>
-<div class="actions"><a class="primary" href="#catalogue">Browse Full Catalogue</a><button id="bulk" disabled>Request Bulk Trade Quote</button></div>
+</div>
+<p class="wrap site-cap">Choose any space to see the products that fit it out.</p>
+</section>
+
+<section class="terms" aria-label="CELION trade terms"><div class="wrap terms-grid">
+<div class="term"><span class="term-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 14l2 2 4-4"/></svg></span><p><b>Quote before you pay</b><span>Price (excl. shipping), stock, freight &amp; lead time confirmed in writing</span></p></div>
+<div class="term"><span class="term-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 3 7.5 12 12l9-4.5zM3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5"/></svg></span><p><b>Volume tier pricing</b><span>Pallet, container &amp; repeat-supply rates on your quote</span></p></div>
+<div class="term"><span class="term-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h4"/></svg></span><p><b>ABN invoices · no GST added</b><span>Issued by Every Voice Pty Ltd, ABN 37 696 098 218</span></p></div>
+<div class="term"><span class="term-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 3.6 3.2 14.4 0 18M12 3c-3.2 3.6-3.2 14.4 0 18"/></svg></span><p><b>Australia-wide &amp; worldwide</b><span>Delivery quoted to your site, from single units to containers</span></p></div>
+<div class="term"><span class="term-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 11h12v10H6zM8.5 11V7.5a3.5 3.5 0 0 1 7 0V11M12 15v2"/></svg></span><p><b>Secure Stripe invoicing</b><span>Pay your confirmed invoice online through Stripe</span></p></div>
 </div></section>
 
 <section id="best-sellers" class="wrap best-sellers" aria-labelledby="featuredTitle">
 <div class="section-head">
 <div><p class="eyebrow">Popular Commercial Range</p><h2 id="featuredTitle">Best Sellers</h2></div>
-<p class="lede">High-demand trade equipment across our core divisions. Open any item for the full specification and trade price.</p>
+<div class="rail-head"><p class="lede">High-demand trade equipment across our core divisions. Set a quantity and add it to your quote, or open any item for full specifications.</p>
+<div class="rail-btns"><button type="button" class="rail-btn" data-rail="-1" aria-label="Scroll best sellers back">‹</button><button type="button" class="rail-btn" data-rail="1" aria-label="Scroll best sellers forward">›</button></div></div>
 </div>
-<div id="featuredGrid" class="featured-grid" aria-live="polite"></div>
+<div id="featuredGrid" class="featured-grid rail" role="group" aria-label="Best sellers"></div>
 </section>
 
 <section id="departments" class="wrap hub" aria-labelledby="hubTitle">
@@ -74,7 +272,94 @@
 <div><p class="eyebrow">Department Hub</p><h2 id="hubTitle">Shop by commercial department</h2></div>
 <p class="lede">Six focused departments, 31 specialist divisions and 677 wholesale products. Choose a department to reveal its divisions and filter the catalogue instantly.</p>
 </div>
-<div id="deptGrid" class="dept-grid" aria-live="polite"></div>
+<div id="deptGrid" class="dept-grid"></div>
+</section>
+
+<section id="industries" class="wrap hub" aria-labelledby="industryTitle">
+<div class="section-head">
+<div><p class="eyebrow">Buyer Industries</p><h2 id="industryTitle">Shop by buyer industry</h2>
+<p class="lede">15 buyer industries · Stock the full CELION range in your store or business, with one stockist quote per industry.</p></div>
+<button type="button" id="allIndustries" aria-controls="catalogue" aria-pressed="true">All Industries</button>
+</div>
+<div id="industryGrid" role="group" aria-labelledby="industryTitle"></div>
+</section>
+
+<section id="catalogue" class="wrap catalogue" aria-labelledby="catTitle">
+<div class="section-head cat-head">
+<div><p class="eyebrow">Wholesale Catalogue</p><h2 id="catTitle" tabindex="-1">Search, filter &amp; build your trade quote</h2></div>
+<div class="actions"><button type="button" id="padOpen2" class="btn-quiet" disabled>Quick Order by SKU</button><button type="button" id="catQuote" class="btn-quiet" disabled>Request Bulk Quote</button></div>
+</div>
+<div id="deptChips" class="chips" role="group" aria-label="Filter by department"></div>
+<label class="div-find">Find a division
+<input id="divFind" type="search" placeholder="Type a division name, then press enter" autocomplete="off" enterkeyhint="search">
+</label>
+<div id="filters" class="chips chips-sub" role="group" aria-label="Filter by division" hidden></div>
+<div id="nicheBanner" class="drink-banner niche-banner" hidden>
+<div><strong id="nicheName"></strong><p id="nicheRange"></p>
+<p id="nicheDrink" hidden>CELION Drink Pre-Launch EOI — register distributor interest. No stock currently on hand.</p>
+<a href="#industries">Change industry</a></div>
+<button type="button" class="primary" id="nicheRfq">Request Full Niche Stockist Quote</button>
+</div>
+<div class="cat-bar">
+<div class="cat-status"><span id="results" role="status">Loading products…</span><div id="activeFilters" class="active-filters"></div></div>
+<div class="cat-controls">
+<label class="sort-wrap"><span>Sort</span><select id="sort" aria-label="Sort products"><option value="featured">Featured / best match</option><option value="price-asc">Price: Low to High</option><option value="price-desc">Price: High to Low</option><option value="name">Name A–Z</option></select></label>
+<div class="view-toggle" role="group" aria-label="Catalogue layout"><button type="button" id="viewGrid" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Grid</button><button type="button" id="viewList" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h4v4H4zM11 6h9v2h-9zM4 15h4v4H4zM11 16h9v2h-9z"/></svg>List</button></div>
+</div>
+</div>
+<div id="drinkBanner" class="drink-banner" hidden>
+<div><strong>CELION Drink Pre-Launch EOI</strong><p>Functional beverage range in pre-launch. Wholesale and distributor expressions of interest are open — no stock currently on hand and no therapeutic or health claims made.</p></div>
+<button type="button" class="primary" id="drinkBannerRfq">Register Distributor Interest</button>
+</div>
+<noscript><p class="empty">The interactive catalogue needs JavaScript switched on. You can still <a href="/products/">browse the full product list</a> or email <a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a>.</p></noscript>
+<div id="grid" class="product-grid"></div>
+<div class="actions center" hidden id="pages"><button type="button" class="primary" id="more">Load More Products</button><button type="button" id="all" class="btn-quiet">Show All</button></div>
+</section>
+
+<section id="how-to-order" class="wrap how" aria-labelledby="howTitle">
+<div class="section-head">
+<div><p class="eyebrow">Trade Ordering</p><h2 id="howTitle">How trade ordering works</h2></div>
+<p class="lede">No account or payment is needed to request pricing. Every order is quoted first, so you approve exact pricing, freight and lead time before you pay.</p>
+</div>
+<ol class="steps">
+<li><span class="step-n" aria-hidden="true">1</span><h3>Build your quote</h3><p>Add products and quantities to your Trade Quote Cart, or paste a list of SKUs into Quick Order.</p></li>
+<li><span class="step-n" aria-hidden="true">2</span><h3>Send your request</h3><p>Add your company, delivery location and timing. The request opens in your own email app so you can review it before sending.</p></li>
+<li><span class="step-n" aria-hidden="true">3</span><h3>Receive a formal quote</h3><p>We confirm price, volume rates, stock, freight and lead time in writing — nothing is charged at this stage.</p></li>
+<li><span class="step-n" aria-hidden="true">4</span><h3>Approve &amp; pay by ABN invoice</h3><p>Every Voice Pty Ltd issues an ABN invoice for the confirmed quote, payable online through a secure Stripe invoice.</p></li>
+</ol>
+<div class="how-grid">
+<div class="how-card how-account">
+<p class="eyebrow">Trade Accounts</p>
+<h3>Buying regularly or stocking a range?</h3>
+<p>Register your business once for faster repeat quotes and stockist pricing. You can also save your trade details on this computer so every quote form fills itself in.</p>
+<p id="accountStatus" class="account-status" hidden></p>
+<div class="actions"><button type="button" class="primary" id="accountOpen" disabled>Register a Trade Account</button><button type="button" id="padOpen3" class="btn-quiet" disabled>Quick Order by SKU</button></div>
+</div>
+<div class="how-card how-invoice">
+<p class="eyebrow">Invoicing &amp; GST</p>
+<h3>ABN invoices — no GST added</h3>
+<p>CELION is a registered business name of Every Voice Pty Ltd (ABN 37 696 098 218). Every Voice Pty Ltd issues ABN invoices — not GST tax invoices — until it is registered for GST, so no GST is added to any quote or invoice.</p>
+<p class="how-small">All prices are estimates in Australian dollars (AUD) and are confirmed on your formal quote. Excludes shipping (AU freight quoted per order).</p>
+</div>
+</div>
+</section>
+
+<section id="celion-drink" class="wrap drink-section" aria-labelledby="drinkTitle">
+<div class="drink-card">
+<div class="drink-copy">
+<p class="eyebrow">Pre-Launch · Wholesale &amp; Distributor EOI</p>
+<h2 id="drinkTitle">CELION Drink — Functional Beverage Range</h2>
+<p class="drink-sub">Pre-Launch · Wholesale &amp; Distributor Expression of Interest</p>
+<p>Commercial trade presentation, distributor catalogue, and distributor sourcing brief ready for Australian and international beverage distributors. Final formulation, RRP, MOQ, shelf-life, and FSANZ/TGA compliance pathway confirmed prior to production — no stock currently on hand and no therapeutic or health claims made.</p>
+<div class="actions"><button type="button" class="primary" id="drinkRfq">Register Distributor Interest</button><button type="button" id="drinkDivisions" class="btn-quiet">View Drink &amp; Beverage Divisions</button></div>
+</div>
+<div class="drink-facts" aria-label="CELION Drink pre-launch materials">
+<span class="drink-fact">Commercial trade presentation</span>
+<span class="drink-fact">Distributor catalogue</span>
+<span class="drink-fact">Distributor sourcing brief</span>
+<span class="drink-fact subtle">Pre-launch EOI only · no stock on hand</span>
+</div>
+</div>
 </section>
 
 <section id="storefronts" class="wrap hub" aria-labelledby="storefrontsTitle">
@@ -117,66 +402,27 @@
 </div>
 </section>
 
-<section id="industries" class="wrap hub" aria-labelledby="industryTitle">
-<div class="section-head">
-<div><h2 id="industryTitle">Shop by buyer industry</h2>
-<p>15 buyer industries · Stock the full CELION range in your store or business</p></div>
-<button id="allIndustries" aria-controls="catalogue" aria-pressed="true">All Industries</button>
-</div>
-<div id="industryGrid" role="group" aria-labelledby="industryTitle"></div>
-</section>
-
-<div class="benefits wrap"><span>Direct Container &amp; Pallet Quoting</span><span>Volume Tier Pricing</span><span>Worldwide &amp; AU Delivery</span><span>Quote before you pay</span><span>Formal Trade Quotes &amp; Invoices</span></div>
-
-<section id="celion-drink" class="wrap drink-section" aria-labelledby="drinkTitle">
-<div class="drink-card">
-<div class="drink-copy">
-<p class="eyebrow">Pre-Launch · Wholesale &amp; Distributor EOI</p>
-<h2 id="drinkTitle">CELION Drink — Functional Beverage Range</h2>
-<p class="drink-sub">Pre-Launch · Wholesale &amp; Distributor Expression of Interest</p>
-<p>Commercial trade presentation, distributor catalogue, and distributor sourcing brief ready for Australian and international beverage distributors. Final formulation, RRP, MOQ, shelf-life, and FSANZ/TGA compliance pathway confirmed prior to production — no stock currently on hand and no therapeutic or health claims made.</p>
-<div class="actions"><button class="primary" id="drinkRfq">Register Distributor Interest</button><button id="drinkDivisions">View Drink &amp; Beverage Divisions</button></div>
-</div>
-<div class="drink-facts" aria-label="CELION Drink pre-launch materials">
-<span class="drink-fact">Commercial trade presentation</span>
-<span class="drink-fact">Distributor catalogue</span>
-<span class="drink-fact">Distributor sourcing brief</span>
-<span class="drink-fact subtle">Pre-launch EOI only · no stock on hand</span>
-</div>
-</div>
-</section>
-
-<section id="catalogue" class="wrap">
-<div class="row cat-top"><h2>Wholesale catalogue</h2><select id="sort" aria-label="Sort products"><option>Featured</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Name A-Z</option></select></div>
-<div id="nicheBanner" class="drink-banner" hidden>
-<div><strong id="nicheName"></strong><p id="nicheRange"></p>
-<p id="nicheDrink" hidden>CELION Drink Pre-Launch EOI — register distributor interest. No stock currently on hand.</p>
-<a href="#industries">Change industry</a></div>
-<button class="primary" id="nicheRfq">Request Full Niche Stockist Quote</button>
-</div>
-<div id="filters"></div>
-<div class="row status-row"><span id="results" role="status">Loading products…</span></div>
-<div id="drinkBanner" class="drink-banner" hidden>
-<div><strong>CELION Drink Pre-Launch EOI</strong><p>Functional beverage range in pre-launch. Wholesale and distributor expressions of interest are open — no stock currently on hand and no therapeutic or health claims made.</p></div>
-<button class="primary" id="drinkBannerRfq">Register Distributor Interest</button>
-</div>
-<div id="grid"></div>
-<div class="actions center" hidden id="pages"><button class="primary" id="more">Load More Products</button><button id="all">Show All</button></div>
-</section>
 <section id="enquiries" class="wrap enquiries" aria-labelledby="enqTitle">
 <div class="enq-card">
 <div class="enq-copy">
 <p class="eyebrow">Trade Enquiries</p>
 <h2 id="enqTitle">Talk to CELION about your next order</h2>
-<p>Quotes, container and pallet supply, stockist pricing and distributor enquiries. Send your details and we will reply by email. The contact address is in the page footer.</p>
+<p>Quotes, container and pallet supply, stockist pricing and distributor enquiries. Send your details and we will reply by email.</p>
+<a class="enq-mail" href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a>
+<ul class="enq-points">
+<li>Formal quotes confirm price (excl. shipping), stock, freight &amp; lead time</li>
+<li>ABN invoices from Every Voice Pty Ltd · no GST added</li>
+<li>Brisbane, QLD · supplying Australia &amp; worldwide</li>
+</ul>
 </div>
 <form id="enqForm" class="enq-form" novalidate>
 <label>Name<input name="name" autocomplete="name" required></label>
 <label>Company<input name="company" autocomplete="organization" required></label>
-<label class="enq-wide">Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Phone <span class="opt">(optional)</span><input name="phone" type="tel" autocomplete="tel"></label>
 <label class="enq-wide">Message / Product Interest<textarea name="message" rows="4" required placeholder="Products, quantities, delivery location"></textarea></label>
 <p id="enqNotice" class="enq-status" role="status" aria-live="polite"></p>
-<div class="actions"><button class="primary" type="submit">Send Enquiry</button><button type="button" id="enqCopy">Copy Enquiry</button></div>
+<div class="actions"><button class="primary" type="submit">Send Enquiry</button><button type="button" id="enqCopy" class="btn-quiet">Copy Enquiry</button></div>
 <textarea hidden readonly id="enqManual" aria-label="Enquiry text"></textarea>
 </form>
 </div>
@@ -187,18 +433,71 @@
 <nav class="seo-directory" aria-label="Product divisions"><div class="wrap"><h2>Wholesale supply by division</h2><ul><li><a href="/products/">All 677 products</a></li><li><a href="https://caravan-lithium-au.celionsupply.com/">12V Lithium &amp; Off-Grid Power</a> <span class="seo-domain">caravan-lithium-au.celionsupply.com</span></li><li><a href="https://office-pods-au.celionsupply.com/">Acoustic Office Pods</a> <span class="seo-domain">office-pods-au.celionsupply.com</span></li><li><a href="https://acoustic-panels-au.celionsupply.com/">Acoustic Panels</a> <span class="seo-domain">acoustic-panels-au.celionsupply.com</span></li><li><a href="https://celion-batteries.celionsupply.com/">Batteries &amp; Energy Storage</a> <span class="seo-domain">celion-batteries.celionsupply.com</span></li><li><a href="https://building-materials-r-us.celionsupply.com/">Building Materials</a> <span class="seo-domain">building-materials-r-us.celionsupply.com</span></li><li><a href="https://coldroom-panels-au.celionsupply.com/">Cold Room Panels</a> <span class="seo-domain">coldroom-panels-au.celionsupply.com</span></li><li><a href="https://smart-locks-au.celionsupply.com/">Commercial Access &amp; Smart Locks</a> <span class="seo-domain">smart-locks-au.celionsupply.com</span></li><li><a href="https://security-cctv-au.celionsupply.com/">Commercial CCTV &amp; Security</a> <span class="seo-domain">security-cctv-au.celionsupply.com</span></li><li><a href="https://coffee-supply-au.celionsupply.com/">Commercial Coffee Supply</a> <span class="seo-domain">coffee-supply-au.celionsupply.com</span></li><li><a href="https://dehumidifiers-au.celionsupply.com/">Commercial Dehumidifiers</a> <span class="seo-domain">dehumidifiers-au.celionsupply.com</span></li><li><a href="https://drone-power-au.celionsupply.com/">Commercial Drone Power</a> <span class="seo-domain">drone-power-au.celionsupply.com</span></li><li><a href="https://espresso-machines-au.celionsupply.com/">Commercial Espresso Machines</a> <span class="seo-domain">espresso-machines-au.celionsupply.com</span></li><li><a href="https://ev-chargers-au.celionsupply.com/">Commercial EV Chargers</a> <span class="seo-domain">ev-chargers-au.celionsupply.com</span></li><li><a href="https://ice-machines-au.celionsupply.com/">Commercial Ice Machines</a> <span class="seo-domain">ice-machines-au.celionsupply.com</span></li><li><a href="https://highbay-led-au.celionsupply.com/">Commercial LED Lighting</a> <span class="seo-domain">highbay-led-au.celionsupply.com</span></li><li><a href="https://commercial-fridges-au.celionsupply.com/">Commercial Refrigeration</a> <span class="seo-domain">commercial-fridges-au.celionsupply.com</span></li><li><a href="https://ro-water-au.celionsupply.com/">Commercial RO Water Systems</a> <span class="seo-domain">ro-water-au.celionsupply.com</span></li><li><a href="https://sauna-icebath-au.celionsupply.com/">Commercial Saunas &amp; Ice Baths</a> <span class="seo-domain">sauna-icebath-au.celionsupply.com</span></li><li><a href="https://shade-sails-au.celionsupply.com/">Commercial Shade Structures</a> <span class="seo-domain">shade-sails-au.celionsupply.com</span></li><li><a href="https://stainless-kitchens-au.celionsupply.com/">Commercial Stainless Kitchens</a> <span class="seo-domain">stainless-kitchens-au.celionsupply.com</span></li><li><a href="https://water-filtration-au.celionsupply.com/">Commercial Water Filtration</a> <span class="seo-domain">water-filtration-au.celionsupply.com</span></li><li><a href="https://celion-concrete.celionsupply.com/">Concrete Sleepers</a> <span class="seo-domain">celion-concrete.celionsupply.com</span></li><li><a href="https://diesel-generators-au.celionsupply.com/">Diesel Generators</a> <span class="seo-domain">diesel-generators-au.celionsupply.com</span></li><li><a href="https://marine-hardware-au.celionsupply.com/">Marine Hardware</a> <span class="seo-domain">marine-hardware-au.celionsupply.com</span></li><li><a href="https://argosy-marine-au.celionsupply.com/">Marine Supply</a> <span class="seo-domain">argosy-marine-au.celionsupply.com</span></li><li><a href="https://prefab-cabins-au.celionsupply.com/">Modular Cabins &amp; Site Offices</a> <span class="seo-domain">prefab-cabins-au.celionsupply.com</span></li><li><a href="https://crystal-imports-au.celionsupply.com/">Natural Crystals Wholesale</a> <span class="seo-domain">crystal-imports-au.celionsupply.com</span></li><li><a href="https://solar-inverters-au.celionsupply.com/">Off-Grid Solar Inverters</a> <span class="seo-domain">solar-inverters-au.celionsupply.com</span></li><li><a href="https://zyl-stone.celionsupply.com/">Sintered Stone</a> <span class="seo-domain">zyl-stone.celionsupply.com</span></li><li><a href="https://solar-pumps-au.celionsupply.com/">Solar Bore &amp; Farm Pumps</a> <span class="seo-domain">solar-pumps-au.celionsupply.com</span></li><li><a href="https://celion-switchgear.celionsupply.com/">Switchgear &amp; Electrical</a> <span class="seo-domain">celion-switchgear.celionsupply.com</span></li></ul></div></nav>
 <style>.seo-directory{padding:26px 0;border-top:1px solid var(--line);font-size:14px}.seo-directory h2{font-size:16px;margin:0 0 10px}.seo-directory ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px 16px}.seo-directory a{color:var(--seo-accent);text-decoration:none}.seo-directory .seo-domain{color:var(--muted);font-size:12px}</style>
 <!-- /seo-layer:directory -->
-<footer><div class="wrap">CELION — a registered business name of Every Voice Pty Ltd (ABN 37 696 098 218, ACN 696 098 218) · Brisbane, QLD, Australia · Global &amp; Australian B2B Supply · <a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a> · Not registered for GST — no GST added.</div></footer>
-<dialog id="panel" aria-labelledby="heading"><div class="row top"><h2 id="heading"></h2><button aria-label="Close" id="close">×</button></div><div id="content"></div>
-<form hidden id="request">
+<footer class="site-footer">
+<div class="wrap fgrid">
+<div class="fbrand">
+<a href="/" class="brand"><svg width="34" height="38" viewBox="0 0 40 44" fill="currentColor" aria-hidden="true"><path d="M20 0 39 11 31 16 20 10 9 16v12l11 6 11-6 8 5-19 11L1 33V11Z"/><path d="m20 15 12 7-12 7-6-4v-6Z"/></svg><span>CELION<small>Global B2B Wholesale</small></span></a>
+<p>CELION — a registered business name of Every Voice Pty Ltd (ABN 37 696 098 218, ACN 696 098 218) · Brisbane, QLD, Australia · Global &amp; Australian B2B Supply</p>
+</div>
+<div class="fcol"><h3>Shop</h3><ul>
+<li><a href="#catalogue">Wholesale catalogue</a></li>
+<li><a href="#departments">Departments</a></li>
+<li><a href="#industries">Buyer industries</a></li>
+<li><a href="#best-sellers">Best sellers</a></li>
+<li><a href="#storefronts">Division storefronts</a></li>
+</ul></div>
+<div class="fcol"><h3>Trade ordering</h3><ul>
+<li><a href="#how-to-order">How to order</a></li>
+<li><button type="button" class="flink" data-open="pad">Quick order by SKU</button></li>
+<li><button type="button" class="flink" data-open="quote">Request a bulk quote</button></li>
+<li><button type="button" class="flink" data-open="account">Register a trade account</button></li>
+<li><a href="#celion-drink">CELION Drink distributor EOI</a></li>
+</ul></div>
+<div class="fcol"><h3>Contact</h3><ul>
+<li><a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a></li>
+<li>Brisbane, QLD, Australia</li>
+<li><a href="#enquiries">Send a trade enquiry</a></li>
+</ul></div>
+</div>
+<div class="wrap flegal">
+<p>Not registered for GST — no GST added. Every Voice Pty Ltd issues ABN invoices (not GST tax invoices) until GST-registered. All prices are estimates in AUD and are confirmed on your formal quote. Excludes shipping (AU freight quoted per order).</p>
+<p>© <span id="year">2026</span> Every Voice Pty Ltd · <a href="https://celionsupply.com/">celionsupply.com</a></p>
+</div>
+</footer>
+
+<dialog id="panel" aria-labelledby="heading"><div class="row top"><h2 id="heading"></h2><button type="button" aria-label="Close" id="close">×</button></div><div id="content"></div>
+<form hidden id="request" class="rfq-form">
 <label>Company Name<input name="company" autocomplete="organization" required></label>
-<label>ABN / Tax ID<input name="tax"></label>
+<label>ABN / Tax ID<input name="tax" autocomplete="off"></label>
 <label>Contact Name<input name="contact" autocomplete="name" required></label>
 <label>Email<input name="email" type="email" autocomplete="email" required></label>
 <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
-<label>Delivery City &amp; Country<input name="delivery"></label>
-<label>Notes<textarea name="notes" rows="3" placeholder="Products, quantities, delivery requirements or invoice details"></textarea></label>
+<label>Delivery Suburb, Postcode &amp; Country<input name="delivery" autocomplete="off"></label>
+<label>Order Type<select name="ordertype"><option value="">Select (optional)</option><option>One-off order</option><option>Project / tender</option><option>Repeat supply</option><option>Stockist / reseller</option><option>Distributor</option></select></label>
+<label>Required By<input name="needed" type="date"></label>
+<label class="rfq-wide">Notes<textarea name="notes" rows="3" placeholder="Products, quantities, delivery requirements or invoice details"></textarea></label>
+<label class="rfq-wide rfq-check"><input type="checkbox" name="remember"> Save my trade details on this device for future quotes</label>
 <p id="notice" role="status"></p>
-<div class="actions"><button class="primary">Email Quote Request</button><button type="button" id="copy">Copy Quote Summary</button></div>
+<div class="actions"><button class="primary" id="sendQuote">Email quote request</button><button type="button" id="copy">Copy summary</button><button type="button" id="formSheet" hidden>Print or save as PDF</button><button type="button" id="csv" hidden>Download spreadsheet</button></div>
+<p class="rfq-legal">Sent to jeremy@everyvoicegroup.com. Excludes shipping (AU freight quoted per order). Quotes and invoices are issued by Every Voice Pty Ltd (ABN 37 696 098 218) as ABN invoices — not GST tax invoices — until GST-registered. No GST is added.</p>
 <textarea hidden readonly id="manual" aria-label="Quote summary"></textarea>
 </form></dialog>
+
+<aside id="tray" class="tray" aria-label="Product comparison" hidden><div class="wrap tray-row">
+<ul id="trayItems" class="tray-items"></ul>
+<p id="trayText"></p>
+<div class="actions"><button type="button" class="primary" id="trayGo">Compare</button><button type="button" class="btn-text" id="trayClear">Clear</button></div>
+</div></aside>
+
+<dialog id="lightbox" class="lightbox" aria-labelledby="lbTitle">
+<div class="lb-top"><p id="lbTitle"></p><span id="lbCount"></span><button type="button" class="btn-quiet" id="lbZoom">Zoom in</button><button type="button" class="round" id="lbClose" aria-label="Close photos">×</button></div>
+<div class="lb-stage" id="lbStage"><div class="lb-track" id="lbTrack"></div><button type="button" class="slide prev" id="lbPrev" aria-label="Previous photo">‹</button><button type="button" class="slide next" id="lbNext" aria-label="Next photo">›</button></div>
+<div class="lb-foot"><p id="lbCap" class="vcap" role="status"></p><p id="lbNote" class="photo-note"></p><div id="lbThumbs" class="thumbs" role="group" aria-label="Product photos"></div></div>
+</dialog>
+
+<div id="toast" class="toast" hidden><span id="toastMsg"></span><button type="button" id="toastView">View quote cart</button></div>
+<p id="live" class="sr-only" role="status" aria-live="polite"></p>
+
+<!-- Filled by app.js when a buyer prints or saves the quote sheet as a PDF. Hidden on screen. -->
+<section id="sheet" class="sheet"></section>
 </body></html>
