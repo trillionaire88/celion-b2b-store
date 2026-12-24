@@ -89,8 +89,8 @@ const description = (p,full=false) => `<p>${escapeHTML(p.blurb)}</p><ul>${p.spec
 <div class="price">Est. ${price(p)}<small>Confirmed on your quote</small></div>`;
 function card(p){
   const g=p.gallery, multi=g.length>1;
-  const shots=g.map((x,i)=>`<img loading="lazy" src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`).join('');
-  const figure=multi?`<figure class="pair">${shots}</figure>`:`<figure>${shots}</figure>`;
+  const shots=(g.length>2?g.slice(0,1):g).map((x,i)=>`<img loading="lazy" src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`).join('');
+  const figure=g.length===2?`<figure class="pair">${shots}</figure>`:`<figure>${shots}</figure>`;
   return `<article data-id="${p.id}" data-idx="0"><div class="photo-wrap"><button class="photo" data-action="view" aria-label="View details: ${escapeHTML(p.name)}">${figure}</button>`+
   (g.length>2?`<button class="slide prev" data-slide="-1" aria-label="Previous photo">‹</button><button class="slide next" data-slide="1" aria-label="Next photo">›</button><span class="counter" aria-live="polite">1 / ${g.length}</span><div class="dots">${g.map((_,i)=>`<button data-slide-to="${i}" aria-label="Show photo ${i+1} of ${g.length}" aria-current="${i===0}"></button>`).join('')}</div>`:'')+`</div>
   <div class="body">${info(p)}<h3><button data-action="view">${escapeHTML(p.name)}</button></h3>${description(p)}
@@ -227,7 +227,7 @@ $('panel').onclick=e=>{
 };
 function viewer(p,i){
   const g=p.gallery, n=g.length, multi=n>1;
-  const pics=multi
+  const pics=n===2
     ? `<div class="pair">${g.map((x,k)=>`<img ${k===0?'id="vimg"':''} src="${escapeHTML(x.src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,k))}">`).join('')}</div>`
     : `<img id="vimg" src="${escapeHTML(g[i].src)}" alt="${escapeHTML(p.name)} — ${escapeHTML(viewLabel(g,i))}">`;
   return `<div class="viewer"><div class="vmain">${pics}`+
@@ -354,7 +354,10 @@ function quote(rows,isDrink=false,industry=null){
   const initial=stockistSubject+(industry?.drink?'\nCELION Drink Pre-Launch EOI — please include distributor details.':'');
   notes.value=drafts.get(quoteKey)||(distributor?interest:initial);
   order=rows;
-  openPanel('Commercial RFQ',distributor?
+  const f=$('request').elements;
+  f.delivery.parentElement.firstChild.textContent=distributor?'Sales Region':'Delivery City & Country';
+  $('request').querySelector('.actions .primary').textContent=distributor?'Email Expression of Interest':'Email Quote Request';
+  openPanel(distributor?'CELION Drink Distributor Interest':'Commercial RFQ',distributor?
   '<p>Register for CELION Drink pre-launch distribution. Include your sales region and expected volumes in Notes.</p>':industry?
   `<p>Request stockist pricing for all ${industry.count} products across ${industry.group.length} divisions. Include your delivery region and expected volumes in Notes.</p>`:rows.length?`
   <div class="items"><table><thead><tr><th>SKU</th><th>Qty</th><th>Est. unit price</th></tr></thead><tbody>
