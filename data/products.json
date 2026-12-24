@@ -6552,25 +6552,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 6930.0,
     "badge": "",
-    "img": "img/products/commercial-fridges-au/SKOPE-BME1500N-A-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/SKOPE-BME1500N-A.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/SKOPE-BME1500N-A-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-BME1500N-A-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-BME1500N-A-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-BME1500N-A-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/SKOPE-BME1500N-A.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6628,25 +6616,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 7670.0,
     "badge": "",
-    "img": "img/products/commercial-fridges-au/SKOPE-RF8-PPZ-3SD-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/SKOPE-RF8-PPZ-3SD.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF8-PPZ-3SD-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF8-PPZ-3SD-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF8-PPZ-3SD-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF8-PPZ-3SD-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/SKOPE-RF8-PPZ-3SD.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6818,25 +6794,13 @@
     "price_note": "TRADE PRICE · CONFIRMED BEFORE YOU PAY",
     "price_num": 3490.0,
     "badge": "New",
-    "img": "img/products/commercial-fridges-au/CL-3DR-BLK-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/CL-3DR-BLK.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/CL-3DR-BLK-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-3DR-BLK-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-3DR-BLK-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-3DR-BLK-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/CL-3DR-BLK.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6856,25 +6820,13 @@
     "price_note": "TRADE PRICE · CONFIRMED BEFORE YOU PAY",
     "price_num": 3290.0,
     "badge": "New",
-    "img": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/CL-3DOOR-GLASS.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/CL-3DOOR-GLASS.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -8426,25 +8378,13 @@
     "price_note": "TRADE PRICE",
     "price_num": 450.0,
     "badge": "",
-    "img": "img/products/crystal-imports-au/CQ001-extra.jpg",
-    "photocap": "Indicative visual — exact piece photo sent with your trade quote",
+    "img": "img/products/crystal-imports-au/CQ001.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/crystal-imports-au/CQ001-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CQ001-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CQ001-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CQ001-use.jpg",
-        "label": "In use"
+        "src": "img/products/crystal-imports-au/CQ001.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -8769,28 +8709,12 @@
     "price_num": 2490.0,
     "badge": "",
     "img": "img/products/dehumidifiers-au/DZ-POOL-65.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/dehumidifiers-au/DZ-POOL-65.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-POOL-65-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-POOL-65-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-POOL-65-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-POOL-65-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -8966,25 +8890,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 2970.0,
     "badge": "",
-    "img": "img/products/dehumidifiers-au/CSXD85LH-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/dehumidifiers-au/CSXD85LH.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/dehumidifiers-au/CSXD85LH-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/CSXD85LH-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/CSXD85LH-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/CSXD85LH-use.jpg",
-        "label": "In use"
+        "src": "img/products/dehumidifiers-au/CSXD85LH.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -9004,25 +8916,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1420.0,
     "badge": "",
-    "img": "img/products/dehumidifiers-au/GFX-FLOW-080-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/dehumidifiers-au/GFX-FLOW-080.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/dehumidifiers-au/GFX-FLOW-080-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/GFX-FLOW-080-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/GFX-FLOW-080-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/GFX-FLOW-080-use.jpg",
-        "label": "In use"
+        "src": "img/products/dehumidifiers-au/GFX-FLOW-080.jpg",
+        "label": "Front studio view"
       }
     ]
   },
