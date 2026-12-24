@@ -5849,25 +5849,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 813.0,
     "badge": "",
-    "img": "img/products/coldroom-panels-au/EPSDDKWW50-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/coldroom-panels-au/EPSDDKWW50.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/coldroom-panels-au/EPSDDKWW50-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/EPSDDKWW50-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/EPSDDKWW50-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/EPSDDKWW50-use.jpg",
-        "label": "In use"
+        "src": "img/products/coldroom-panels-au/EPSDDKWW50.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6073,25 +6061,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 58.0,
     "badge": "",
-    "img": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC-use.jpg",
-        "label": "In use"
+        "src": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6218,28 +6194,12 @@
     "price_num": 2490.0,
     "badge": "",
     "img": "img/products/commercial-fridges-au/CL-UPRIGHT-SS.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/commercial-fridges-au/CL-UPRIGHT-SS.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UPRIGHT-SS-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UPRIGHT-SS-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UPRIGHT-SS-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UPRIGHT-SS-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -6260,28 +6220,12 @@
     "price_num": 1990.0,
     "badge": "",
     "img": "img/products/commercial-fridges-au/CL-FREEZER-1D.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/commercial-fridges-au/CL-FREEZER-1D.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-FREEZER-1D-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-FREEZER-1D-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-FREEZER-1D-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-FREEZER-1D-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -6377,25 +6321,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 3180.0,
     "badge": "",
-    "img": "img/products/commercial-fridges-au/SKOPE-TCE1000N-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/SKOPE-TCE1000N.jpg",
+    "photocap": "",
     "featured": true,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/SKOPE-TCE1000N-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-TCE1000N-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-TCE1000N-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-TCE1000N-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/SKOPE-TCE1000N.jpg",
+        "label": "Front studio view"
       }
     ],
     "featured_rank": 7
@@ -6416,25 +6348,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 4590.0,
     "badge": "",
-    "img": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6530,25 +6450,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 3660.0,
     "badge": "",
-    "img": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2SD-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2SD.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2SD-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2SD-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2SD-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2SD-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2SD.jpg",
+        "label": "Front studio view"
       }
     ]
   },
