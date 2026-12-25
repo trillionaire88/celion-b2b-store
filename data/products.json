@@ -1889,8 +1889,8 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D-5.jpg",
-        "label": "Rear & connections / back panel view"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -1917,6 +1917,14 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D-5.jpg",
+        "label": "Rear & connections / back panel view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1240D-6.jpg",
+        "label": "Close-up build quality, material & controls detail view"
       }
     ]
   },
@@ -1969,6 +1977,10 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-BCDCN1225.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-BCDCN1225-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -21318,25 +21330,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 2030.4,
     "badge": "",
-    "img": "img/products/water-filtration-au/CT-DAVEY-AQS-S-extra.jpg",
-    "photocap": "Indicative image — exact model photo and spec sheet sent with quote",
+    "img": "img/products/water-filtration-au/CT-DAVEY-AQS-S.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/water-filtration-au/CT-DAVEY-AQS-S-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/water-filtration-au/CT-DAVEY-AQS-S-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/water-filtration-au/CT-DAVEY-AQS-S-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/water-filtration-au/CT-DAVEY-AQS-S-use.jpg",
-        "label": "In use"
+        "src": "img/products/water-filtration-au/CT-DAVEY-AQS-S.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -21356,25 +21356,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 1390.0,
     "badge": "New",
-    "img": "img/products/water-filtration-au/CT-TRIPLE-UV-extra.jpg",
-    "photocap": "Indicative image — exact model photo and spec sheet sent with quote",
+    "img": "img/products/water-filtration-au/CT-TRIPLE-UV.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/water-filtration-au/CT-TRIPLE-UV-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/water-filtration-au/CT-TRIPLE-UV-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/water-filtration-au/CT-TRIPLE-UV-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/water-filtration-au/CT-TRIPLE-UV-use.jpg",
-        "label": "In use"
+        "src": "img/products/water-filtration-au/CT-TRIPLE-UV.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -21950,25 +21938,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 2035.5,
     "badge": "",
-    "img": "img/products/zyl-stone/CELION-ST-012-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/zyl-stone/CELION-ST-012.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/zyl-stone/CELION-ST-012-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/zyl-stone/CELION-ST-012-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/zyl-stone/CELION-ST-012-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/zyl-stone/CELION-ST-012-use.jpg",
-        "label": "In use"
+        "src": "img/products/zyl-stone/CELION-ST-012.jpg",
+        "label": "Front studio view"
       }
     ]
   },
