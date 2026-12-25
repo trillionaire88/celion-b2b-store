@@ -1476,6 +1476,10 @@
       {
         "src": "img/products/argosy-marine-au/AP-DOCK-FLOAT.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/argosy-marine-au/AP-DOCK-FLOAT-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -18183,25 +18187,13 @@
     "price_note": "TRADE PRICE · VOLUME RATES ON REQUEST",
     "price_num": 201.6,
     "badge": "",
-    "img": "img/products/smart-locks-au/YALE-UNITY-SSD-MB-extra.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/YALE-UNITY-SSD-MB.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/YALE-UNITY-SSD-MB-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/YALE-UNITY-SSD-MB-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/YALE-UNITY-SSD-MB-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/YALE-UNITY-SSD-MB-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/YALE-UNITY-SSD-MB.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -18221,25 +18213,13 @@
     "price_note": "TRADE PRICE · VOLUME RATES ON REQUEST",
     "price_num": 366.3,
     "badge": "",
-    "img": "img/products/smart-locks-au/LOCKLY-VISAGE-extra.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/smart-locks-au/LOCKLY-VISAGE.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/smart-locks-au/LOCKLY-VISAGE-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/LOCKLY-VISAGE-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/LOCKLY-VISAGE-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/LOCKLY-VISAGE-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/LOCKLY-VISAGE.jpg",
+        "label": "Front studio view"
       }
     ]
   },
