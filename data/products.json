@@ -149,8 +149,8 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/acoustic-panels-au/SC-CONC-INT-1200-2.jpg",
-        "label": "Three-quarter angle & structural detail view"
+        "src": "img/products/acoustic-panels-au/SC-CONC-INT-1200-8.jpg",
+        "label": "Warehouse / trade-scale deployment view"
       }
     ]
   },
@@ -177,6 +177,10 @@
       {
         "src": "img/products/acoustic-panels-au/SC-CLOUD-1200.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-CLOUD-1200-8.jpg",
+        "label": "Warehouse / trade-scale deployment view"
       }
     ]
   },
@@ -10979,28 +10983,12 @@
     "price_num": 7780.0,
     "badge": "Best seller",
     "img": "img/products/espresso-machines-au/BT-2GROUP-PRO.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": true,
     "images": [
       {
         "src": "img/products/espresso-machines-au/BT-2GROUP-PRO.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/espresso-machines-au/BT-2GROUP-PRO-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/espresso-machines-au/BT-2GROUP-PRO-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/espresso-machines-au/BT-2GROUP-PRO-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/espresso-machines-au/BT-2GROUP-PRO-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ],
     "featured_rank": 9
@@ -11522,25 +11510,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 490.0,
     "badge": "New",
-    "img": "img/products/espresso-machines-au/BT-WATER-FILTER-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/espresso-machines-au/BT-WATER-FILTER.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/espresso-machines-au/BT-WATER-FILTER-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/espresso-machines-au/BT-WATER-FILTER-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/espresso-machines-au/BT-WATER-FILTER-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/espresso-machines-au/BT-WATER-FILTER-use.jpg",
-        "label": "In use"
+        "src": "img/products/espresso-machines-au/BT-WATER-FILTER.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -11643,28 +11619,12 @@
     "price_num": 4290.0,
     "badge": "",
     "img": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/ev-chargers-au/VF-AC22-DUAL.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-AC22-DUAL-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -11833,25 +11793,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 23800.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-DC40-DUAL-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-DC40-DUAL.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-DC40-DUAL-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-DC40-DUAL-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-DC40-DUAL-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-DC40-DUAL-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-DC40-DUAL.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -11899,25 +11847,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 10625.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-SC-VENUS30-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-SC-VENUS30.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-SC-VENUS30-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SC-VENUS30-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SC-VENUS30-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SC-VENUS30-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-SC-VENUS30.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -12005,25 +11941,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 24140.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-BENY-60-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-BENY-60.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-BENY-60-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-BENY-60-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-BENY-60-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-BENY-60-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-BENY-60.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -12110,25 +12034,13 @@
     "price_note": "TRADE PRICE · CONFIRMED BEFORE YOU PAY",
     "price_num": 1890.0,
     "badge": "New",
-    "img": "img/products/ev-chargers-au/EV-22KW-OCPP-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/EV-22KW-OCPP.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/EV-22KW-OCPP-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/EV-22KW-OCPP-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/EV-22KW-OCPP-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/EV-22KW-OCPP-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/EV-22KW-OCPP.jpg",
+        "label": "Front studio view"
       }
     ]
   },
