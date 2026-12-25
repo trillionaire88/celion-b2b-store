@@ -437,6 +437,10 @@
       {
         "src": "img/products/acoustic-panels-au/ACOUST-008.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/ACOUST-008-8.jpg",
+        "label": "Warehouse / trade-scale deployment view"
       }
     ]
   },
@@ -539,6 +543,22 @@
       {
         "src": "img/products/acoustic-panels-au/SC-WP-001.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-001-5.jpg",
+        "label": "Rear & connections / back panel view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-001-6.jpg",
+        "label": "Close-up build quality, material & controls detail view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-001-7.jpg",
+        "label": "Top / overhead technical layout view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-001-8.jpg",
+        "label": "Warehouse / trade-scale deployment view"
       }
     ]
   },
@@ -558,25 +578,17 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 352.5,
     "badge": "New",
-    "img": "img/products/acoustic-panels-au/SC-WP-002-extra.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/acoustic-panels-au/SC-WP-002.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/acoustic-panels-au/SC-WP-002-extra.jpg",
-        "label": "New photo"
+        "src": "img/products/acoustic-panels-au/SC-WP-002.jpg",
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/acoustic-panels-au/SC-WP-002-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-002-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-002-use.jpg",
-        "label": "In use"
+        "src": "img/products/acoustic-panels-au/SC-WP-002-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -603,6 +615,14 @@
       {
         "src": "img/products/acoustic-panels-au/SC-WP-003.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-003-4.jpg",
+        "label": "Side profile studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-003-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -13970,25 +13990,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 990.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-MOVE-SERVICE-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/QC-MOVE-SERVICE.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-MOVE-SERVICE-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-MOVE-SERVICE-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-MOVE-SERVICE-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-MOVE-SERVICE-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/QC-MOVE-SERVICE.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14060,25 +14068,13 @@
     "price_note": "PER UNIT",
     "price_num": 11050.0,
     "badge": "",
-    "img": "img/products/office-pods-au/OFFICE-003-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-003.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/OFFICE-003-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-003-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-003-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-003-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-003.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14150,25 +14146,13 @@
     "price_note": "PER UNIT",
     "price_num": 8340.0,
     "badge": "",
-    "img": "img/products/office-pods-au/OFFICE-006-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-006.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/OFFICE-006-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-006-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-006-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-006-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-006.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14292,25 +14276,13 @@
     "price_note": "PER UNIT",
     "price_num": 16170.0,
     "badge": "",
-    "img": "img/products/office-pods-au/OFFICE-011-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-011.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/OFFICE-011-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-011-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-011-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-011-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-011.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14434,25 +14406,13 @@
     "price_note": "PER UNIT",
     "price_num": 16820.0,
     "badge": "",
-    "img": "img/products/office-pods-au/OFFICE-016-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-016.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/OFFICE-016-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-016-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-016-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-016-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-016.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14498,25 +14458,13 @@
     "price_note": "PER UNIT",
     "price_num": 11030.0,
     "badge": "",
-    "img": "img/products/office-pods-au/OFFICE-018-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-018.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/OFFICE-018-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-018-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-018-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-018-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-018.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14562,25 +14510,13 @@
     "price_note": "PER UNIT",
     "price_num": 12990.0,
     "badge": "",
-    "img": "img/products/office-pods-au/OFFICE-020-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-020.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/OFFICE-020-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-020-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-020-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-020-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-020.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -14600,25 +14536,13 @@
     "price_note": "PER UNIT",
     "price_num": 22440.0,
     "badge": "",
-    "img": "img/products/office-pods-au/OFFICE-021-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/OFFICE-021.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/OFFICE-021-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-021-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-021-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/OFFICE-021-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/OFFICE-021.jpg",
+        "label": "Front studio view"
       }
     ]
   },
