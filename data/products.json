@@ -11759,25 +11759,13 @@
     "price_note": "TRADE PRICE · AUD",
     "price_num": 59500.0,
     "badge": "",
-    "img": "img/products/ev-chargers-au/VF-SG-IDC180E-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/VF-SG-IDC180E.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/VF-SG-IDC180E-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SG-IDC180E-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SG-IDC180E-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/VF-SG-IDC180E-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/VF-SG-IDC180E.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -11825,25 +11813,13 @@
     "price_note": "TRADE PRICE · CONFIRMED BEFORE YOU PAY",
     "price_num": 2374.05,
     "badge": "New",
-    "img": "img/products/ev-chargers-au/FLEET22-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ev-chargers-au/FLEET22.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ev-chargers-au/FLEET22-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ev-chargers-au/FLEET22-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ev-chargers-au/FLEET22-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ev-chargers-au/FLEET22-use.jpg",
-        "label": "In use"
+        "src": "img/products/ev-chargers-au/FLEET22.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -12324,28 +12300,12 @@
     "price_num": 2890.0,
     "badge": "Best seller",
     "img": "img/products/ice-machines-au/AP-CUBE-100.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": true,
     "images": [
       {
         "src": "img/products/ice-machines-au/AP-CUBE-100.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-100-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-100-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-100-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-100-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ],
     "featured_rank": 8
@@ -12444,25 +12404,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 1290.0,
     "badge": "",
-    "img": "img/products/ice-machines-au/AP-BIN-200-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ice-machines-au/AP-BIN-200.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ice-machines-au/AP-BIN-200-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-BIN-200-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-BIN-200-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-BIN-200-use.jpg",
-        "label": "In use"
+        "src": "img/products/ice-machines-au/AP-BIN-200.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -12728,25 +12676,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 11137.5,
     "badge": "",
-    "img": "img/products/ice-machines-au/HOSH-KM-590DJ-S-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ice-machines-au/HOSH-KM-590DJ-S.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ice-machines-au/HOSH-KM-590DJ-S-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ice-machines-au/HOSH-KM-590DJ-S-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ice-machines-au/HOSH-KM-590DJ-S-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ice-machines-au/HOSH-KM-590DJ-S-use.jpg",
-        "label": "In use"
+        "src": "img/products/ice-machines-au/HOSH-KM-590DJ-S.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -12873,28 +12809,12 @@
     "price_num": 69.0,
     "badge": "",
     "img": "img/products/marine-hardware-au/HG-LATCH-FLUSH.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/marine-hardware-au/HG-LATCH-FLUSH.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-LATCH-FLUSH-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-LATCH-FLUSH-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-LATCH-FLUSH-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-LATCH-FLUSH-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
