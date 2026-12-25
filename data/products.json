@@ -1832,6 +1832,10 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-LBAT12200.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-LBAT12200-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -1883,6 +1887,10 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1225D-5.jpg",
+        "label": "Rear & connections / back panel view"
       }
     ]
   },
@@ -19742,25 +19750,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 890.0,
     "badge": "",
-    "img": "img/products/solar-pumps-au/OS-PANELS-1KW-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/solar-pumps-au/OS-PANELS-1KW.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/solar-pumps-au/OS-PANELS-1KW-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/solar-pumps-au/OS-PANELS-1KW-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/OS-PANELS-1KW-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/solar-pumps-au/OS-PANELS-1KW-use.jpg",
-        "label": "In use"
+        "src": "img/products/solar-pumps-au/OS-PANELS-1KW.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20371,25 +20367,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 2490.0,
     "badge": "",
-    "img": "img/products/stainless-kitchens-au/CK-EXHAUST-HOOD-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/stainless-kitchens-au/CK-EXHAUST-HOOD.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/stainless-kitchens-au/CK-EXHAUST-HOOD-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-EXHAUST-HOOD-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-EXHAUST-HOOD-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-EXHAUST-HOOD-use.jpg",
-        "label": "In use"
+        "src": "img/products/stainless-kitchens-au/CK-EXHAUST-HOOD.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20447,25 +20431,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 421.0,
     "badge": "",
-    "img": "img/products/stainless-kitchens-au/CK-BENCH-900-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/stainless-kitchens-au/CK-BENCH-900.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-900-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-900-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-900-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-BENCH-900-use.jpg",
-        "label": "In use"
+        "src": "img/products/stainless-kitchens-au/CK-BENCH-900.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20717,25 +20689,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1279.0,
     "badge": "",
-    "img": "img/products/stainless-kitchens-au/CK-SINK-DBL-2400-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/stainless-kitchens-au/CK-SINK-DBL-2400.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DBL-2400-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DBL-2400-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DBL-2400-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SINK-DBL-2400-use.jpg",
-        "label": "In use"
+        "src": "img/products/stainless-kitchens-au/CK-SINK-DBL-2400.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20807,25 +20767,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 467.0,
     "badge": "",
-    "img": "img/products/stainless-kitchens-au/CK-SHELF-4T-1500-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/stainless-kitchens-au/CK-SHELF-4T-1500.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/stainless-kitchens-au/CK-SHELF-4T-1500-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SHELF-4T-1500-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SHELF-4T-1500-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-SHELF-4T-1500-use.jpg",
-        "label": "In use"
+        "src": "img/products/stainless-kitchens-au/CK-SHELF-4T-1500.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -20845,25 +20793,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 230.0,
     "badge": "",
-    "img": "img/products/stainless-kitchens-au/CK-OVER-1200-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/stainless-kitchens-au/CK-OVER-1200.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/stainless-kitchens-au/CK-OVER-1200-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-OVER-1200-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-OVER-1200-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/stainless-kitchens-au/CK-OVER-1200-use.jpg",
-        "label": "In use"
+        "src": "img/products/stainless-kitchens-au/CK-OVER-1200.jpg",
+        "label": "Front studio view"
       }
     ]
   },
