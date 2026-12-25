@@ -271,6 +271,10 @@
       {
         "src": "img/products/acoustic-panels-au/ACOUST-003.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/ACOUST-003-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -297,6 +301,10 @@
       {
         "src": "img/products/acoustic-panels-au/ACOUST-004.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/ACOUST-004-8.jpg",
+        "label": "Warehouse / trade-scale deployment view"
       }
     ]
   },
@@ -323,6 +331,10 @@
       {
         "src": "img/products/acoustic-panels-au/ACOUST-005.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/ACOUST-005-5.jpg",
+        "label": "Rear & connections / back panel view"
       }
     ]
   },
@@ -12603,28 +12615,12 @@
     "price_num": 4490.0,
     "badge": "",
     "img": "img/products/ice-machines-au/AP-CUBE-200.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/ice-machines-au/AP-CUBE-200.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-200-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-200-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-200-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ice-machines-au/AP-CUBE-200-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -12850,25 +12846,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 4506.3,
     "badge": "",
-    "img": "img/products/ice-machines-au/HOSH-IM-100CNE-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ice-machines-au/HOSH-IM-100CNE.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ice-machines-au/HOSH-IM-100CNE-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ice-machines-au/HOSH-IM-100CNE-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ice-machines-au/HOSH-IM-100CNE-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ice-machines-au/HOSH-IM-100CNE-use.jpg",
-        "label": "In use"
+        "src": "img/products/ice-machines-au/HOSH-IM-100CNE.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -12914,25 +12898,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 5481.9,
     "badge": "",
-    "img": "img/products/ice-machines-au/MAN-UD310A-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ice-machines-au/MAN-UD310A.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ice-machines-au/MAN-UD310A-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ice-machines-au/MAN-UD310A-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ice-machines-au/MAN-UD310A-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ice-machines-au/MAN-UD310A-use.jpg",
-        "label": "In use"
+        "src": "img/products/ice-machines-au/MAN-UD310A.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -12978,25 +12950,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 6885.9,
     "badge": "",
-    "img": "img/products/ice-machines-au/ITV-GALA-NG150-A-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/ice-machines-au/ITV-GALA-NG150-A.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ice-machines-au/ITV-GALA-NG150-A-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ice-machines-au/ITV-GALA-NG150-A-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ice-machines-au/ITV-GALA-NG150-A-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ice-machines-au/ITV-GALA-NG150-A-use.jpg",
-        "label": "In use"
+        "src": "img/products/ice-machines-au/ITV-GALA-NG150-A.jpg",
+        "label": "Front studio view"
       }
     ]
   },
