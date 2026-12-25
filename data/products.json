@@ -10460,25 +10460,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1173.0,
     "badge": "",
-    "img": "img/products/drone-power-au/M350P1-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/drone-power-au/M350P1.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/drone-power-au/M350P1-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/drone-power-au/M350P1-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/drone-power-au/M350P1-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/drone-power-au/M350P1-use.jpg",
-        "label": "In use"
+        "src": "img/products/drone-power-au/M350P1.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -10534,25 +10522,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 238.0,
     "badge": "",
-    "img": "img/products/drone-power-au/MATRICE4P1-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/drone-power-au/MATRICE4P1.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/drone-power-au/MATRICE4P1-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/drone-power-au/MATRICE4P1-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/drone-power-au/MATRICE4P1-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/drone-power-au/MATRICE4P1-use.jpg",
-        "label": "In use"
+        "src": "img/products/drone-power-au/MATRICE4P1.jpg",
+        "label": "Front studio view"
       }
     ]
   },
