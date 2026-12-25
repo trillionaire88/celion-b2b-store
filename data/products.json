@@ -6144,28 +6144,12 @@
     "price_num": 2190.0,
     "badge": "",
     "img": "img/products/commercial-fridges-au/CL-UNDERBENCH-2D.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/commercial-fridges-au/CL-UNDERBENCH-2D.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UNDERBENCH-2D-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UNDERBENCH-2D-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UNDERBENCH-2D-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/CL-UNDERBENCH-2D-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -6468,25 +6452,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 4200.0,
     "badge": "",
-    "img": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2XL-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2XL.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2XL-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2XL-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2XL-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2XL-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UBR-2XL.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6748,25 +6720,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 5710.0,
     "badge": "",
-    "img": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/commercial-fridges-au/SKOPE-TMF650N-A.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-use.jpg",
-        "label": "In use"
+        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -6974,25 +6934,13 @@
     "price_note": "TRADE PRICE · QUOTE CONFIRMED",
     "price_num": 590.0,
     "badge": "",
-    "img": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-extra.jpg",
-    "photocap": "Indicative visual — exact piece photo sent with your trade quote",
+    "img": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB-use.jpg",
-        "label": "In use"
+        "src": "img/products/crystal-imports-au/CI-OBSIDIAN-SLAB.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -8659,28 +8607,12 @@
     "price_num": 1290.0,
     "badge": "",
     "img": "img/products/dehumidifiers-au/DZ-50L-COMM.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/dehumidifiers-au/DZ-50L-COMM.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-50L-COMM-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-50L-COMM-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-50L-COMM-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DZ-50L-COMM-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -8844,25 +8776,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 6700.0,
     "badge": "",
-    "img": "img/products/dehumidifiers-au/DRIEAZ-F412-LGR7000XLI-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/dehumidifiers-au/DRIEAZ-F412-LGR7000XLI.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/dehumidifiers-au/DRIEAZ-F412-LGR7000XLI-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DRIEAZ-F412-LGR7000XLI-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DRIEAZ-F412-LGR7000XLI-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/DRIEAZ-F412-LGR7000XLI-use.jpg",
-        "label": "In use"
+        "src": "img/products/dehumidifiers-au/DRIEAZ-F412-LGR7000XLI.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -8987,25 +8907,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 380.0,
     "badge": "",
-    "img": "img/products/dehumidifiers-au/F65-X400-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/dehumidifiers-au/F65-X400.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/dehumidifiers-au/F65-X400-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/F65-X400-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/F65-X400-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/dehumidifiers-au/F65-X400-use.jpg",
-        "label": "In use"
+        "src": "img/products/dehumidifiers-au/F65-X400.jpg",
+        "label": "Front studio view"
       }
     ]
   },
