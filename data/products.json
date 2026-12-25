@@ -200,25 +200,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 471.75,
     "badge": "",
-    "img": "img/products/acoustic-panels-au/ACOUST-001-extra.jpg",
-    "photocap": "Indicative image — exact model photo supplied with your trade quote",
+    "img": "img/products/acoustic-panels-au/ACOUST-001.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/acoustic-panels-au/ACOUST-001-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/ACOUST-001-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/ACOUST-001-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/ACOUST-001-use.jpg",
-        "label": "In use"
+        "src": "img/products/acoustic-panels-au/ACOUST-001.jpg",
+        "label": "Front studio view"
       }
     ]
   },
