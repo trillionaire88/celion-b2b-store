@@ -16587,25 +16587,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 279.9,
     "badge": "",
-    "img": "img/products/security-cctv-au/WT-UVC-G6-BULLET-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/security-cctv-au/WT-UVC-G6-BULLET.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/security-cctv-au/WT-UVC-G6-BULLET-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/security-cctv-au/WT-UVC-G6-BULLET-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/security-cctv-au/WT-UVC-G6-BULLET-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/security-cctv-au/WT-UVC-G6-BULLET-use.jpg",
-        "label": "In use"
+        "src": "img/products/security-cctv-au/WT-UVC-G6-BULLET.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -17030,25 +17018,13 @@
     "price_note": "PROJECT QUOTE",
     "price_num": 183.0,
     "badge": "",
-    "img": "img/products/shade-sails-au/SS-SAIL-STD-5-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/SS-SAIL-STD-5.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/SS-SAIL-STD-5-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-SAIL-STD-5-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-SAIL-STD-5-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-SAIL-STD-5-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/SS-SAIL-STD-5.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -17106,25 +17082,13 @@
     "price_note": "TRADE PRICE",
     "price_num": 229.5,
     "badge": "",
-    "img": "img/products/shade-sails-au/DIY-SQ-3X3-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/DIY-SQ-3X3.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/DIY-SQ-3X3-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-SQ-3X3-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-SQ-3X3-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-SQ-3X3-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/DIY-SQ-3X3.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -17144,25 +17108,13 @@
     "price_note": "TRADE PRICE",
     "price_num": 306.0,
     "badge": "",
-    "img": "img/products/shade-sails-au/DIY-SQ-4X4-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/DIY-SQ-4X4.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/DIY-SQ-4X4-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-SQ-4X4-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-SQ-4X4-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-SQ-4X4-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/DIY-SQ-4X4.jpg",
+        "label": "Front studio view"
       }
     ]
   },
