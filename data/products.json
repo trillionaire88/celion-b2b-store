@@ -13050,25 +13050,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1784.0,
     "badge": "",
-    "img": "img/products/marine-hardware-au/HG-MUIR-HR950-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/marine-hardware-au/HG-MUIR-HR950.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/marine-hardware-au/HG-MUIR-HR950-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-MUIR-HR950-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-MUIR-HR950-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/marine-hardware-au/HG-MUIR-HR950-use.jpg",
-        "label": "In use"
+        "src": "img/products/marine-hardware-au/HG-MUIR-HR950.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -13578,25 +13566,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 390.0,
     "badge": "",
-    "img": "img/products/office-pods-au/QC-DESK-SOUND-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/office-pods-au/QC-DESK-SOUND.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/office-pods-au/QC-DESK-SOUND-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-DESK-SOUND-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-DESK-SOUND-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/office-pods-au/QC-DESK-SOUND-use.jpg",
-        "label": "In use"
+        "src": "img/products/office-pods-au/QC-DESK-SOUND.jpg",
+        "label": "Front studio view"
       }
     ]
   },
