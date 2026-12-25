@@ -649,6 +649,10 @@
       {
         "src": "img/products/acoustic-panels-au/SC-WP-004.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-004-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -759,6 +763,10 @@
       {
         "src": "img/products/argosy-marine-au/AP-PROVISION.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/argosy-marine-au/AP-PROVISION-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -14859,25 +14867,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 1890.0,
     "badge": "",
-    "img": "img/products/prefab-cabins-au/MP-TRANSPORT-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/prefab-cabins-au/MP-TRANSPORT.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/prefab-cabins-au/MP-TRANSPORT-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/prefab-cabins-au/MP-TRANSPORT-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/prefab-cabins-au/MP-TRANSPORT-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/prefab-cabins-au/MP-TRANSPORT-use.jpg",
-        "label": "In use"
+        "src": "img/products/prefab-cabins-au/MP-TRANSPORT.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -15065,25 +15061,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 19500.0,
     "badge": "New",
-    "img": "img/products/prefab-cabins-au/MP-20FT-STD-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/prefab-cabins-au/MP-20FT-STD.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/prefab-cabins-au/MP-20FT-STD-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/prefab-cabins-au/MP-20FT-STD-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/prefab-cabins-au/MP-20FT-STD-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/prefab-cabins-au/MP-20FT-STD-use.jpg",
-        "label": "In use"
+        "src": "img/products/prefab-cabins-au/MP-20FT-STD.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -15357,25 +15341,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 74.0,
     "badge": "",
-    "img": "img/products/ro-water-au/PF-ALKALINE-extra.jpg",
-    "photocap": "Product visual — exact model photo and spec sheet sent with quote",
+    "img": "img/products/ro-water-au/PF-ALKALINE.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ro-water-au/PF-ALKALINE-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-ALKALINE-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-ALKALINE-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-ALKALINE-use.jpg",
-        "label": "In use"
+        "src": "img/products/ro-water-au/PF-ALKALINE.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -15635,25 +15607,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1449.0,
     "badge": "",
-    "img": "img/products/ro-water-au/PF-RO-COM20-extra.jpg",
-    "photocap": "Product visual — exact model photo and spec sheet sent with quote",
+    "img": "img/products/ro-water-au/PF-RO-COM20.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ro-water-au/PF-RO-COM20-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-COM20-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-COM20-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ro-water-au/PF-RO-COM20-use.jpg",
-        "label": "In use"
+        "src": "img/products/ro-water-au/PF-RO-COM20.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -15823,25 +15783,13 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 5400.0,
     "badge": "New",
-    "img": "img/products/ro-water-au/RO-1000LPH-extra.jpg",
-    "photocap": "Product visual — exact model photo and spec sheet sent with quote",
+    "img": "img/products/ro-water-au/RO-1000LPH.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/ro-water-au/RO-1000LPH-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/ro-water-au/RO-1000LPH-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/ro-water-au/RO-1000LPH-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/ro-water-au/RO-1000LPH-use.jpg",
-        "label": "In use"
+        "src": "img/products/ro-water-au/RO-1000LPH.jpg",
+        "label": "Front studio view"
       }
     ]
   },
