@@ -1654,28 +1654,12 @@
     "price_num": 820.0,
     "badge": "",
     "img": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "photocap": "",
     "featured": false,
     "images": [
       {
         "src": "img/products/caravan-lithium-au/OB-INV-2000.jpg",
-        "label": "Studio view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-INV-2000-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-INV-2000-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-INV-2000-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/OB-INV-2000-use.jpg",
-        "label": "In use"
+        "label": "Front studio view"
       }
     ]
   },
@@ -2261,25 +2245,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1943.1,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/REDARC-R-12-2000RS2-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-R-12-2000RS2.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-2000RS2-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-2000RS2-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-2000RS2-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-2000RS2-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-R-12-2000RS2.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -2352,25 +2324,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 2672.1,
     "badge": "",
-    "img": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3-use.jpg",
-        "label": "In use"
+        "src": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3.jpg",
+        "label": "Front studio view"
       }
     ]
   },
