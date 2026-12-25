@@ -2512,6 +2512,10 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-LBATN12200-CV.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-LBATN12200-CV-7.jpg",
+        "label": "Top / overhead technical layout view"
       }
     ]
   },
@@ -2537,6 +2541,10 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-LBATS12200-CV.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-LBATS12200-CV-5.jpg",
+        "label": "Rear & connections / back panel view"
       }
     ]
   },
@@ -2626,6 +2634,10 @@
       {
         "src": "img/products/caravan-lithium-au/OB-LFP-200.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/OB-LFP-200-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -2652,6 +2664,10 @@
       {
         "src": "img/products/celion-batteries/CL-LFP-100.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-LFP-100-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -2678,6 +2694,18 @@
       {
         "src": "img/products/celion-batteries/CL-EVENT-3K.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-EVENT-3K-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-EVENT-3K-3.jpg",
+        "label": "Commercial workplace application view"
+      },
+      {
+        "src": "img/products/celion-batteries/CL-EVENT-3K-5.jpg",
+        "label": "Rear & connections / back panel view"
       }
     ]
   },
@@ -2861,6 +2889,14 @@
       {
         "src": "img/products/celion-batteries/REDARC-LBATN12100.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12100-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/celion-batteries/REDARC-LBATN12100-5.jpg",
+        "label": "Rear & connections / back panel view"
       }
     ]
   },
