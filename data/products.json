@@ -5801,25 +5801,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 561.0,
     "badge": "",
-    "img": "img/products/coldroom-panels-au/EPSDK75WW-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/coldroom-panels-au/EPSDK75WW.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/coldroom-panels-au/EPSDK75WW-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/EPSDK75WW-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/EPSDK75WW-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/EPSDK75WW-use.jpg",
-        "label": "In use"
+        "src": "img/products/coldroom-panels-au/EPSDK75WW.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -5927,25 +5915,13 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 75.0,
     "badge": "",
-    "img": "img/products/coldroom-panels-au/CDH-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/coldroom-panels-au/CDH.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/coldroom-panels-au/CDH-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/CDH-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/CDH-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/coldroom-panels-au/CDH-use.jpg",
-        "label": "In use"
+        "src": "img/products/coldroom-panels-au/CDH.jpg",
+        "label": "Front studio view"
       }
     ]
   },
