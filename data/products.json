@@ -16788,25 +16788,13 @@
     "price_note": "TRADE PRICE",
     "price_num": 344.7,
     "badge": "",
-    "img": "img/products/shade-sails-au/DIY-REC-5X4-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/DIY-REC-5X4.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/DIY-REC-5X4-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-REC-5X4-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-REC-5X4-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-REC-5X4-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/DIY-REC-5X4.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -16852,25 +16840,13 @@
     "price_note": "TRADE PRICE",
     "price_num": 191.7,
     "badge": "",
-    "img": "img/products/shade-sails-au/DIY-TRI-334-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/DIY-TRI-334.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/DIY-TRI-334-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-TRI-334-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-TRI-334-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/DIY-TRI-334-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/DIY-TRI-334.jpg",
+        "label": "Front studio view"
       }
     ]
   },
@@ -17156,25 +17132,13 @@
     "price_note": "PROJECT QUOTE",
     "price_num": 1150.0,
     "badge": "New",
-    "img": "img/products/shade-sails-au/SS-340GSM-6X6-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/SS-340GSM-6X6.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/SS-340GSM-6X6-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-340GSM-6X6-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-340GSM-6X6-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/SS-340GSM-6X6-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/SS-340GSM-6X6.jpg",
+        "label": "Front studio view"
       }
     ]
   },
