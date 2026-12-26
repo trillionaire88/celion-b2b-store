@@ -19007,6 +19007,10 @@
       {
         "src": "img/products/solar-inverters-au/SG-GEN24-8.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/solar-inverters-au/SG-GEN24-8-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -19303,6 +19307,10 @@
       {
         "src": "img/products/solar-inverters-au/SG-HYB-10K.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/solar-inverters-au/SG-HYB-10K-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -19534,25 +19542,17 @@
     "price_note": "Trade price · confirmed on quote",
     "price_num": 1057.5,
     "badge": "",
-    "img": "img/products/solar-pumps-au/RF-RS3S17-120-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/solar-pumps-au/RF-RS3S17-120.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/solar-pumps-au/RF-RS3S17-120-extra.jpg",
-        "label": "New photo"
+        "src": "img/products/solar-pumps-au/RF-RS3S17-120.jpg",
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/solar-pumps-au/RF-RS3S17-120-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/solar-pumps-au/RF-RS3S17-120-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/solar-pumps-au/RF-RS3S17-120-use.jpg",
-        "label": "In use"
+        "src": "img/products/solar-pumps-au/RF-RS3S17-120-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -19948,6 +19948,10 @@
       {
         "src": "img/products/solar-pumps-au/WCP-14000.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/solar-pumps-au/WCP-14000-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
