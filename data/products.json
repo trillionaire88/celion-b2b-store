@@ -11611,6 +11611,10 @@
       {
         "src": "img/products/ev-chargers-au/VF-LOAD-MGMT.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/ev-chargers-au/VF-LOAD-MGMT-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -11716,6 +11720,14 @@
       {
         "src": "img/products/ev-chargers-au/VF-DC40-DUAL.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/ev-chargers-au/VF-DC40-DUAL-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/ev-chargers-au/VF-DC40-DUAL-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -12104,6 +12116,14 @@
       {
         "src": "img/products/highbay-led-au/LM-AISLE-60W.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/highbay-led-au/LM-AISLE-60W-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/highbay-led-au/LM-AISLE-60W-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
