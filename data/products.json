@@ -12775,6 +12775,10 @@
       {
         "src": "img/products/ice-machines-au/HOSH-FM-150KE.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/ice-machines-au/HOSH-FM-150KE-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -12827,6 +12831,10 @@
       {
         "src": "img/products/ice-machines-au/HOSH-IM-240NE.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/ice-machines-au/HOSH-IM-240NE-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -13253,6 +13261,10 @@
       {
         "src": "img/products/marine-hardware-au/HG-MUIR-HR950.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/marine-hardware-au/HG-MUIR-HR950-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
