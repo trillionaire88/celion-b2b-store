@@ -17579,23 +17579,11 @@
     "images": [
       {
         "src": "img/products/smart-locks-au/AX-BRIDGE-WIFI.jpg",
-        "label": "Studio view"
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/smart-locks-au/AX-BRIDGE-WIFI-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-BRIDGE-WIFI-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-BRIDGE-WIFI-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/AX-BRIDGE-WIFI-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/AX-BRIDGE-WIFI-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -18060,6 +18048,10 @@
       {
         "src": "img/products/smart-locks-au/YALE-BYYOU-MB.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/smart-locks-au/YALE-BYYOU-MB-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -18150,6 +18142,10 @@
       {
         "src": "img/products/smart-locks-au/LOCKLY-ZENO-FP.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/smart-locks-au/LOCKLY-ZENO-FP-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -18228,6 +18224,14 @@
       {
         "src": "img/products/smart-locks-au/LEM-LATCH-BLK.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/smart-locks-au/LEM-LATCH-BLK-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/smart-locks-au/LEM-LATCH-BLK-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
