@@ -1919,6 +1919,10 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-BCDC1250D.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC1250D-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -2037,8 +2041,12 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B-7.jpg",
-        "label": "Top / overhead technical layout view"
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-BCDC12050B-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -2327,6 +2335,10 @@
       {
         "src": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/caravan-lithium-au/REDARC-R-12-3000RS3-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
