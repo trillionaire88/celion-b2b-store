@@ -10582,6 +10582,14 @@
       {
         "src": "img/products/drone-power-au/MAVIC3TA.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/drone-power-au/MAVIC3TA-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/drone-power-au/MAVIC3TA-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -10867,6 +10875,10 @@
       {
         "src": "img/products/drone-power-au/AC-CASE-6B.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/drone-power-au/AC-CASE-6B-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
