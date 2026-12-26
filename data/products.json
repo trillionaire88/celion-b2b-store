@@ -8224,23 +8224,11 @@
     "images": [
       {
         "src": "img/products/crystal-imports-au/CC001.jpg",
-        "label": "Studio view"
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/crystal-imports-au/CC001-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CC001-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CC001-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CC001-use.jpg",
-        "label": "In use"
+        "src": "img/products/crystal-imports-au/CC001-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -8377,6 +8365,10 @@
       {
         "src": "img/products/crystal-imports-au/CQ001.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/crystal-imports-au/CQ001-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
