@@ -4146,6 +4146,10 @@
       {
         "src": "img/products/celion-switchgear/CL-VFD-7K5.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/celion-switchgear/CL-VFD-7K5-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -4713,6 +4717,10 @@
       {
         "src": "img/products/celion-switchgear/QSPM3P.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/celion-switchgear/QSPM3P-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
