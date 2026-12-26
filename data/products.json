@@ -16460,6 +16460,10 @@
       {
         "src": "img/products/security-cctv-au/WT-DS2386-SL.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/security-cctv-au/WT-DS2386-SL-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -16813,6 +16817,14 @@
       {
         "src": "img/products/shade-sails-au/SS-SAIL-STD-5.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/shade-sails-au/SS-SAIL-STD-5-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/shade-sails-au/SS-SAIL-STD-5-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -16903,6 +16915,14 @@
       {
         "src": "img/products/shade-sails-au/DIY-SQ-4X4.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/shade-sails-au/DIY-SQ-4X4-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/shade-sails-au/DIY-SQ-4X4-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -16929,6 +16949,10 @@
       {
         "src": "img/products/shade-sails-au/DIY-SQ-5X5.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/shade-sails-au/DIY-SQ-5X5-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -17019,6 +17043,10 @@
       {
         "src": "img/products/shade-sails-au/DIY-REC-5X4.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/shade-sails-au/DIY-REC-5X4-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -17045,6 +17073,14 @@
       {
         "src": "img/products/shade-sails-au/DIY-REC-6X5.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/shade-sails-au/DIY-REC-6X5-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/shade-sails-au/DIY-REC-6X5-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -17280,25 +17316,17 @@
     "price_note": "TRADE PRICE",
     "price_num": 138.6,
     "badge": "",
-    "img": "img/products/shade-sails-au/CL-SQ-3-GRAPH-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/shade-sails-au/CL-SQ-3-GRAPH.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/shade-sails-au/CL-SQ-3-GRAPH-extra.jpg",
-        "label": "New photo"
+        "src": "img/products/shade-sails-au/CL-SQ-3-GRAPH.jpg",
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/shade-sails-au/CL-SQ-3-GRAPH-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/shade-sails-au/CL-SQ-3-GRAPH-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/shade-sails-au/CL-SQ-3-GRAPH-use.jpg",
-        "label": "In use"
+        "src": "img/products/shade-sails-au/CL-SQ-3-GRAPH-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
