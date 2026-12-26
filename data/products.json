@@ -5232,6 +5232,10 @@
       {
         "src": "img/products/coffee-supply-au/ONA-SINGLE-ORIGIN.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coffee-supply-au/ONA-SINGLE-ORIGIN-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -5250,25 +5254,17 @@
     "price_note": "CONFIRMED BEFORE YOU PAY",
     "price_num": 21.3,
     "badge": "New",
-    "img": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP-extra.jpg",
-    "photocap": "Indicative image — exact model photo sent with quote",
+    "img": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP.jpg",
+    "photocap": "",
     "featured": false,
     "images": [
       {
-        "src": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP-extra.jpg",
-        "label": "New photo"
+        "src": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP.jpg",
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP-use.jpg",
-        "label": "In use"
+        "src": "img/products/coffee-supply-au/TIMELY-LUCKY-DIP-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -5294,6 +5290,14 @@
       {
         "src": "img/products/coffee-supply-au/ARIGA-GAYO-HIGHLANDS.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coffee-supply-au/ARIGA-GAYO-HIGHLANDS-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/coffee-supply-au/ARIGA-GAYO-HIGHLANDS-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -5594,6 +5598,10 @@
       {
         "src": "img/products/coldroom-panels-au/EPSSZZ2450.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coldroom-panels-au/EPSSZZ2450-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -5806,6 +5814,10 @@
       {
         "src": "img/products/coldroom-panels-au/EPSDK75WO.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coldroom-panels-au/EPSDK75WO-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -5832,6 +5844,10 @@
       {
         "src": "img/products/coldroom-panels-au/EPSDK75WW.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coldroom-panels-au/EPSDK75WW-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -5858,6 +5874,10 @@
       {
         "src": "img/products/coldroom-panels-au/EPSDDKWO50.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coldroom-panels-au/EPSDDKWO50-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
