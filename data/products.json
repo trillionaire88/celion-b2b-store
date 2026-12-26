@@ -2835,12 +2835,8 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/celion-batteries/REDARC-LBATN12100-2.jpg",
-        "label": "Three-quarter angle & structural detail view"
-      },
-      {
-        "src": "img/products/celion-batteries/REDARC-LBATN12100-5.jpg",
-        "label": "Rear & connections / back panel view"
+        "src": "img/products/celion-batteries/REDARC-LBATN12100-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -3067,6 +3063,10 @@
       {
         "src": "img/products/celion-batteries/SUNGROW-SBR032.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/celion-batteries/SUNGROW-SBR032-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -3245,6 +3245,14 @@
       {
         "src": "img/products/celion-concrete/CL-SS-CSM-200080.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-SS-CSM-200080-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/celion-concrete/CL-SS-CSM-200080-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
