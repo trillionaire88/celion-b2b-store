@@ -12294,6 +12294,14 @@
       {
         "src": "img/products/highbay-led-au/LM-E150-5PK.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/highbay-led-au/LM-E150-5PK-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/highbay-led-au/LM-E150-5PK-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -12399,6 +12407,10 @@
       {
         "src": "img/products/highbay-led-au/HB-200W-10PK.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/highbay-led-au/HB-200W-10PK-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -12426,6 +12438,10 @@
       {
         "src": "img/products/highbay-led-au/LM-HB-150W.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/highbay-led-au/LM-HB-150W-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -12478,6 +12494,10 @@
       {
         "src": "img/products/ice-machines-au/AP-CUBE-100.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/ice-machines-au/AP-CUBE-100-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ],
     "featured_rank": 8
@@ -12583,6 +12603,10 @@
       {
         "src": "img/products/ice-machines-au/AP-BIN-200.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/ice-machines-au/AP-BIN-200-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
