@@ -20536,6 +20536,10 @@
       {
         "src": "img/products/stainless-kitchens-au/CK-OVER-1200.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/stainless-kitchens-au/CK-OVER-1200-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -21165,6 +21169,10 @@
       {
         "src": "img/products/water-filtration-au/CT-CF-300.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/water-filtration-au/CT-CF-300-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -21371,6 +21379,14 @@
       {
         "src": "img/products/zyl-stone/CELION-ST-001.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-001-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-001-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -21397,6 +21413,10 @@
       {
         "src": "img/products/zyl-stone/CELION-ST-002.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/zyl-stone/CELION-ST-002-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
