@@ -6962,23 +6962,11 @@
     "images": [
       {
         "src": "img/products/crystal-imports-au/CI-ROSE-BOWL.jpg",
-        "label": "Studio view"
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-use.jpg",
-        "label": "In use"
+        "src": "img/products/crystal-imports-au/CI-ROSE-BOWL-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
