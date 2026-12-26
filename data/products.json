@@ -291,8 +291,8 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/acoustic-panels-au/ACOUST-004-8.jpg",
-        "label": "Warehouse / trade-scale deployment view"
+        "src": "img/products/acoustic-panels-au/ACOUST-004-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -321,8 +321,8 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/acoustic-panels-au/ACOUST-005-5.jpg",
-        "label": "Rear & connections / back panel view"
+        "src": "img/products/acoustic-panels-au/ACOUST-005-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -427,8 +427,12 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/acoustic-panels-au/ACOUST-008-8.jpg",
-        "label": "Warehouse / trade-scale deployment view"
+        "src": "img/products/acoustic-panels-au/ACOUST-008-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/ACOUST-008-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -533,20 +537,8 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-5.jpg",
-        "label": "Rear & connections / back panel view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-6.jpg",
-        "label": "Close-up build quality, material & controls detail view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-7.jpg",
-        "label": "Top / overhead technical layout view"
-      },
-      {
-        "src": "img/products/acoustic-panels-au/SC-WP-001-8.jpg",
-        "label": "Warehouse / trade-scale deployment view"
+        "src": "img/products/acoustic-panels-au/SC-WP-001-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -575,8 +567,12 @@
         "label": "Front studio view"
       },
       {
-        "src": "img/products/acoustic-panels-au/SC-WP-002-7.jpg",
-        "label": "Top / overhead technical layout view"
+        "src": "img/products/acoustic-panels-au/SC-WP-002-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/acoustic-panels-au/SC-WP-002-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
