@@ -18321,23 +18321,11 @@
     "images": [
       {
         "src": "img/products/smart-locks-au/AQ-D100.jpg",
-        "label": "Studio view"
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/smart-locks-au/AQ-D100-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/AQ-D100-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/AQ-D100-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/AQ-D100-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/AQ-D100-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -18427,23 +18415,11 @@
     "images": [
       {
         "src": "img/products/smart-locks-au/AUS-N25B.jpg",
-        "label": "Studio view"
+        "label": "Front studio view"
       },
       {
-        "src": "img/products/smart-locks-au/AUS-N25B-extra.jpg",
-        "label": "New photo"
-      },
-      {
-        "src": "img/products/smart-locks-au/AUS-N25B-back.jpg",
-        "label": "Rear view"
-      },
-      {
-        "src": "img/products/smart-locks-au/AUS-N25B-side.jpg",
-        "label": "Other side"
-      },
-      {
-        "src": "img/products/smart-locks-au/AUS-N25B-use.jpg",
-        "label": "In use"
+        "src": "img/products/smart-locks-au/AUS-N25B-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
@@ -18846,6 +18822,10 @@
       {
         "src": "img/products/solar-inverters-au/SG-SH6RS.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/solar-inverters-au/SG-SH6RS-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
