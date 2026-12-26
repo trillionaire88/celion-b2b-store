@@ -5904,6 +5904,10 @@
       {
         "src": "img/products/coldroom-panels-au/EPSDDKWW50.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coldroom-panels-au/EPSDDKWW50-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -6104,6 +6108,10 @@
       {
         "src": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/coldroom-panels-au/CP-HINGE-SWING-PC-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -6375,6 +6383,14 @@
       {
         "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/SKOPE-RF7-UPR-2SD-3.jpg",
+        "label": "Commercial workplace application view"
       }
     ]
   },
@@ -6771,6 +6787,10 @@
       {
         "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A.jpg",
         "label": "Front studio view"
+      },
+      {
+        "src": "img/products/commercial-fridges-au/SKOPE-TMF650N-A-2.jpg",
+        "label": "Three-quarter angle & structural detail view"
       }
     ]
   },
